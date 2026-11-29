@@ -1,5 +1,30 @@
 [
   {
+    "id": "10.1016/j.jfineco.2026.104406",
+    "title": "The rise of anti-activist poison pills",
+    "authors": [
+      "Ofer Eldar",
+      "Tanja Kirmse",
+      "Michael D. Wittry"
+    ],
+    "abstract": "We examine the contractual evolution of poison pill design, focusing on lower ownership triggers, acting-in-concert provisions, and synthetic equity clauses that tailor pills to defend against shareholder activism. Using novel data on hedge funds’ access to SEC filings as a proxy for intervention threats, we find that firms facing heightened activist threats are more likely to adopt anti-activist pills. Relative to comparable firms under activist scrutiny, pill adopters experience fewer subsequent activist interventions and appear less likely to pursue activist-favored policies, such as reduced investment. These findings contribute to policy debates over defensive measures against activist interventions.",
+    "url": "https://doi.org/10.1016/j.jfineco.2026.104406",
+    "published_date": "2026-11-28",
+    "source": "JFE",
+    "first_seen": "2026-11-29",
+    "abstract_missing": false,
+    "summary": "论文考察毒丸计划（poison pill）设计的合约演变，重点关注更低的持股触发门槛、一致行动（acting-in-concert）条款以及合成股权（synthetic equity）条款——这些设计使毒丸更专门地用于防御股东积极主义（shareholder activism）。研究利用关于对冲基金获取 SEC 文件的新颖数据，将其作为干预威胁的代理变量，发现面临更高积极主义威胁的公司更可能采用反积极主义毒丸（anti-activist pills）。相对于同样受到积极主义关注的可比公司，采用毒丸的公司在随后经历更少的积极主义干预，并且似乎更不可能推行积极主义者偏好的政策，例如缩减投资。这些发现为关于针对积极主义干预的防御措施的政策辩论提供了证据。",
+    "keywords": [
+      "毒丸计划",
+      "股东积极主义",
+      "对冲基金",
+      "防御条款",
+      "公司治理"
+    ],
+    "ai_comment": "论文用对冲基金获取 SEC 文件的独特数据刻画干预威胁，把毒丸条款的微观合约设计与积极主义防御效果联系起来，为防御措施的政策争论提供了较为直接的实证证据；不过识别主要依赖威胁的可观测代理，因果解释仍需谨慎。",
+    "topic": "公司治理"
+  },
+  {
     "id": "10.1287/mnsc.2025.03691",
     "title": "Does FinTech Innovation Improve Traditional Banks’ Operating Efficiency and Risk? Empirical Evidence from Patent Filings",
     "authors": [
