@@ -1,5 +1,151 @@
 [
   {
+    "id": "w36084",
+    "title": "What Would Jeeves Do? Inflation Expectations, AI Advice, and Household Spending",
+    "authors": [
+      "Yuriy Gorodnichenko",
+      "Philipp Heil"
+    ],
+    "abstract": "Using a large survey, we provide new evidence on how households use generative AI for macroeconomic information and advice. In a randomized controlled trial, we generate exogenous variation in inflation expectations and in access to a conversation with an AI assistant, allowing us to study how interactions with AI shape behavioral responses to expectations. Respondents mostly ask about their household budgets, and the AI generally recommends cutting back on expenditures. We show that this advice changes how expectations translate into planned and actual spending, so the pass-through from beliefs to actions is malleable. At the same time, the conversation leaves respondents' uncertainty, narratives about inflation, and understanding of economic concepts largely unchanged, pointing to a distinct friction: households may know what will happen without knowing what to do about it.",
+    "url": "https://www.nber.org/papers/w36084",
+    "published_date": "2026-11-30",
+    "source": "NBER",
+    "first_seen": "2026-11-30",
+    "abstract_missing": false,
+    "summary": "本文利用一项大型调查，通过随机对照试验（randomized controlled trial）为家庭如何使用生成式 AI 获取宏观经济信息与建议提供了新证据。研究通过实验制造了通胀预期以及“能否与 AI 助手对话”两方面的外生变异，从而考察与 AI 的互动如何塑造家庭对预期的行为反应。结果显示，受访者大多询问家庭预算问题，而 AI 通常建议削减开支；这种建议改变了通胀预期转化为计划支出和实际支出的方式，说明信念到行动之间的传导是可塑的（malleable）。与此同时，对话并未显著改变受访者的不确定性、关于通胀的叙事以及对经济概念的理解，这揭示出一种独特的摩擦：家庭可能知道将会发生什么，却不知道该如何应对。",
+    "keywords": [
+      "通胀预期",
+      "生成式AI",
+      "家庭支出",
+      "随机对照试验",
+      "AI建议"
+    ],
+    "ai_comment": "论文将生成式 AI 作为外生干预嵌入随机对照试验，巧妙地把“预期形成”与“预期如何转化为行动”区分开来，并指出“知道会发生什么”与“知道该怎么做”之间的摩擦，为预期传导的可塑性提供了清晰因果证据。",
+    "topic": "家庭金融"
+  },
+  {
+    "id": "w36083",
+    "title": "The Third Great Transition: From Human-Bound to Autonomous AI-Driven Innovation",
+    "authors": [
+      "Oded Galor"
+    ],
+    "abstract": "Why haven't advances in AI accelerated aggregate productivity growth? Could an apparently stable balanced-growth regime conceal an impending phase transition that would trigger the Third Great Transition in human history, following the Neolithic and Industrial Revolutions? This research advances the hypothesis that the AI Revolution will unleash a phase transition in which the prevailing balanced-growth regime and its gravitational pull will vanish, while a radically faster growth trajectory will emerge as a new attractor, bringing about a profound metamorphosis of the growth process. It advances a dynamic theory of the AI Revolution in which a deceptively stable balanced-growth regime endogenously generates the conditions for its own demise. As diminishing returns to AI advances relative to the technological frontier align the growth rates of technological knowledge and AI capability, aggregate productivity growth may remain stable. Yet absolute AI capability advances relentlessly toward the cognitive threshold that unleashes autonomous AI-driven innovation, fundamentally transforming the engine of innovation. Recursive AI improvement propels the economy toward either a substantially higher balanced-growth path or a regime of perpetually accelerating growth. Beneath the deceptive calm of stable productivity growth lies the inexorable buildup of transformative forces, destined to unleash an unprecedented transformation of the human condition.",
+    "url": "https://www.nber.org/papers/w36083",
+    "published_date": "2026-11-30",
+    "source": "NBER",
+    "first_seen": "2026-11-30",
+    "abstract_missing": false,
+    "summary": "论文从『AI 进步为何没有加快总体生产率增长』这一现实困惑出发，提出一个大胆假说：当前看似稳定的平衡增长（balanced-growth）体制可能只是掩盖了一场即将到来的相变——继新石器革命与工业革命之后的『第三次大转型』。作者构建了一个关于 AI 革命的动态理论：一个表面上稳定的平衡增长体制会内生地生成毁灭自身的条件。在 AI 进步相对于技术前沿的收益递减的作用下，技术知识与 AI 能力的增长率趋于一致，于是总体生产率增长可能保持稳定；但与此同时，AI 能力的绝对水平却持续推进，逼近某个『认知门槛』（cognitive threshold），一旦跨越便释放出自主的 AI 驱动型创新（autonomous AI-driven innovation），从根本上改变创新的引擎。递归式的 AI 自我改进（recursive AI improvement）随后将把经济推向要么显著更高的平衡增长路径，要么进入增长持续加速的体制。结论是：在生产率增长平稳这层具有欺骗性的平静之下，变革性力量在不断累积，最终将带来人类处境前所未有的转变。",
+    "keywords": [
+      "人工智能",
+      "平衡增长路径",
+      "相变",
+      "自主AI创新",
+      "生产率增长"
+    ],
+    "ai_comment": "论文把增长理论中的多重均衡与临界转变（相变）语言引入 AI 讨论，巧妙地解释了『AI 进步快但生产率增长慢』这一表面矛盾，并用内生的『认知门槛』刻画创新引擎的更替，为长期增长与 AI 的宏观经济学提供了一个颇具想象力的动态框架；不过其核心机制目前仍主要是理论推演，门槛与相变何时到来尚需经验检验。",
+    "topic": "宏观金融"
+  },
+  {
+    "id": "w36081",
+    "title": "External Stakeholders and the Rigor of Entrepreneurial Experimentation",
+    "authors": [
+      "Jennifer L. Kao",
+      "Abhishek Nagaraj"
+    ],
+    "abstract": "Startups rely on early-stage experimentation to establish the value of their ideas. They must choose between cheaper but less rigorous tests that confirm optimistic priors and more rigorous tests that better reveal their venture’s potential. Building on the recent Bayesian Entrepreneurship literature, we investigate the extent to which the rigor of these experiments depends on the degree to which external stakeholders, who are less optimistic than founders, can influence startup decision-making. We examine this prediction in the biopharmaceutical industry, where startups can choose between more vs. less rigorous clinical trials to assess product safety and efficacy. Leveraging detailed data on clinical trial rigor and a difference-indifferences design, we show that following the entry of a venture capital firm, startups conduct more rigorous trials. These patterns do not appear to be fully explained by easing capital constraints, variation in regulatory requirements, or practical and ethical constraints on trial design. Consistent with Bayesian Entrepreneurship, the shift towards rigor varies with factors that shape the gap between founder and investor priors: product novelty, competition, and investor specialization. Our results highlight the endogenous nature of startup experimentation: external stakeholders shape not only whether startups experiment but how rigorously they test their ideas.",
+    "url": "https://www.nber.org/papers/w36081",
+    "published_date": "2026-11-30",
+    "source": "NBER",
+    "first_seen": "2026-11-30",
+    "abstract_missing": false,
+    "summary": "创业企业在早期需要通过实验来验证其想法的价值，但面临一个权衡：是选择成本更低、但严谨性不足、往往只是确认乐观预期的测试，还是选择更严谨、能更好揭示企业真实潜力的测试。论文承接近期的 Bayesian Entrepreneurship 文献，研究实验的严谨程度在多大程度上取决于外部利益相关者（其乐观程度低于创始人）能否影响创业企业的决策。作者以生物制药行业为研究情境，在该行业中创业企业可以在严谨程度不同的临床试验之间做选择，以评估产品的安全性与有效性。研究利用关于临床试验严谨程度的详细数据，并采用 difference-in-differences 设计，发现风险投资机构进入后，创业企业会开展更严谨的试验；这一结果并不能完全由资本约束缓解、监管要求差异或试验设计上的现实与伦理约束来解释。与 Bayesian Entrepreneurship 相一致，这种向严谨性转变的程度会随塑造创始人与投资者先验差距的因素而变化，包括产品新颖性、竞争程度和投资者专业化程度。研究结果凸显了创业实验的内生性：外部利益相关者不仅影响创业企业是否进行实验，还影响它们以多严谨的方式检验自己的想法。",
+    "keywords": [
+      "创业实验",
+      "风险投资",
+      "Bayesian Entrepreneurship",
+      "临床试验",
+      "生物制药"
+    ],
+    "ai_comment": "论文把“实验严谨性”而非“是否实验”作为核心被解释变量，并用生物制药临床试验数据与 difference-in-differences 设计识别风投进入的因果效应，为 Bayesian Entrepreneurship 提供了较有说服力的实证支持；其亮点在于排除了资本约束、监管与伦理等替代解释，并刻画了先验差距的调节作用。",
+    "topic": "公司金融"
+  },
+  {
+    "id": "w36078",
+    "title": "Algorithms for Predictive Analytics: Communication, Privacy and Weights",
+    "authors": [
+      "Weili Ding",
+      "Steven F. Lehrer",
+      "Tian Xie"
+    ],
+    "abstract": "Developing regulations and informing individuals on how machine learning algorithms make decisions requires a transparent metric that provides interpretable information. We propose prediction weights that measure the contribution of each observation’s outcome variable in the underlying training dataset when generating a prediction. We derive prediction weight formulas for popular econometric methods and machine learning strategies. Using data from both the film industry and housing markets, we demonstrate how prediction weights can be communicated without providing the underlying technical details of complex machine learning algorithms. Prediction weights provide an interpretable understanding of how algorithms extract information from data and can assist in determining their credibility.",
+    "url": "https://www.nber.org/papers/w36078",
+    "published_date": "2026-11-30",
+    "source": "NBER",
+    "first_seen": "2026-11-30",
+    "abstract_missing": false,
+    "summary": "论文关注机器学习算法决策缺乏透明度、难以为监管制定和个体告知提供可解释信息的问题，提出用“预测权重”（prediction weights）这一指标来衡量训练数据集中每个观测的结果变量（outcome variable）在生成某次预测时的贡献。作者为多种常用计量经济学方法与机器学习策略推导了预测权重的计算公式，并利用电影行业与住房市场的数据进行实证展示，说明预测权重可以在不披露复杂机器学习算法底层技术细节的情况下向外界传达。结论认为，预测权重能提供对算法如何从数据中提取信息的可解释理解，并有助于判断算法的可信度（credibility）。",
+    "keywords": [
+      "预测权重",
+      "可解释性",
+      "机器学习",
+      "隐私",
+      "算法透明度"
+    ],
+    "ai_comment": "论文把“预测来自哪条训练样本、贡献多大”这一追溯性问题转化为可计算的权重指标，并覆盖多种计量与机器学习方法，兼具方法一般性与沟通实用性，为算法监管与可信度评估提供了可操作的透明化工具。",
+    "topic": "金融计量/机器学习"
+  },
+  {
+    "id": "w36066",
+    "title": "A Macroeconomic Model of the Cross-Section of Currencies",
+    "authors": [
+      "Aleksei Oskolkov",
+      "Diego J. Perez"
+    ],
+    "abstract": "We study the cross-section of currencies using a macroeconomic model that admits a two-factor structure of exchange rates. The factors combine global output shocks and financial shocks that reprice risk. Countries’ exposures depend on their commodity exports and dollar asset holdings. Estimating the model-implied factor structure, we find substantial heterogeneity in the drivers of dollar exchange rates. Currencies of economies with high commodity exposure or low dollar assets respond to global output and risk shocks, whereas those of countries with low commodity exposure and high dollar assets are less volatile and mostly driven by idiosyncratic shocks.",
+    "url": "https://www.nber.org/papers/w36066",
+    "published_date": "2026-11-30",
+    "source": "NBER",
+    "first_seen": "2026-11-30",
+    "abstract_missing": false,
+    "summary": "本文构建一个宏观经济模型来研究汇率的横截面（cross-section of currencies），该模型允许汇率存在两因子结构：这两个因子分别刻画全球产出冲击（global output shocks）与重新定价风险的金融冲击（financial shocks），而各国对这些因子的暴露程度取决于其商品出口（commodity exports）与美元资产持有（dollar asset holdings）。作者进一步对模型隐含的因子结构进行估计，发现美元汇率驱动因素存在显著异质性：商品暴露高或美元资产持有低的经济体，其货币对全球产出冲击与风险冲击反应明显；而商品暴露低且美元资产持有高的国家，其汇率波动更小，并且主要由特质性冲击（idiosyncratic shocks）驱动。",
+    "keywords": [
+      "汇率横截面",
+      "宏观经济模型",
+      "因子结构",
+      "商品出口",
+      "美元资产"
+    ],
+    "ai_comment": "论文将汇率横截面上的两因子结构与各国基本面暴露（商品出口、美元资产）直接对应起来，为理解美元汇率的异质性驱动提供了可估计的结构化框架，其“高美元资产—低波动—特质冲击主导”的结论对汇率风险定价与国际资产配置研究具有启示。",
+    "topic": "国际金融"
+  },
+  {
+    "id": "w36061",
+    "title": "Lost in Transition: Financial Barriers to New Technologies",
+    "authors": [
+      "Philippe Aghion",
+      "Antonin Bergeaud",
+      "Maarten De Ridder",
+      "John Van Reenen"
+    ],
+    "abstract": "Advanced economies are reshaped by transitions from old to new technological paradigms. These transitions rely on complementary innovations that spread new technologies across industries. What happens when a financial crisis disrupts investment in these innovations? Using a Schumpeterian endogenous growth model with financial frictions, we show that investment in new technologies is more sensitive to tighter financial conditions than investment in mature technologies. The key mechanism is path dependence: firms build expertise in the technologies they previously developed, leading young firms to self-select into emerging technologies. As young firms are more financially constrained, shocks to financing disproportionately depress innovation in new technologies. We validate this mechanism using causal evidence on green patenting by German firms around the Global Financial Crisis. The aggregate fraction of patenting in carbon reducing technologies stagnated after the crisis. Quantifying our model using the causal estimates from the micro data implies that the slowdown of the sorting of young firms into new technologies accounts for about a fifth of the macro trends in such green innovation.",
+    "url": "https://www.nber.org/papers/w36061",
+    "published_date": "2026-11-30",
+    "source": "NBER",
+    "first_seen": "2026-11-30",
+    "abstract_missing": false,
+    "summary": "论文关注金融危机如何通过融资摩擦抑制新旧技术范式转换中的互补性创新投资。作者构建了一个包含金融摩擦的 Schumpeterian 内生增长模型，发现新技术投资比成熟技术投资对融资条件收紧更敏感。核心机制是路径依赖：企业会围绕此前开发的技术积累专业能力，使年轻企业自我选择进入新兴技术领域；而年轻企业通常融资约束更强，因此融资冲击会不成比例地压低新技术创新。作者用全球金融危机前后德国企业绿色专利的因果证据验证了这一机制，发现危机后碳减排技术专利在总体专利中的占比陷入停滞；结合微观数据的因果估计对模型进行量化后表明，年轻企业向新技术领域分流的放缓，约能解释这类绿色创新宏观趋势变化的五分之一。",
+    "keywords": [
+      "金融摩擦",
+      "Schumpeterian 增长模型",
+      "路径依赖",
+      "绿色专利",
+      "技术转型"
+    ],
+    "ai_comment": "论文将路径依赖与企业自我选择机制嵌入 Schumpeterian 增长框架，并用德国金融危机前后的绿色专利因果证据相互印证，为“融资约束如何拖慢技术转型”提供了可量化的解释。",
+    "topic": "宏观金融"
+  },
+  {
     "id": "10.1016/j.jfineco.2026.104406",
     "title": "The rise of anti-activist poison pills",
     "authors": [
