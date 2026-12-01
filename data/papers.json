@@ -1,5 +1,79 @@
 [
   {
+    "id": "10.1287/mnsc.2024.08402",
+    "title": "Regulating Adaptive New Products: Can Less Oversight Lead to Better Development Practices?",
+    "authors": [
+      "Jiayi Lai",
+      "Liang Xu",
+      "Xin Fang",
+      "Tinglong Dai"
+    ],
+    "abstract": "Artificial intelligence (AI) enables products that keep improving after market entry and whose performance remains difficult for users and regulators to verify even in use. This combination poses a regulatory problem: how should regulators govern postapproval changes when additional review can impede improvement, yet relaxed oversight may invite misreporting or noncompliance? Motivated by the U.S. Food and Drug Administration’s Predetermined Change Control Plan for AI-enabled medical devices, we develop a two-stage game-theoretic model that compares a conventional pathway, under which postlaunch updates require reclearance, with a streamlined pathway, under which prespecified updates can proceed without additional review. Our analysis focuses on products that are both adaptive (capable of postlaunch improvement) and credence-like (whose true performance is difficult to observe). We identify a counterintuitive “Goldilocks zone” in which streamlined oversight yields higher user welfare: when improvement potential is moderate, or when it is high and regulatory detection capability is moderate. The mechanism is dynamic: allowing prespecified updates to proceed without reclearance raises the return to postlaunch improvement and, because initial approval controls access to that update opportunity, can also strengthen the incentives for truthful reporting at launch. In contrast, when improvement potential is high and detection capability is strong, reclearance remains the preferred approach because it deters and detects postlaunch noncompliance without unduly slowing beneficial updates. The analysis identifies when regulatory flexibility complements rather than compromises oversight and provides a framework for designing approval pathways for adaptive, credence-like products such as those enabled by AI. This paper was accepted by Stylianos Kavadias, entrepreneurship and innovation. Funding: T. Dai acknowledges partial financial support from a Johns Hopkins University Discovery Award (2022–2025), “Purposeful Design for AI-Augmented Healthcare: Harnessing Physician-in-the-Loop Systems to Improve the Patient Journey.” X. Fang acknowledges support from the Maritime and Port Authority Research Fellowship at the Lee Kong Chian School of Business, Singapore Management University. J. Lai acknowledges support from the Presidential Doctoral Fellowship and Impact Doctoral Fellowship awarded by the College of Graduate Research Studies at Singapore Management University. Supplemental Material: The online appendix is available at https://doi.org/10.1287/mnsc.2024.08402 .",
+    "url": "https://doi.org/10.1287/mnsc.2024.08402",
+    "published_date": "2026-12-01",
+    "source": "MS",
+    "first_seen": "2026-12-02",
+    "abstract_missing": false,
+    "summary": "论文关注一类由人工智能（AI）驱动的新产品：它们在进入市场后仍会持续改进，且其真实性能即使在使用过程中也难以被用户和监管者验证，从而带来监管难题——对上市后变更进行额外审查可能抑制产品改进，而放松监管又可能诱发虚报或违规。作者以美国食品药品监督管理局（FDA）针对 AI 医疗器械的 Predetermined Change Control Plan 为现实背景，构建两阶段博弈论模型，比较两种审批路径：一种是上市后更新需重新审批（reclearance）的传统路径，另一种是允许预先设定的更新无需额外审查即可推进的简化路径（streamlined pathway）。分析聚焦于同时具备“自适应”（可在上市后改进）与“信任品式”（credence-like，真实性能难以观察）特征的产品。研究识别出一个反直觉的“Goldilocks zone”（黄金区间）：当改进潜力处于中等水平，或改进潜力很高而监管检测能力处于中等水平时，简化监管反而带来更高的用户福利。其机制是动态的：允许预设更新免于重新审批提高了上市后改进的回报，而由于初始批准决定了对该更新机会的准入，这同时也会增强企业在上市之初如实报告的激励。相反，当改进潜力很高且检测能力很强时，重新审批仍是更优选择，因为它既能威慑并发现上市后的不合规行为，又不会过度拖延有益更新。该分析刻画了监管灵活性在何种条件下与监管目标互补而非相互损害，并为设计面向 AI 等自适应、信任品式产品的审批路径提供了框架。",
+    "keywords": [
+      "AI医疗器械",
+      "监管审批路径",
+      "博弈论模型",
+      "信息披露",
+      "产品创新"
+    ],
+    "ai_comment": "论文将“上市后持续改进”与“性能不可验证”这两个特征结合进一个两阶段博弈，给出简化监管优于重新审批的非显然条件（Goldilocks zone），并用“初始批准作为更新机会的准入权”这一动态机制解释了放松监管如何反而强化如实报告激励。其价值在于为 AI 自适应产品的审批路径设计提供了可操作的条件性框架，而非一概而论地主张放松或加强监管。",
+    "topic": "其他"
+  },
+  {
+    "id": "10.1111/1475-679x.70100",
+    "title": "Audit Committee Independence and Auditor‐Manager Disputes",
+    "authors": [
+      "Sandra K. Kronenberger",
+      "Sebastian Kronenberger",
+      "Minlei Ye"
+    ],
+    "abstract": "We analyze the role of audit committee (AC) independence in resolving disagreements between management and the auditor regarding financial reporting. Common intuition suggests that the AC must be independent from management to be able to support the auditor against the manager's manipulation attempts. In contrast, we show that some dependence on management can increase shareholder value despite weakening oversight. Dependence can create value through two channels: It can induce higher audit effort in response to increased managerial manipulation and correct ex post inefficiencies in the AC's settling decision. The optimal degree of independence varies with the relative costs of overinvestment and underinvestment. We further show that dependence can affect real activities by increasing managers' incentives to exert productive effort. Our analysis highlights how strategic interactions among the AC, auditor, and manager shape the impact of AC independence on shareholder value.",
+    "url": "https://onlinelibrary.wiley.com/doi/10.1111/1475-679x.70100",
+    "published_date": "2026-12-01",
+    "source": "JAR",
+    "first_seen": "2026-12-02",
+    "abstract_missing": false,
+    "summary": "本文研究审计委员会（AC）独立性在解决管理层与审计师之间关于财务报告的分歧中所起的作用。与“审计委员会必须独立于管理层才能支持审计师对抗管理层操纵”的常见直觉不同，论文表明，一定程度依赖管理层尽管会削弱监督，却可能提高股东价值。这种依赖通过两个渠道创造价值：一是促使审计师因管理层操纵增加而付出更高审计努力；二是纠正审计委员会事后和解决策中的低效率。最优独立性程度取决于过度投资与投资不足的相对成本。论文进一步表明，依赖管理层还能通过增强管理层投入生产性努力的激励来影响真实活动。整体分析揭示了审计委员会、审计师与管理层之间的策略互动如何塑造审计委员会独立性对股东价值的影响。",
+    "keywords": [
+      "审计委员会独立性",
+      "审计师与管理层分歧",
+      "股东价值",
+      "公司治理",
+      "代理理论"
+    ],
+    "ai_comment": "论文挑战了“审计委员会越独立越好”的直觉，指出适度依赖管理层可通过审计努力与事后决策效率两条渠道提升股东价值，并将真实活动激励纳入分析，深化了对审计委员会、审计师与管理层策略互动的理解。",
+    "topic": "公司治理"
+  },
+  {
+    "id": "10.1111/1475-679x.70094",
+    "title": "The Impact of the New Revenue Standard on Accruals Quality: An Analysis of ASC 606 and ASC 340‐40",
+    "authors": [
+      "Huiyu He"
+    ],
+    "abstract": "The new revenue standard (ASU 2014‐09, codified in ASC 606 and ASC 340‐40) establishes a comprehensive framework to account for contracts with customers, replacing most existing revenue recognition rules. Using as‐reported data to construct aggregate accruals that are potentially affected by the new revenue standard (i.e., sales‐related accruals), I find that the new revenue standard significantly improves the quality of sales‐related accruals on average, as measured by future cash flow predictability. The improvement comes from both the revenue guidance (ASC 606) and the cost guidance (ASC 340‐40). Within the five‐step framework of ASC 606, each step contributes to the improvement to varying degrees. Further analysis indicates that the improvement persists across firms with different accounting impacts. As corroborative evidence, I find that the new revenue standard enhances revenue‐expense matching and reduces a structurally estimated accrual error. Collectively, the results suggest that the new revenue standard achieves its objective of providing a robust framework for recognizing revenue across transactions and industries.",
+    "url": "https://onlinelibrary.wiley.com/doi/10.1111/1475-679x.70094",
+    "published_date": "2026-12-01",
+    "source": "JAR",
+    "first_seen": "2026-12-02",
+    "abstract_missing": false,
+    "summary": "本文研究新收入准则（ASU 2014-09，编入 ASC 606 与 ASC 340-40）对权责发生制应计（accruals）质量的影响。作者使用报表原始数据构造可能受新准则影响的汇总应计，即与销售相关的应计（sales-related accruals），并以未来现金流可预测性衡量应计质量。研究发现，新收入准则整体上显著提升了销售相关应计的质量，而且这一改善同时来自收入指引（ASC 606）与成本指引（ASC 340-40）。在 ASC 606 的五步框架内，每一步都对改善有不同程度的贡献。进一步分析表明，这一改善在会计影响不同的公司之间均持续存在。作为佐证，作者还发现新收入准则增强了收入与费用的配比（revenue-expense matching），并降低了通过结构模型估计的应计误差。总体而言，结果表明新收入准则实现了其目标，即为跨交易和跨行业的收入确认提供一个稳健的框架。",
+    "keywords": [
+      "收入准则",
+      "应计质量",
+      "ASC 606",
+      "收入费用配比",
+      "现金流可预测性"
+    ],
+    "ai_comment": "论文利用报表数据构造直接受准则影响的销售相关应计，并把改善来源分解到 ASC 606 五步框架与 ASC 340-40 成本指引，为准则的实际效果提供了细致的经验证据。",
+    "topic": "会计与信息披露"
+  },
+  {
     "id": "w36084",
     "title": "What Would Jeeves Do? Inflation Expectations, AI Advice, and Household Spending",
     "authors": [
@@ -144,6 +218,82 @@
     ],
     "ai_comment": "论文将路径依赖与企业自我选择机制嵌入 Schumpeterian 增长框架，并用德国金融危机前后的绿色专利因果证据相互印证，为“融资约束如何拖慢技术转型”提供了可量化的解释。",
     "topic": "宏观金融"
+  },
+  {
+    "id": "10.1287/mnsc.2025.05255",
+    "title": "Data-Innovation Complementarity and Firm Growth",
+    "authors": [
+      "Anastassia Fedyk",
+      "Orlando Gomes",
+      "Roxana Mihet",
+      "Kumar Rishabh"
+    ],
+    "abstract": "Data are productive only when firms possess the complementary capabilities needed to secure, process, and redeploy them across activities. We study one such capability: data-innovation complementarity, defined as the extent to which data-security specialists are embedded in a firm’s nonsecurity R&D teams. Using inventor-level patent data, we measure this integration and exploit staggered adoption of U.S. Data Breach Notification Laws, which raise the cost of mishandling personal data. High-complementarity firms respond by increasing patenting, including product, process, and AI innovation, and largely avoid the postregulatory contraction in assets and market value observed among low-complementarity firms. Mechanism tests show that both groups increase attention to data security, but only high-complementarity firms redeploy security specialists and reuse data-security knowledge in nonsecurity patents. We show why organization matters in the data economy: data governance creates innovation and resilience when data-security expertise becomes reusable innovation capital. This paper has been accepted by Lin William Cong for the Special Issue on AI for Finance and Business Decisions. Funding: R. Mihet acknowledges generous financial support for this project from The Sandoz Family Foundation – Monique de Meuron Programme. Additional support was provided by the Swiss Finance Institute and the University of Lausanne for conference travel to present the research, and the University of Neuchâtel for open access publication costs. Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2025.05255 .",
+    "url": "https://doi.org/10.1287/mnsc.2025.05255",
+    "published_date": "2026-11-30",
+    "source": "MS",
+    "first_seen": "2026-12-02",
+    "abstract_missing": false,
+    "summary": "论文关注的核心问题是：数据只有在企业具备相应互补能力时才能转化为生产力。作者提出并度量了一种具体的互补能力——data-innovation complementarity，即数据安全专家被嵌入企业非安全类研发团队的程度；借助发明人层面的专利数据构造该整合度指标，并利用美国各州 Data Breach Notification Laws 交错采纳（staggered adoption）所带来的个人信息处理成本上升作为外生冲击进行识别。结果显示，高互补性企业在监管出台后反而增加专利产出，覆盖产品创新、工艺创新以及 AI 创新，并基本避免了低互补性企业在监管后所出现的资产规模与市场价值收缩。机制检验表明，两类企业在监管后都提升了对数据安全的关注，但只有高互补性企业真正重新配置安全专家、并在非安全类专利中复用数据安全相关知识。作者据此强调组织形态在数据经济中的重要性：当数据安全专业知识能够转化为可复用的创新资本时，数据治理才同时带来创新与韧性。",
+    "keywords": [
+      "数据-创新互补性",
+      "数据安全",
+      "专利",
+      "企业成长",
+      "AI创新"
+    ],
+    "ai_comment": "论文的亮点在于把“数据安全专家嵌入研发团队”这一组织特征做成发明人层面的可测量指标，并借 Data Breach Notification Laws 的交错采纳实现较干净的因果识别，从而把数据治理从合规成本叙事转为创新资本叙事。",
+    "topic": "公司金融"
+  },
+  {
+    "id": "10.1287/mnsc.2024.07616",
+    "title": "Factor Analysis for Large Nonstationary Panels with Endogenous Missingness and Applications to Causal Inference",
+    "authors": [
+      "Junting Duan",
+      "Markus Pelger",
+      "Ruoxuan Xiong"
+    ],
+    "abstract": "This paper studies the imputation and inference for large-dimensional nonstationary panel data with general missing observations. Our novel method, within-transform-principal component analysis (wi-PCA), transforms the data under endogenous missingness to remove nonstationarities and heterogeneous mean effects before estimating an approximate latent factor structure with PCA. This within-transformation is equivalent to estimating two-way nonstationary fixed effects separately from the latent factor structure. Our approach allows for one of the most general and broadly applicable models for data generation and missing patterns in the factor modeling literature. We provide entry-wise inferential theory for the values imputed with wi-PCA. The key application of wi-PCA is the estimation of counterfactuals on causal panels, where we allow for two-way endogenous treatment effects, time trends, and general latent confounders. In an empirical study of the liberalization of marijuana, we show that wi-PCA yields more accurate estimates of treatment effects and more credible economic conclusions compared with its two special cases of conventional difference-in-differences and PCA. This paper has been accepted by Will Cong for the Virtual Special Issue on AI for Finance and Business Decisions. Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2024.07616 .",
+    "url": "https://doi.org/10.1287/mnsc.2024.07616",
+    "published_date": "2026-11-30",
+    "source": "MS",
+    "first_seen": "2026-12-02",
+    "abstract_missing": false,
+    "summary": "本文研究具有一般性缺失观测的大维度非平稳面板数据的插补与推断问题。作者提出一种新方法——组内变换主成分分析（within-transform-principal component analysis, wi-PCA）：在内生缺失机制下先对数据做组内变换，以剔除非平稳性和异质性均值效应，再用 PCA 估计近似的潜在因子结构；该组内变换等价于将两维非平稳固定效应与潜在因子结构分开估计。该方法所容许的数据生成过程与缺失模式，是因子模型文献中最一般、适用范围最广的设定之一。作者给出了 wi-PCA 插补值的逐元素（entry-wise）推断理论。wi-PCA 的核心应用是在因果面板上估计反事实，其框架允许两维内生处理效应、时间趋势以及一般性的潜在混杂因子。在关于大麻合法化的实证研究中，作者表明：与常规双重差分（difference-in-differences）和 PCA 这两个特例相比，wi-PCA 给出的处理效应估计更准确，经济结论也更可信。该文已被 Will Cong 接收，收入“AI for Finance and Business Decisions”虚拟专刊。",
+    "keywords": [
+      "非平稳面板",
+      "缺失数据",
+      "主成分分析",
+      "因果推断",
+      "双重差分"
+    ],
+    "ai_comment": "论文把非平稳因子模型、内生缺失与因果面板反事实估计统一进 wi-PCA 框架，并给出逐元素推断理论，方法上的普适性是其突出亮点；大麻合法化的实证也显示它相对 DID 与 PCA 能给出更可信的结论。",
+    "topic": "金融计量/机器学习"
+  },
+  {
+    "id": "10.1093/rfs/hhag102",
+    "title": "A Sparsity Test of the Factor Loading Matrix: A Diagnostic Tool in Asset Pricing",
+    "authors": [
+      "Junnan He",
+      "Lingxiao Zhao",
+      "Guofu Zhou"
+    ],
+    "abstract": "We propose a novel test for sparsity in the factor loading matrix of characteristic-based asset pricing models. The test assesses whether cross-sectional return comovement can be explained by a small number of factors or requires a high-dimensional factor structure. Applying the test to a broad range of models, we find that at least 15 to 110 factors are needed, far exceeding conventional expectations. Our findings provide strong evidence against sparsity in factor loading matrices and challenge the prevailing view that a few factors suffice to explain asset returns, highlighting the importance of rich factor structures in asset pricing.",
+    "url": "https://doi.org/10.1093/rfs/hhag102",
+    "published_date": "2026-11-30",
+    "source": "RFS",
+    "first_seen": "2026-12-02",
+    "abstract_missing": false,
+    "summary": "本文针对基于特征（characteristic-based）的资产定价模型，提出了一种检验因子载荷矩阵（factor loading matrix）稀疏性的新方法。该检验用于判断横截面收益的联动（comovement）能否由少数因子解释，还是需要高维因子结构。作者将检验应用于一系列广泛的模型，结果发现至少需要 15 到 110 个因子，远超传统预期。这些发现提供了反对因子载荷矩阵稀疏性的有力证据，挑战了“少数因子足以解释资产收益”的主流观点，并凸显了丰富因子结构在资产定价中的重要性。",
+    "keywords": [
+      "因子载荷矩阵",
+      "稀疏性检验",
+      "资产定价",
+      "高维因子结构",
+      "横截面收益"
+    ],
+    "ai_comment": "论文把“因子载荷是否稀疏”从建模假设变成可检验的统计命题，为资产定价模型设定提供了实用的诊断工具；其结论——所需因子数量远超预期——对“少数因子即可解释收益”的传统认知构成有力挑战。",
+    "topic": "资产定价"
   },
   {
     "id": "10.1016/j.jfineco.2026.104406",
@@ -29102,6 +29252,25 @@
     "topic": "其他"
   },
   {
+    "title": "The Price of Conviction",
+    "authors": [
+      "Christian L. Goulding",
+      "Campbell R. Harvey",
+      "Hrvoje Kurtović"
+    ],
+    "abstract": "",
+    "url": "https://doi.org/10.2139/ssrn.7571098",
+    "published_date": "2026-01-01",
+    "source": "SSRN",
+    "doi": "10.2139/ssrn.7571098",
+    "first_seen": "2026-12-02",
+    "abstract_missing": true,
+    "summary": "⚠️ 未能获取本文摘要（可能尚未发布或抓取失败），暂无自动摘要总结，请点击下方原文链接阅读。",
+    "keywords": [],
+    "ai_comment": "",
+    "topic": "其他"
+  },
+  {
     "id": "10.1093/rfs/hhaf114",
     "title": "When Two Become One: Foreign Capital and Household Credit Expansion",
     "authors": [
@@ -54421,6 +54590,25 @@
     "source": "SSRN",
     "doi": "10.2139/ssrn.5763222",
     "first_seen": "2026-11-10",
+    "abstract_missing": true,
+    "summary": "⚠️ 未能获取本文摘要（可能尚未发布或抓取失败），暂无自动摘要总结，请点击下方原文链接阅读。",
+    "keywords": [],
+    "ai_comment": "",
+    "topic": "其他"
+  },
+  {
+    "title": "Productivity Enables Security: The Economics of Blockchain Settlement",
+    "authors": [
+      "Campbell R. Harvey",
+      "Kose John",
+      "Fahad Saleh"
+    ],
+    "abstract": "",
+    "url": "https://doi.org/10.2139/ssrn.5868863",
+    "published_date": "2025-01-01",
+    "source": "SSRN",
+    "doi": "10.2139/ssrn.5868863",
+    "first_seen": "2026-12-02",
     "abstract_missing": true,
     "summary": "⚠️ 未能获取本文摘要（可能尚未发布或抓取失败），暂无自动摘要总结，请点击下方原文链接阅读。",
     "keywords": [],
