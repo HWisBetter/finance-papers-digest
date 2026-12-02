@@ -1,5 +1,29 @@
 [
   {
+    "id": "10.1016/j.jfineco.2026.104414",
+    "title": "Corporate bond flipping",
+    "authors": [
+      "Stanislava Nikolova",
+      "Liying Wang"
+    ],
+    "abstract": "We provide the first empirical evidence on corporate bond flipping and the strategies underwriters employ to limit it. Analyzing 2002–2018 insurer trades, we estimate that flipping accounts for 30% of trading volume during the first two trading days. When insurers flip to an offering’s underwriters, they receive less profitable allocations in these underwriters’ subsequent offerings, which helps explain why they avoid flipping to the underwriters even when offered better prices. Additionally, underwriters strategically allocate potentially cold offerings to relationship investors, who receive larger allocations and flip less in these offerings. Underwriters who fail to limit flipping are less likely to be rehired for the issuer’s subsequent offerings. Collectively, our findings suggest that underwriters limit flipping by using their allocation discretion strategically.",
+    "url": "https://doi.org/10.1016/j.jfineco.2026.104414",
+    "published_date": "2026-12-02",
+    "source": "JFE",
+    "first_seen": "2026-12-03",
+    "abstract_missing": false,
+    "summary": "本文首次提供了关于公司债券倒卖（corporate bond flipping）的实证证据，并考察承销商用来限制这一行为的策略。研究使用 2002–2018 年保险公司的交易数据，估计在新债上市后的前两个交易日中，flipping 约占交易量的 30%。研究发现，当保险公司把债券倒卖给发行的承销商时，它们在这些承销商后续的发行中会获得利润更低的配售份额，这有助于解释为什么即便承销商给出更好的价格，这些投资者仍会避免向承销商倒卖。此外，承销商会策略性地把可能需求不足（cold）的发行配售给关系型投资者，而后者在这些发行中获得更大的配售份额、倒卖行为也更少。未能有效限制 flipping 的承销商，在发行人后续发行中被继续聘用的可能性更低。总体而言，这些发现表明承销商通过策略性地运用配售自主权（allocation discretion）来限制 flipping。",
+    "keywords": [
+      "公司债券",
+      "债券倒卖",
+      "承销商",
+      "配售自主权",
+      "关系型投资者"
+    ],
+    "ai_comment": "论文首次系统刻画了公司债券一级市场中的 flipping 现象，并把承销商的配售权、关系型投资者与后续聘任联系起来，揭示出配售自主权可作为约束短期套利行为的治理工具，对理解债券承销与一级市场配置效率具有增量贡献。",
+    "topic": "银行与金融中介"
+  },
+  {
     "id": "10.1287/mnsc.2024.08402",
     "title": "Regulating Adaptive New Products: Can Less Oversight Lead to Better Development Practices?",
     "authors": [
@@ -72,6 +96,32 @@
     ],
     "ai_comment": "论文利用报表数据构造直接受准则影响的销售相关应计，并把改善来源分解到 ASC 606 五步框架与 ASC 340-40 成本指引，为准则的实际效果提供了细致的经验证据。",
     "topic": "会计与信息披露"
+  },
+  {
+    "id": "10.1016/j.jfineco.2026.104416",
+    "title": "Market power in small business lending: A two-dimensional bunching approach",
+    "authors": [
+      "Natalie Cox",
+      "Ernest Liu",
+      "Daniel Morrison",
+      "Sergio A. Cristovao Nascimento"
+    ],
+    "abstract": "Do government-funded guarantees and interest rate caps primarily benefit borrowers or lenders, under imperfect competition? We study how bank concentration impacts the effectiveness of these policy interventions in the small business loan market. Using data from the Small Business Administration’s (SBA) Express Loan Program, we estimate a tractable model of bank competition with endogenous interest rates, loan size, and take-up. We introduce a novel methodology that exploits loan “bunching” in the two-dimensional contract space of loan size and interest rates, utilizing a discontinuity in the SBA’s interest rate cap. In concentrated markets, we estimate that moderately tightening the lending rate cap to a uniform 1.25% across all loan sizes would increase borrower surplus by 3.9%, even though some loans would not be feasible under the program’s terms. In concentrated markets with a 50% loan guarantee, each government dollar spent raises borrower surplus by $0.88, boosts lender surplus by $0.11, and generates $0.01 of deadweight loss.",
+    "url": "https://doi.org/10.1016/j.jfineco.2026.104416",
+    "published_date": "2026-12-01",
+    "source": "JFE",
+    "first_seen": "2026-12-03",
+    "abstract_missing": false,
+    "summary": "论文研究在存在不完全竞争的情况下，政府提供的贷款担保与利率上限究竟主要惠及借款人还是贷款人，并考察银行集中度如何影响这些政策干预在小企业贷款市场中的有效性。作者使用美国小企业管理局（SBA）Express Loan Program 的数据，估计了一个可处理的银行竞争模型，模型内生化利率、贷款规模与贷款接受率（take-up）。方法上，论文提出一种新的二维 bunching 方法，利用 SBA 利率上限处的不连续性，在贷款规模与利率构成的二维合同空间中识别贷款“堆积”。主要发现是：在集中度较高的市场中，将贷款利率上限温和收紧至所有贷款规模统一的 1.25%，可使借款人剩余增加 3.9%，尽管部分贷款在该项目条款下将不再可行；在集中市场中，若提供 50% 的贷款担保，政府每支出 1 美元，可使借款人剩余增加 0.88 美元、贷款人剩余增加 0.11 美元，并产生 0.01 美元的无谓损失。",
+    "keywords": [
+      "小企业贷款",
+      "银行市场势力",
+      "利率上限",
+      "贷款担保",
+      "SBA"
+    ],
+    "ai_comment": "论文的亮点在于利用 SBA 利率上限断点，在贷款规模与利率的二维合同空间中识别贷款 bunching，并据此估计银行竞争与政策归宿；其量化结果表明，在集中市场中利率上限与贷款担保的受益者并不均等，具有明确的政策含义。",
+    "topic": "银行与金融中介"
   },
   {
     "id": "w36084",
@@ -29264,6 +29314,25 @@
     "source": "SSRN",
     "doi": "10.2139/ssrn.7571098",
     "first_seen": "2026-12-02",
+    "abstract_missing": true,
+    "summary": "⚠️ 未能获取本文摘要（可能尚未发布或抓取失败），暂无自动摘要总结，请点击下方原文链接阅读。",
+    "keywords": [],
+    "ai_comment": "",
+    "topic": "其他"
+  },
+  {
+    "title": "Residual Complexity",
+    "authors": [
+      "Svetlana Bryzgalova",
+      "Alexander Dickerson",
+      "Christian Julliard"
+    ],
+    "abstract": "",
+    "url": "https://doi.org/10.2139/ssrn.7771622",
+    "published_date": "2026-01-01",
+    "source": "SSRN",
+    "doi": "10.2139/ssrn.7771622",
+    "first_seen": "2026-12-03",
     "abstract_missing": true,
     "summary": "⚠️ 未能获取本文摘要（可能尚未发布或抓取失败），暂无自动摘要总结，请点击下方原文链接阅读。",
     "keywords": [],
@@ -94904,6 +94973,24 @@
     "source": "SSRN",
     "doi": "10.2139/ssrn.637301",
     "first_seen": "2026-11-05",
+    "abstract_missing": true,
+    "summary": "⚠️ 未能获取本文摘要（可能尚未发布或抓取失败），暂无自动摘要总结，请点击下方原文链接阅读。",
+    "keywords": [],
+    "ai_comment": "",
+    "topic": "其他"
+  },
+  {
+    "title": "Persuasion in Finance",
+    "authors": [
+      "Sendhil Mullainathan",
+      "Andrei Shleifer"
+    ],
+    "abstract": "",
+    "url": "https://doi.org/10.2139/ssrn.864686",
+    "published_date": "2005-01-01",
+    "source": "SSRN",
+    "doi": "10.2139/ssrn.864686",
+    "first_seen": "2026-12-03",
     "abstract_missing": true,
     "summary": "⚠️ 未能获取本文摘要（可能尚未发布或抓取失败），暂无自动摘要总结，请点击下方原文链接阅读。",
     "keywords": [],
