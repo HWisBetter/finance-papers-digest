@@ -1,5 +1,102 @@
 [
   {
+    "id": "10.1287/mnsc.2025.02581",
+    "title": "Central Bank Digital Currency and Banking Choices",
+    "authors": [
+      "Jiaqi Li",
+      "Andrew Usher",
+      "Yu Zhu"
+    ],
+    "abstract": "How would households allocate their liquid assets between a central bank digital currency (CBDC) and bank deposits, and to what extent would a CBDC crowd out bank deposits? By developing and estimating a structural model, we find that two non-price design attributes are important determinants of CBDC adoption and deposit crowding out: interoperability with banks, which allows CBDC holders to manage financial products offered by participating banks through a unified interface, and access to a network of service locations. CBDC design also has distributional consequences; service locations raise adoption and surplus more for rural households, whereas remuneration matters more for high-income households. Finally, a relatively high CBDC holding limit can substantially reduce deposit crowding out while only modestly reducing depositor welfare. This paper was accepted by Will Cong, finance. Funding: Y. Zhu acknowledges support from the Natural Science Foundation of China [Grant 72192801]. Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2025.02581 .",
+    "url": "https://doi.org/10.1287/mnsc.2025.02581",
+    "published_date": "2026-12-03",
+    "source": "MS",
+    "first_seen": "2026-12-04",
+    "abstract_missing": false,
+    "summary": "论文关注家庭如何在央行数字货币（CBDC）与银行存款之间配置流动性资产，以及 CBDC 会在多大程度上挤出银行存款。作者构建并估计了一个结构性模型来回答这一问题。研究发现，两个非价格类设计属性是决定 CBDC 采用率与存款挤出程度的重要因素：一是与银行之间的互操作性，即 CBDC 持有者可以通过统一界面管理参与银行提供的金融产品；二是能够接入服务网点网络。CBDC 的设计还会带来分配效应：服务网点对农村家庭采用率与福利剩余的提升更大，而利息（remuneration）对高收入家庭更为重要。最后，相对较高的 CBDC 持有上限可以在仅小幅降低储户福利的情况下显著减少对银行存款的挤出。",
+    "keywords": [
+      "CBDC",
+      "银行存款",
+      "结构性模型",
+      "互操作性",
+      "普惠金融"
+    ],
+    "ai_comment": "论文将 CBDC 设计从价格维度扩展到互操作性与服务网点等非价格属性，并量化其分配效应与持有上限带来的政策权衡，为 CBDC 的机制设计与存款挤出评估提供了结构化、可校准的依据。",
+    "topic": "银行与金融中介"
+  },
+  {
+    "id": "10.1111/jofi.70105",
+    "title": "Making Money",
+    "authors": [
+      "Gary B. Gorton",
+      "Chase P. Ross",
+      "Sharon Y. Ross"
+    ],
+    "abstract": "It is hard for private agents to produce money that circulates at par with no questions asked about its backing. Stablecoins—digital tokens designed to maintain a stable value—are the newest iteration of privately produced money. We study stablecoins to understand how privately produced money develops a convenience yield. We document that most stablecoins have low, and often negative, convenience yields. We show that four forces help them command a larger convenience yield, namely, aggregate factors, reputation, technology, and dollar demand. Coin‐specific variation in these forces has become increasingly important, helping explain why some stablecoins gain wider adoption.",
+    "url": "https://onlinelibrary.wiley.com/doi/10.1111/jofi.70105",
+    "published_date": "2026-12-03",
+    "source": "JF",
+    "first_seen": "2026-12-04",
+    "abstract_missing": false,
+    "summary": "论文关注私人主体发行、能与面值平价流通且无需质疑其背后支持的货币为何难以实现，并以稳定币（stablecoins，旨在维持价值稳定的数字代币）作为私人货币的最新形态来研究私人货币如何形成便利收益（convenience yield）。作者记录了大多数稳定币的便利收益偏低、且常常为负；进而识别出四种有助于稳定币获得更高便利收益的力量：总体（aggregate）因素、声誉、技术与美元需求。研究发现，这些力量在币种层面的差异变得越来越重要，从而有助于解释为何部分稳定币获得更广泛的采用。",
+    "keywords": [
+      "稳定币",
+      "便利收益",
+      "私人货币",
+      "美元需求",
+      "声誉"
+    ],
+    "ai_comment": "论文把稳定币纳入“私人货币”这一货币经济学框架，用便利收益刻画其货币性溢价，并给出总体因素、声誉、技术与美元需求四类解释，为理解稳定币 adoption 的分化提供了可检验的视角。",
+    "topic": "宏观金融"
+  },
+  {
+    "id": "10.1111/jofi.70104",
+    "title": "Green Capital Requirements: Prudential Regulation, Credit Allocation, and Climate Policy",
+    "authors": [
+      "Martin Oehmke",
+      "Marcus M. Opp"
+    ],
+    "abstract": "We study bank capital requirements as a tool to address climate‐related financial risks and carbon externalities. An increase in capital requirements for high‐emitting firms can reduce lending to clean firms. Such crowding out can occur even under optimal prudential policy when high‐emitting firms become riskier due to increased transition risk. Using capital requirements to reduce carbon externalities may require sacrificing financial stability or prove altogether ineffective. However, capital requirements can play an indirect role by making environmental policy credible. Our model can be applied in any setting in which a capital regulator considers both credit risk and credit allocation.",
+    "url": "https://onlinelibrary.wiley.com/doi/10.1111/jofi.70104",
+    "published_date": "2026-12-03",
+    "source": "JF",
+    "first_seen": "2026-12-04",
+    "abstract_missing": false,
+    "summary": "本文将银行资本要求作为应对气候相关金融风险与碳排放外部性的政策工具加以研究。核心发现是：对高排放企业提高资本要求，反而可能减少对清洁企业的贷款，形成挤出（crowding out）效应；即便在最优审慎政策下，只要高排放企业因转型风险（transition risk）上升而变得风险更高，这种挤出仍会出现。文章进一步指出，若试图用资本要求直接削减碳外部性，可能需要以牺牲金融稳定为代价，甚至可能完全无效；但资本要求可以发挥间接作用——通过提高环境政策的可信度来产生影响。该模型具有一般性，适用于任何资本监管者需同时兼顾信用风险与信贷配置（credit allocation）的情境。",
+    "keywords": [
+      "资本要求",
+      "气候风险",
+      "信贷配置",
+      "审慎监管",
+      "碳外部性"
+    ],
+    "ai_comment": "文章的反直觉之处在于揭示“绿色”资本要求可能挤出清洁企业贷款，并把政策可信度这一间接渠道纳入分析，为审慎监管与气候政策的交互提供了新视角。",
+    "topic": "银行与金融中介"
+  },
+  {
+    "id": "10.1093/rfs/hhag103",
+    "title": "The Development of Domestic Bond Markets",
+    "authors": [
+      "Amanda Dos Santos"
+    ],
+    "abstract": "This paper documents the importance of government debt in facilitating the development of corporate bond markets. Using microlevel data from Brazil, I exploit variation in the supply of government bonds across maturities to estimate the causal effect of government debt on firm issuance. At early stages of development, government debt complements corporate debt: additional debt outstanding at a given maturity causes firms to issue more. Evidence points to government bonds serving as pricing benchmarks, reducing corporate pricing uncertainty. Consistent with this mechanism, as markets mature and government debt levels rise, complementarity shifts to substitution. (JEL E44, F34, G12, G32, H63, O16)",
+    "url": "https://doi.org/10.1093/rfs/hhag103",
+    "published_date": "2026-12-03",
+    "source": "RFS",
+    "first_seen": "2026-12-04",
+    "abstract_missing": false,
+    "summary": "本文研究政府债务对公司债券市场发展的作用，利用巴西的微观层面数据，通过政府债券在不同期限上供给的变化，估计政府债务对企业发债的因果效应。研究发现，在市场发展早期，政府债务与公司债务之间存在互补关系：某一特定期限上政府债务存量的增加会促使企业发行更多债券。证据表明，这一互补性源于政府债券充当定价基准，从而降低了公司债券定价的不确定性。与这一机制相一致，随着市场逐渐成熟、政府债务水平上升，政府债务与公司债务之间的关系由互补转为替代。",
+    "keywords": [
+      "政府债务",
+      "公司债券市场",
+      "定价基准",
+      "期限结构",
+      "挤出效应"
+    ],
+    "ai_comment": "论文利用巴西分期限政府债券供给的外生变动做因果识别，为“政府债券作为定价基准”提供了清晰的微观证据，并刻画了互补向替代的动态转换，对新兴市场债券市场建设具有政策含义。",
+    "topic": "公司金融"
+  },
+  {
     "id": "10.1016/j.jfineco.2026.104414",
     "title": "Corporate bond flipping",
     "authors": [
