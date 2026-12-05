@@ -1,5 +1,55 @@
 [
   {
+    "id": "10.1111/1475-679x.70101",
+    "title": "Incentive Effects of Performance Targets: Evidence from the Field",
+    "authors": [
+      "Martin Artz",
+      "Jens Böke",
+      "Martin Holzhacker",
+      "Michal Matějka"
+    ],
+    "abstract": "Economic theory predicts that the strength of target‐based incentives depends on recent performance and therefore varies within an evaluation period. Our study provides some of the first empirical evidence on this within‐period variation in the incentive effects of targets. Specifically, we use field data on the performance of retail store employees evaluated relative to monthly targets. We exploit exogenous changes in target difficulty due to abnormal weather to show that challenging but achievable targets increase daily sales and that this incentive effect gets stronger as the month unfolds. However, the likelihood that targets remain challenging but achievable gets smaller as the end of the month approaches, and, in combination, these two forces imply that average target‐based incentives are relatively weak both at the beginning and at the end of each period.",
+    "url": "https://onlinelibrary.wiley.com/doi/10.1111/1475-679x.70101",
+    "published_date": "2026-12-05",
+    "source": "JAR",
+    "first_seen": "2026-12-05",
+    "abstract_missing": false,
+    "summary": "论文研究基于目标的激励机制在评估期内是否会随近期业绩而变化。经济理论预测，目标激励的强度取决于近期表现，因此在同一评估期内并不恒定。作者利用零售门店员工相对于月度销售目标的实际业绩数据，借助异常天气造成的外生目标难度变化进行识别，发现具有挑战性但可实现的目标能够提高员工每日销售额，而且这种激励效应随着月份推进而增强。不过，随着月末临近，目标仍然保持“有挑战但可实现”的可能性会下降；这两种力量共同作用，使得每个评估期期初和期末的平均目标激励都相对较弱。研究为“目标激励效应在评估期内存在变异”提供了首批实证证据之一。",
+    "keywords": [
+      "目标激励",
+      "绩效考核",
+      "零售销售",
+      "外生冲击",
+      "现场数据"
+    ],
+    "ai_comment": "论文用零售门店的现场数据和天气造成的外生目标难度变化，识别出目标激励在月度评估期内的动态变化，为理论预测的“期内激励强度变异”提供了难得的因果证据，也提示企业在目标设定与考核节奏上需关注期初、期末激励偏弱的问题。",
+    "topic": "行为金融"
+  },
+  {
+    "id": "10.1111/jofi.70107",
+    "title": "Higher‐Moment Risk",
+    "authors": [
+      "Niels Joachim Gormsen",
+      "Christian Skov Jensen"
+    ],
+    "abstract": "We study time variation in the shape of the distribution of stock returns. In a global sample covering 17 countries, returns are more left‐skewed and fat‐tailed during good times than during bad times. This pattern creates procyclical variation in conditional tail risk, which is the risk of losing several conditional standard deviations of returns. The variation in higher‐moment risk is hard to reconcile with the idea that disaster risk is elevated in bad times, which is otherwise a basic premise of leading disaster‐based asset pricing models.",
+    "url": "https://onlinelibrary.wiley.com/doi/10.1111/jofi.70107",
+    "published_date": "2026-12-04",
+    "source": "JF",
+    "first_seen": "2026-12-05",
+    "abstract_missing": false,
+    "summary": "本文研究股票收益率分布形状随时间的变动规律。作者使用覆盖 17 个国家的全球样本，发现与坏时期相比，经济好时期的股票收益率分布更加左偏且尾部更厚。这一规律导致条件尾部风险（即损失达到数个条件标准差的风险）呈现顺周期变化，也就是好时期反而更高。作者指出，高阶矩风险的这种时变特征难以与「灾难风险在坏时期上升」这一观点相协调，而后者正是主流灾难（disaster）类资产定价模型的基本前提。",
+    "keywords": [
+      "高阶矩风险",
+      "收益率偏度",
+      "尾部风险",
+      "资产定价",
+      "灾难风险"
+    ],
+    "ai_comment": "论文用 17 国长样本揭示出尾部风险呈顺周期这一新典型事实，直接动摇了灾难风险模型「坏时期风险更高」的核心假设，为高阶矩风险的定价研究提供了重要的实证约束。",
+    "topic": "资产定价"
+  },
+  {
     "id": "10.1287/mnsc.2025.02581",
     "title": "Central Bank Digital Currency and Banking Choices",
     "authors": [
