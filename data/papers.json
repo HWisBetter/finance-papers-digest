@@ -1,5 +1,86 @@
 [
   {
+    "id": "10.1111/1475-679x.70099",
+    "title": "Multidimensional Corporate Governance: The Joint Design of Board Structure and Executive Compensation",
+    "authors": [
+      "Kevin D. Chen",
+      "Wayne R. Guay",
+      "Richard A. Lambert"
+    ],
+    "abstract": "This paper provides a theoretical framework for studying the joint design of board structure and executive compensation. The conventional view is that as a board monitors more intensely, there is less of a need for high‐powered equity incentives. However, to monitor effectively, the board also requires more information from the CEO, and without proper incentives, the CEO may not disclose the information. We formalize this intuition and show that CEO equity incentives are determined jointly with board monitoring and advising. In equilibrium, board monitoring intensity can be positively or negatively related to equity incentives, depending on the nature of incentive conflicts. Further, we identify conditions under which board advising intensity and equity compensation are substitutes or complements. Our analysis sheds light on the observed correlations between board structure and executive compensation and offers new testable predictions about how these ubiquitous governance instruments cluster together.",
+    "url": "https://onlinelibrary.wiley.com/doi/10.1111/1475-679x.70099",
+    "published_date": "2026-12-08",
+    "source": "JAR",
+    "first_seen": "2026-12-08",
+    "abstract_missing": false,
+    "summary": "本文构建了一个理论框架，用于研究董事会结构与高管薪酬的联合设计问题。传统观点认为，董事会监督越强，对高能股权激励的需求就越低；但本文指出，董事会若要有效监督，还需要从 CEO 处获取更多信息，而缺乏适当激励时 CEO 可能不愿披露这些信息。作者将这一直觉形式化，证明 CEO 股权激励是与董事会监督和咨询（advising）共同决定的。均衡中，董事会监督强度与股权激励可能正相关也可能负相关，取决于激励冲突的性质。论文进一步给出了董事会咨询强度与股权补偿互为替代品或互补品的条件。该分析有助于解释现实中观察到的董事会结构与高管薪酬之间的相关性，并就这些普遍存在的治理工具如何聚类组合提出了新的可检验预测。",
+    "keywords": [
+      "公司治理",
+      "董事会结构",
+      "高管薪酬",
+      "股权激励",
+      "监督与咨询"
+    ],
+    "ai_comment": "本文将信息获取摩擦引入董事会监督与股权激励的关系，打破了“监督越强、激励越弱”的传统单向直觉，为董事会结构与薪酬的联合聚类提供了统一的理论解释和可检验预测。",
+    "topic": "公司治理"
+  },
+  {
+    "id": "10.1287/mnsc.2024.07984",
+    "title": "The Narrative AI Advantage? A Field Experiment on AI-Augmented Evaluations of Early-Stage Innovations",
+    "authors": [
+      "Jacqueline N. Lane",
+      "Léonard Boussioux",
+      "Charles Ayoubi",
+      "Ying Hao Chen",
+      "Camila Lin",
+      "Rebecca Spens",
+      "Pooja Wagh",
+      "Pei-Hsin Wang"
+    ],
+    "abstract": "How do artificial intelligence (AI)-generated explanations affect human judgment in subjective organizational decisions? We study this question in early-stage innovation screening, where evaluators decide whether to accept or reject uncertain ideas. In a field experiment with 228 evaluators screening 48 real submissions, we compare human-only evaluation, black-box large language model (LLM) recommendations, and the same LLM recommendations paired with narrative explanations. Evaluating decisions against an independent expert benchmark, we find that black-box recommendations improve decision quality, whereas narrative explanations do not, despite inducing higher compliance. This divergence arises because narratives produce asymmetric compliance; evaluators disproportionately follow rejection recommendations, substantially increasing false negatives. Mechanism analyses show that narratives suppress productive overrides by substituting persuasive text for independent verification. More broadly, our findings reveal that LLM explanations do not necessarily improve decision making as effective human-AI collaboration requires designs that preserve rather than supplant independent human judgment. This paper was accepted by Anindya Ghose, information systems. Funding: This work was supported by the Harvard Business School (Division of Research and Faculty Development) and the Laboratory for Innovation Science at Harvard (LISH) at the Digital Data and Design (D3) Institute at Harvard. Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2024.07984 .",
+    "url": "https://doi.org/10.1287/mnsc.2024.07984",
+    "published_date": "2026-12-07",
+    "source": "MS",
+    "first_seen": "2026-12-08",
+    "abstract_missing": false,
+    "summary": "本文研究在主观性的组织决策中，AI 生成的解释会如何影响人类判断。研究情境是早期创新项目的筛选：评估者需要决定是否接受仍有很大不确定性的想法。作者开展了一项田野实验，228 名评估者对 48 份真实提交项目进行评审，并比较三种情形：纯人工评估、仅有黑箱式 LLM 推荐、以及同样的 LLM 推荐附带叙事性解释（narrative explanations）。以独立专家评估作为基准来衡量决策质量，结果发现：黑箱式推荐提升了决策质量，而叙事性解释并未提升决策质量，尽管后者带来了更高的遵从率（compliance）。这一分歧源于叙事性解释造成的不对称遵从：评估者会不成比例地采纳“拒绝”类推荐，从而大幅提高假阴性（false negatives）。机制分析显示，叙事性解释用有说服力的文本替代了评估者自身的独立核查，因此抑制了本可带来积极效果的“推翻建议”（productive overrides）。更广泛地看，研究表明 LLM 解释并不必然改善决策；有效的人机协作需要一种设计，即保留而不是取代人类的独立判断。",
+    "keywords": [
+      "人机协作",
+      "LLM",
+      "算法解释",
+      "创新筛选",
+      "田野实验"
+    ],
+    "ai_comment": "论文用田野实验而非实验室情境，清晰区分“黑箱推荐”与“附带叙事解释的推荐”，并揭示解释反而通过不对称遵从与抑制独立核查损害决策质量，对人机协作与可解释 AI 的设计具有反直觉且重要的警示意义。",
+    "topic": "金融计量/机器学习"
+  },
+  {
+    "id": "10.1287/mnsc.2024.06088",
+    "title": "Capturing Firm Economic Events",
+    "authors": [
+      "Khrystyna Bochkay",
+      "Roman Chychyla",
+      "Anthony Joffre",
+      "Jake Krupa"
+    ],
+    "abstract": "A prevalent challenge in the disclosure literature is disentangling firms’ disclosure choices from the changes in firm economics and governance that drive them. To better capture such changes, we propose a parsimonious and dynamic measure based on the frequency of event-driven 8-K items. We validate the measure by showing that it is associated with changes in future firm performance and market participants’ uncertainty about that performance. We further show that the measure is significantly associated with changes in firms’ mandatory and voluntary disclosures and is incremental to traditional measures of firm performance, complexity, operations, disclosure, and historical uncertainty. Finally, using two existing disclosure settings, we demonstrate that incorporating our measure attenuates established disclosure effects by 28%–43%, sharpening empirical identification of disclosure choices. Overall, our measure helps researchers separate disclosure choices from the firm changes that drive them. This paper was accepted by Eric So, accounting. Funding: Funding for publication was provided, in part, by Tulane’s Supporting Impactful Publications (SIP) Program. Supplemental Material: The online appendices and data files are available at https://doi.org/10.1287/mnsc.2024.06088 .",
+    "url": "https://doi.org/10.1287/mnsc.2024.06088",
+    "published_date": "2026-12-07",
+    "source": "MS",
+    "first_seen": "2026-12-08",
+    "abstract_missing": false,
+    "summary": "本文针对信息披露文献中的一个普遍难题：企业的披露选择往往与其背后驱动披露的公司经济与治理变化纠缠在一起，难以区分。作者提出一个简洁且动态的度量指标，基于事件驱动的 8-K 条目出现频率来刻画公司经济事件的变化。验证方面，该指标与未来公司绩效的变化以及市场参与者对该绩效的不确定性相关；该指标还与公司强制性与自愿性披露的变化显著相关，并且在控制了传统的公司绩效、复杂性、经营、披露和历史不确定性等度量之后仍具有增量解释力。最后，作者利用两个已有的披露研究情境表明，纳入该指标后，既有披露效应会减弱 28%–43%，从而改善披露选择的实证识别。总体而言，该指标有助于研究者将披露选择与驱动披露的公司变化区分开来。",
+    "keywords": [
+      "信息披露",
+      "8-K",
+      "公司经济事件",
+      "实证识别",
+      "不确定性"
+    ],
+    "ai_comment": "论文的亮点在于用事件驱动的 8-K 条目频率构造了一个简洁、动态且易复制的公司经济变化度量，并通过绩效、不确定性与披露行为多维度验证其有效性；更实用的是，它量化了纳入该度量后既有披露效应缩水 28%–43%，为披露文献中遗漏变量与识别问题提供了直接可行的改进方案。",
+    "topic": "会计与信息披露"
+  },
+  {
     "id": "10.1111/1475-679x.70101",
     "title": "Incentive Effects of Performance Targets: Evidence from the Field",
     "authors": [
