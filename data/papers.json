@@ -1,5 +1,54 @@
 [
   {
+    "id": "10.1111/jofi.70109",
+    "title": "Eliciting Expectations",
+    "authors": [
+      "Samuel M. Hartzmark",
+      "Abigail B. Sussman"
+    ],
+    "abstract": "We document how variation in question format used to elicit beliefs of percentage changes (e.g., return expectations) influences reported beliefs. We provide a ground truth distribution and vary whether participants directly report beliefs or build a distribution. Participants accurately report differences in means and volatilities irrespective of method. For levels, directly asking for means induces large positive bias and significant noise. Volatilities from confidence intervals are unreliable. Reporting full distributions yields more accurate means and volatilities. Our analysis highlights the validity and limitations of survey evidence for finance applications and helps researchers effectively design surveys and interpret their results.",
+    "url": "https://onlinelibrary.wiley.com/doi/10.1111/jofi.70109",
+    "published_date": "2026-12-09",
+    "source": "JF",
+    "first_seen": "2026-12-09",
+    "abstract_missing": false,
+    "summary": "论文考察了在 eliciting beliefs（信念提取）时，问题格式的差异如何影响受访者报告的、关于百分比变化（例如收益率预期）的主观信念。作者构建了一个具有 ground truth（真实基准分布）的实验环境：一部分受访者直接报告信念，另一部分受访者则通过构建完整分布来表达信念。结果显示，无论采用哪种方法，受访者都能准确报告不同情形之间在均值与波动率上的差异；但在水平值（levels）上，直接询问均值会引入较大的正向偏差和显著噪声，而由 confidence intervals（置信区间）推算出的波动率并不可靠。相比之下，让受访者报告完整的分布，能得到更准确的均值和波动率。该分析揭示了基于调查的金融研究证据的有效性与局限，并为研究者如何设计调查问卷、如何解读调查结果提供了实用指导。",
+    "keywords": [
+      "主观预期",
+      "调查设计",
+      "信念提取",
+      "收益率预期",
+      "置信区间"
+    ],
+    "ai_comment": "论文用可对照的 ground truth 分布系统比较了不同信念提取格式，明确指出直接询问均值与用置信区间推算波动率这两种常见做法的系统性偏误，为金融调查研究中问卷设计与结果解读提供了可操作的规范依据。",
+    "topic": "行为金融"
+  },
+  {
+    "id": "10.1287/mnsc.2025.03376",
+    "title": "Domestic Climate Policy and Cross-Border Lending",
+    "authors": [
+      "Emanuela Benincasa",
+      "Gazi Kabaş",
+      "Steven Ongena"
+    ],
+    "abstract": "We document that banks respond to higher domestic climate policy stringency by extending relatively more cross-border lending. Using loan fixed effects to control for loan demand, we find that the positive effect increases as the borrower country becomes less stringent and is absent if the borrower country is more stringent, consistent with a race to the bottom. Furthermore, climate policy stringency decreases loan supply to domestic borrowers with high carbon risk while increasing loan supply to high-risk borrowers abroad. Our results suggest that cross-border lending enables lenders to exploit the lack of global coordination in climate policies. This paper was accepted by Caroline Flammer, sustainability. Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2025.03376 .",
+    "url": "https://doi.org/10.1287/mnsc.2025.03376",
+    "published_date": "2026-12-08",
+    "source": "MS",
+    "first_seen": "2026-12-09",
+    "abstract_missing": false,
+    "summary": "本文研究一国国内气候政策严格程度上升时，银行如何调整跨境贷款。作者利用贷款固定效应控制贷款需求后，发现国内气候政策越严格，银行相对更多地发放跨境贷款；这一正向效应随借款国气候政策变得更为宽松而增强，而当借款国政策更严格时则不存（与“逐底竞争”（race to the bottom）一致）。进一步地，气候政策严格程度会降低对国内高碳风险借款人的贷款供给，同时增加对海外高风险借款人的贷款供给。作者据此认为，跨境贷款使贷款人得以利用全球气候政策缺乏协调这一空隙。",
+    "keywords": [
+      "气候政策",
+      "跨境贷款",
+      "银行信贷供给",
+      "碳风险",
+      "逐底竞争"
+    ],
+    "ai_comment": "论文将气候政策严格程度的跨国差异与银行跨境信贷配置直接联系起来，并用贷款固定效应识别需求之外的供给效应，为“碳泄漏”与监管套利提供了金融中介层面的新证据；其对高碳借款人国内外贷款此消彼长的刻画尤具政策含义。",
+    "topic": "银行与金融中介"
+  },
+  {
     "id": "10.1111/1475-679x.70099",
     "title": "Multidimensional Corporate Governance: The Joint Design of Board Structure and Executive Compensation",
     "authors": [
@@ -23,6 +72,32 @@
     ],
     "ai_comment": "本文将信息获取摩擦引入董事会监督与股权激励的关系，打破了“监督越强、激励越弱”的传统单向直觉，为董事会结构与薪酬的联合聚类提供了统一的理论解释和可检验预测。",
     "topic": "公司治理"
+  },
+  {
+    "id": "10.1093/rfs/hhag107",
+    "title": "Capital Controls, Corporate Debt, and Real Effects: Evidence from Boom and Crisis Times",
+    "authors": [
+      "Andrea Fabiani",
+      "Martha López Piñeros",
+      "José-Luis Peydró",
+      "Paul Soto"
+    ],
+    "abstract": "We analyze the effects of capital controls on corporate debt and associated real effects. For identification, we exploit a tax on foreign currency (FX) debt inflows in Colombia, the Global Financial Crisis, and firm-level and loan-level administrative data sets. Around the policy change, capital controls reduce FX debt inflows. Firms that borrowed FX from foreign banks cannot fully substitute FX debt with local debt, thereby reducing total corporate debt and imports in the boom. However, results suggest that, by preemptively reducing corporate debt, capital controls boost exports during the subsequent Global Financial Crisis, especially for financially constrained firms. Moreover, capital controls do not alter credit allocation across differently productive firms.",
+    "url": "https://doi.org/10.1093/rfs/hhag107",
+    "published_date": "2026-12-08",
+    "source": "RFS",
+    "first_seen": "2026-12-09",
+    "abstract_missing": false,
+    "summary": "论文研究资本管制对企业债务及其实体经济活动的影响。识别策略利用哥伦比亚对 FX 债务流入征税、全球金融危机以及企业层面和贷款层面的行政数据。政策变化前后，资本管制降低了 FX 债务流入。从外国银行借入 FX 的企业无法用本地债务完全替代 FX 债务，因此在繁荣期总企业债务和进口下降。但结果显示，资本管制通过预先降低企业债务，在随后全球金融危机期间提升出口，对融资约束企业尤其明显。此外，资本管制未改变信贷在不同生产率企业间的配置。",
+    "keywords": [
+      "资本管制",
+      "外币债务",
+      "融资约束",
+      "出口",
+      "全球金融危机"
+    ],
+    "ai_comment": "论文利用哥伦比亚 FX 债务税与危机冲击构建识别，将资本管制的繁荣期成本与危机期收益统一到企业债务和实体出口上，并进一步检验信贷配置效率，具有较强政策含义。",
+    "topic": "国际金融"
   },
   {
     "id": "10.1287/mnsc.2024.07984",
@@ -95238,6 +95313,24 @@
     "source": "SSRN",
     "doi": "10.2139/ssrn.864686",
     "first_seen": "2026-12-03",
+    "abstract_missing": true,
+    "summary": "⚠️ 未能获取本文摘要（可能尚未发布或抓取失败），暂无自动摘要总结，请点击下方原文链接阅读。",
+    "keywords": [],
+    "ai_comment": "",
+    "topic": "其他"
+  },
+  {
+    "title": "Population and Regulation",
+    "authors": [
+      "Casey B. Mulligan",
+      "Andrei Shleifer"
+    ],
+    "abstract": "",
+    "url": "https://doi.org/10.2139/ssrn.485722",
+    "published_date": "2004-01-01",
+    "source": "SSRN",
+    "doi": "10.2139/ssrn.485722",
+    "first_seen": "2026-12-09",
     "abstract_missing": true,
     "summary": "⚠️ 未能获取本文摘要（可能尚未发布或抓取失败），暂无自动摘要总结，请点击下方原文链接阅读。",
     "keywords": [],
