@@ -1,5 +1,57 @@
 [
   {
+    "id": "10.1093/rfs/hhag110",
+    "title": "Household Responses to Phantom Riches",
+    "authors": [
+      "Samuli Knüpfer",
+      "Ville Rantala",
+      "Erkki Vihriälä",
+      "Petra Vokata"
+    ],
+    "abstract": "We study the consequences of investment fraud victimization using unique administrative data on Ponzi scheme investors. A matched control event-study design shows that the victims experience a 6% annual labor income loss. Income first declines when an investor joins the scheme, consistent with distorted beliefs lowering labor supply. The scheme’s collapse triggers a further decrease, which we attribute to financial stress. Investors also face higher indebtedness and tilt their portfolios away from delegated investments. The income loss persists in the long run, equals twice the direct investment loss, and substantially adds to the social cost of fraud. (JEL G11, G40, G51, J22)",
+    "url": "https://doi.org/10.1093/rfs/hhag110",
+    "published_date": "2026-12-11",
+    "source": "RFS",
+    "first_seen": "2026-12-12",
+    "abstract_missing": false,
+    "summary": "论文利用关于庞氏骗局投资者的独特行政数据，研究投资欺诈受害的后果。作者采用匹配对照的事件研究设计（matched control event-study design），发现受害者年均劳动收入损失约 6%。收入下降在投资者加入该骗局时就已开始，这与扭曲的信念降低劳动供给相一致；骗局崩盘后收入进一步下降，作者将其归因于财务压力（financial stress）。受害者还面临更高的负债水平，并使投资组合偏离委托型投资（delegated investments）。收入损失在长期持续存在，规模约为直接投资损失的两倍，显著增加了欺诈的社会成本。",
+    "keywords": [
+      "投资欺诈",
+      "庞氏骗局",
+      "劳动收入",
+      "家庭金融",
+      "事件研究"
+    ],
+    "ai_comment": "论文利用庞氏骗局投资者的独特行政数据，并采用匹配对照的事件研究设计，把欺诈成本从直接投资损失扩展到劳动收入、负债和资产配置等更广泛层面，揭示出“信念扭曲—劳动供给下降—崩盘后财务压力”的双重机制，并量化了远超直接损失的社会成本。",
+    "topic": "家庭金融"
+  },
+  {
+    "id": "10.1093/rfs/hhag108",
+    "title": "The China-U.S. Equity Valuation Gap",
+    "authors": [
+      "Geert Bekaert",
+      "Shuojia Ke",
+      "Xue Wang",
+      "Xiaoyan Zhang"
+    ],
+    "abstract": "The Chinese earnings yield differential relative to U.S. switches from negative to positive around 2009. This aggregate shift masks substantial cross-sectoral variation. Changes in sectoral composition and growth expectations are not important determinants of the variation in China-U.S. valuation differentials. Instead, the key contributors are the cross-sectional and temporal variation in financial openness and ownership structure in China. Financial openness improves the information environment and reduces investor disagreement in China. Ownership structure affects valuation, partly through operating efficiency and speculative trading, whereas the corporate governance channel appears to play a limited role.",
+    "url": "https://doi.org/10.1093/rfs/hhag108",
+    "published_date": "2026-12-11",
+    "source": "RFS",
+    "first_seen": "2026-12-12",
+    "abstract_missing": false,
+    "summary": "本文研究中美股票市场之间的估值差异（以盈利收益率 differential 衡量），并解释这一差异在不同行业与不同时间上的变化来源。论文指出，中国相对美国的盈利收益率差在 2009 年前后由负转正，但这一总体层面的转变掩盖了显著的行业间差异。作者逐一检验了可能的解释：行业构成变化与增长预期并不能重要地解释中美估值差异的变动；真正关键的驱动因素是中国金融开放程度与股权结构在横截面与时间维度上的变化。机制上，金融开放改善了信息环境、降低了中国投资者的分歧（investor disagreement），从而影响估值；股权结构则部分通过经营效率与投机性交易影响估值，而公司治理渠道的作用似乎有限。",
+    "keywords": [
+      "中美估值差异",
+      "盈利收益率",
+      "金融开放",
+      "股权结构",
+      "投资者分歧"
+    ],
+    "ai_comment": "论文将中美估值差异从总量层面拆解到行业与时间维度，并把金融开放的信息环境效应与股权结构的效率、投机渠道并列作为核心解释，为理解新兴市场估值折价提供了新的微观证据；其中公司治理渠道作用有限这一发现尤值得关注。",
+    "topic": "资产定价"
+  },
+  {
     "id": "10.1111/jofi.70108",
     "title": "Carbon Offsets: Decarbonization or Transition‐Washing?",
     "authors": [
@@ -47,6 +99,55 @@
     ],
     "ai_comment": "论文将地方银行融资可得性与重大气候冲击下的适应能力联系起来，利用美国20世纪50年代长期干旱的历史证据，揭示金融在减少气候冲击所致人口外迁中的作用，具有鲜明的政策含义。",
     "topic": "银行与金融中介"
+  },
+  {
+    "id": "10.1093/rfs/hhag109",
+    "title": "U.S. Interest Rate Surprises and Currency Returns",
+    "authors": [
+      "Juan Antolin-Diaz",
+      "Gino Cenedese",
+      "Shangqi Han",
+      "Lucio Sarno"
+    ],
+    "abstract": "Currencies that are more exposed to U.S. monetary policy yield positive average excess returns. This result holds for both monetary policy shocks and central bank information shocks that are identified via sign restrictions on intraday changes in interest rates around Federal Open Market Committee (FOMC) announcements. Currency characteristics help explain the heterogeneity of exposures to shocks across currencies and time. We build exposure indices to gauge this effect around policy announcements. Long-short trading strategies that condition on such exposure indices display positive average excess returns, which are especially large on FOMC days and remain significant even after controlling for currency and equity risk factors. (JEL F31, G12, G15)",
+    "url": "https://doi.org/10.1093/rfs/hhag109",
+    "published_date": "2026-12-10",
+    "source": "RFS",
+    "first_seen": "2026-12-12",
+    "abstract_missing": false,
+    "summary": "论文研究美国货币政策冲击在外汇市场的定价含义：对美国货币政策暴露程度更高的货币，平均而言能获得正的超额收益。作者利用 FOMC 公告前后日内利率变动的符号约束（sign restrictions）识别出两类冲击——货币政策冲击（monetary policy shocks）与中央银行信息冲击（central bank information shocks），并发现上述结果对两类冲击都成立；货币自身的特征有助于解释不同货币、不同时期对冲击暴露程度的异质性。为度量这一效应，作者构建了围绕政策公告的暴露指数（exposure indices），并以这些指数为条件构造多空交易策略，结果显示策略具有正的平均超额收益，且在 FOMC 公告日尤其大，在控制货币风险因子与股票风险因子后依然显著。",
+    "keywords": [
+      "汇率超额收益",
+      "货币政策冲击",
+      "FOMC 公告",
+      "暴露指数",
+      "中央银行信息冲击"
+    ],
+    "ai_comment": "论文的亮点在于用日内利率的符号约束把货币政策冲击与央行信息冲击区分开，并将冲击暴露下沉到货币层面构建可交易的暴露指数，说明外汇风险溢价的一部分可由对美国货币政策的暴露来解释；策略收益在 FOMC 日集中且对货币与股票因子稳健，具有较强说服力。",
+    "topic": "国际金融"
+  },
+  {
+    "id": "10.1016/j.jfineco.2026.104415",
+    "title": "The mortgage credit channel of macroeconomic transmission",
+    "authors": [
+      "Daniel L. Greenwald"
+    ],
+    "abstract": "This paper investigates how payment-to-income (PTI) constraints influence house prices and household leverage. I document that PTI limits were widely binding in the 2010s post-bust period, but virtually unenforced during the 2000s boom period. A structural model reveals that many borrowers optimally choose to be jointly constrained by PTI and loan-to-value (LTV) limits, yielding sharply different demand dynamics from single-constraint models. In general equilibrium, this amplifies shocks affecting PTI constraints and dampens shocks affecting LTV constraints. A relaxation of PTI limits matching the data explains between 34% and 53% of the rise in price-rent ratios over the boom.",
+    "url": "https://doi.org/10.1016/j.jfineco.2026.104415",
+    "published_date": "2026-12-10",
+    "source": "JFE",
+    "first_seen": "2026-12-12",
+    "abstract_missing": false,
+    "summary": "本文研究还款收入比（payment-to-income，PTI）约束如何影响房价与家庭杠杆。作者记录了 PTI 限额在 2010 年代泡沫破裂后的时期广泛具有约束力，而在 2000 年代繁荣期几乎未被实际执行。通过构建结构模型，论文发现许多借款人会最优地选择同时受到 PTI 与贷款价值比（loan-to-value，LTV）上限的共同约束，由此产生的需求动态与单一约束模型截然不同。在一般均衡中，这一机制会放大作用于 PTI 约束的冲击，而抑制作用于 LTV 约束的冲击。作者进一步表明，若放松 PTI 限额以匹配数据中的实际变化，可解释繁荣期房价租金比上升的 34% 至 53%。",
+    "keywords": [
+      "还款收入比约束",
+      "贷款价值比",
+      "家庭杠杆",
+      "房价租金比",
+      "宏观传导"
+    ],
+    "ai_comment": "论文的关键洞察在于借款人在 PTI 与 LTV 双重约束下的联合绑定行为，这使得两类信贷约束的冲击在一般均衡中呈现相反的放大或抑制效应，为理解信贷监管如何传导至房价提供了新渠道。",
+    "topic": "宏观金融"
   },
   {
     "id": "10.1111/jofi.70109",
@@ -33106,16 +33207,22 @@
       "Javier Bianchi",
       "Saki Bigio"
     ],
-    "abstract": "",
+    "abstract": "We study settlement frictions that arise from the need to finance negative balances through an over-the-counter (OTC) market. We derive a closed-form expression for the endogenous convenience yield and show how it can be incorporated into a canonical portfolio problem. Using this framework, we examine how shifts in settlement frictions affect liquidity premia, the volume of overnight funding, the dispersion of market rates, and optimal portfolio allocations. From a normative perspective, we show that in the competitive equilibrium, investors may either over- or under-invest in liquid assets; moreover, both higher risk aversion and tighter aggregate liquidity increase the likelihood of under-accumulation. Finally, we apply our framework to monetary policy implementation, showing that the transition from an abundant to a merely ample reserve regime can produce sharp movements in interbank rates.",
     "url": "https://www.nber.org/papers/w34474",
     "published_date": "2025-11-01",
     "source": "NBER",
     "first_seen": "2025-11-01",
-    "abstract_missing": true,
-    "summary": null,
-    "keywords": [],
-    "ai_comment": "",
-    "topic": "其他",
+    "abstract_missing": false,
+    "summary": "本文研究由通过场外（OTC）市场为负余额融资这一需要所产生的结算摩擦（settlement frictions）。作者推导出内生便利收益（endogenous convenience yield）的闭式表达式，并说明如何将其嵌入一个标准的资产组合问题中。借助该框架，论文考察结算摩擦的变化如何影响流动性溢价、隔夜融资规模、市场利率的分散程度以及最优资产组合配置。从规范分析角度看，论文表明在竞争性均衡中投资者可能对流动资产过度投资、也可能投资不足；而且风险厌恶程度越高、总量流动性越紧，投资不足出现的可能性越大。最后，作者将该框架应用于货币政策实施，表明从充裕准备金（abundant reserves） regime 向仅算充足（merely ample）准备金 regime 的转变可能引起银行间利率的剧烈波动。",
+    "keywords": [
+      "结算摩擦",
+      "便利收益",
+      "流动性溢价",
+      "隔夜融资",
+      "准备金制度"
+    ],
+    "ai_comment": "论文将OTC结算摩擦内生化为闭式便利收益并嵌入标准组合选择问题，把微观融资摩擦与流动性溢价、市场利率分散及准备金制度切换下的银行间利率波动统一起来，兼具理论可处理性与货币政策相关性。",
+    "topic": "资产定价",
     "kw_norm": true,
     "cited_by_count": 0
   },
@@ -74787,6 +74894,26 @@
     "topic": "其他"
   },
   {
+    "title": "Cournot Competition, Informational Feedback, and Real Efficiency",
+    "authors": [
+      "Lin William Cong",
+      "Xiaohong Huang",
+      "Siguang Li",
+      "Jian Ni"
+    ],
+    "abstract": "",
+    "url": "https://doi.org/10.2139/ssrn.4870197",
+    "published_date": "2024-01-01",
+    "source": "SSRN",
+    "doi": "10.2139/ssrn.4870197",
+    "first_seen": "2026-12-12",
+    "abstract_missing": true,
+    "summary": "⚠️ 未能获取本文摘要（可能尚未发布或抓取失败），暂无自动摘要总结，请点击下方原文链接阅读。",
+    "keywords": [],
+    "ai_comment": "",
+    "topic": "其他"
+  },
+  {
     "id": "10.1111/jofi.13307",
     "title": "The Narrow Channel of Quantitative Easing: Evidence from YCC Down Under",
     "authors": [
@@ -91761,6 +91888,25 @@
     "topic": "其他"
   },
   {
+    "title": "War Discourse and the Cross Section of Expected Stock Returns",
+    "authors": [
+      "David A. Hirshleifer",
+      "Dat Mai",
+      "Kuntara Pukthuanthong"
+    ],
+    "abstract": "",
+    "url": "https://doi.org/10.2139/ssrn.4468542",
+    "published_date": "2023-01-01",
+    "source": "SSRN",
+    "doi": "10.2139/ssrn.4468542",
+    "first_seen": "2026-12-12",
+    "abstract_missing": true,
+    "summary": "⚠️ 未能获取本文摘要（可能尚未发布或抓取失败），暂无自动摘要总结，请点击下方原文链接阅读。",
+    "keywords": [],
+    "ai_comment": "",
+    "topic": "其他"
+  },
+  {
     "id": "10.1111/jofi.13197",
     "title": "Bayesian Solutions for the Factor Zoo: We Just Ran Two Quadrillion Models",
     "authors": [
@@ -93297,6 +93443,45 @@
     "topic": "其他"
   },
   {
+    "title": "Zoning for Profits: How Public Finance Shapes Land Supply in China",
+    "authors": [
+      "Zhiguo He",
+      "Scott Nelson",
+      "Yang Su",
+      "Anthony Lee Zhang",
+      "Fudong Zhang"
+    ],
+    "abstract": "",
+    "url": "https://doi.org/10.2139/ssrn.4229127",
+    "published_date": "2022-01-01",
+    "source": "SSRN",
+    "doi": "10.2139/ssrn.4229127",
+    "first_seen": "2026-12-12",
+    "abstract_missing": true,
+    "summary": "⚠️ 未能获取本文摘要（可能尚未发布或抓取失败），暂无自动摘要总结，请点击下方原文链接阅读。",
+    "keywords": [],
+    "ai_comment": "",
+    "topic": "其他"
+  },
+  {
+    "title": "Teaching Slides for \"Moonshots, Investment Booms, and Selection Bias in the Transmission of Cultural Traits\"",
+    "authors": [
+      "David A. Hirshleifer",
+      "Joshua B. Plotkin"
+    ],
+    "abstract": "",
+    "url": "https://doi.org/10.2139/ssrn.4006686",
+    "published_date": "2022-01-01",
+    "source": "SSRN",
+    "doi": "10.2139/ssrn.4006686",
+    "first_seen": "2026-12-12",
+    "abstract_missing": true,
+    "summary": "⚠️ 未能获取本文摘要（可能尚未发布或抓取失败），暂无自动摘要总结，请点击下方原文链接阅读。",
+    "keywords": [],
+    "ai_comment": "",
+    "topic": "其他"
+  },
+  {
     "title": "The Virtue of Complexity in Machine Learning Portfolios",
     "authors": [
       "Bryan T. Kelly",
@@ -93869,6 +94054,66 @@
     "topic": "其他"
   },
   {
+    "title": "Margin Trading and Leverage Management",
+    "authors": [
+      "Jiangze Bian",
+      "Zhi Da",
+      "Zhiguo He",
+      "Dong Lou",
+      "Kelly Shue",
+      "Hao Zhou"
+    ],
+    "abstract": "",
+    "url": "https://doi.org/10.2139/ssrn.3799449",
+    "published_date": "2021-01-01",
+    "source": "SSRN",
+    "doi": "10.2139/ssrn.3799449",
+    "first_seen": "2026-12-12",
+    "abstract_missing": true,
+    "summary": "⚠️ 未能获取本文摘要（可能尚未发布或抓取失败），暂无自动摘要总结，请点击下方原文链接阅读。",
+    "keywords": [],
+    "ai_comment": "",
+    "topic": "其他"
+  },
+  {
+    "title": "Sovereign Debt Ratchets and Welfare Destruction",
+    "authors": [
+      "Peter M. DeMarzo",
+      "Zhiguo He",
+      "Fabrice Tourre"
+    ],
+    "abstract": "",
+    "url": "https://doi.org/10.2139/ssrn.3810873",
+    "published_date": "2021-01-01",
+    "source": "SSRN",
+    "doi": "10.2139/ssrn.3810873",
+    "first_seen": "2026-12-12",
+    "abstract_missing": true,
+    "summary": "⚠️ 未能获取本文摘要（可能尚未发布或抓取失败），暂无自动摘要总结，请点击下方原文链接阅读。",
+    "keywords": [],
+    "ai_comment": "",
+    "topic": "其他"
+  },
+  {
+    "title": "Teaching Slides on Short and Long Horizon Behavioral Factors",
+    "authors": [
+      "Kent Daniel",
+      "David A. Hirshleifer",
+      "Lin Sun"
+    ],
+    "abstract": "",
+    "url": "https://doi.org/10.2139/ssrn.3849094",
+    "published_date": "2021-01-01",
+    "source": "SSRN",
+    "doi": "10.2139/ssrn.3849094",
+    "first_seen": "2026-12-12",
+    "abstract_missing": true,
+    "summary": "⚠️ 未能获取本文摘要（可能尚未发布或抓取失败），暂无自动摘要总结，请点击下方原文链接阅读。",
+    "keywords": [],
+    "ai_comment": "",
+    "topic": "其他"
+  },
+  {
     "title": "Internet Appendix for Forest through the Trees: Building Cross-Sections of Stock Returns",
     "authors": [
       "Svetlana Bryzgalova",
@@ -94186,6 +94431,25 @@
     "topic": "其他"
   },
   {
+    "title": "The Interdependence of Bank Capital and Liquidity",
+    "authors": [
+      "Elena Carletti",
+      "Itay Goldstein",
+      "Agnese Leonello"
+    ],
+    "abstract": "",
+    "url": "https://doi.org/10.2139/ssrn.3523208",
+    "published_date": "2020-01-01",
+    "source": "SSRN",
+    "doi": "10.2139/ssrn.3523208",
+    "first_seen": "2026-12-12",
+    "abstract_missing": true,
+    "summary": "⚠️ 未能获取本文摘要（可能尚未发布或抓取失败），暂无自动摘要总结，请点击下方原文链接阅读。",
+    "keywords": [],
+    "ai_comment": "",
+    "topic": "其他"
+  },
+  {
     "title": "Predicting Returns With Text Data",
     "authors": [
       "Ke Zheng",
@@ -94446,6 +94710,32 @@
     "topic": "行为金融"
   },
   {
+    "title": "Reforming the Delaware Appraisal Statute to Address Appraisal Arbitrage: Will It Be Successful?",
+    "authors": [
+      "Wei Jiang",
+      "Tao Li",
+      "Danqing Mei",
+      "Randall S. Thomas"
+    ],
+    "abstract": "Delaware is considering significant changes to its appraisal statute to address problems created by the recent wave of appraisal arbitrage. This study provides a large-sample empirical analysis of those proposals to see what effects they will have on appraisal litigation. Looking first at the overall appraisal landscape, we find that recent appraisal petitions seem to be motivated by the appearance of transactions with potential conflicts of interest, such as going private deals, minority squeezeouts, and those with low deal premiums. The proposed De Minimis Exception which restricts appraisal to petitioners with a stake above $1 million or 1% of outstanding shares could cut down the amount of appraisal litigation by over one-third, but is unlikely to distort the underlying economic reasons why shareholders seek appraisal. The proposed Interest Reduction Amendment, which lowers the well above-the-market statutory interest rate for appraisal awards, is also likely to greatly reduce appraisal filings as it appears to have been the driving force for almost 45% of the petitions filed in recent years, especially the ones with high stakes.",
+    "url": "http://www.shareholderforum.com/appraisal/Library/20160419_Jiang-Ti-Mei-Thomas.pdf",
+    "published_date": "2016-04-20",
+    "source": "SSRN",
+    "doi": "",
+    "first_seen": "2026-12-12",
+    "abstract_missing": false,
+    "summary": "特拉华州正考虑对其评估权（appraisal）成文法作出重大修改，以应对近年兴起的评估权套利（appraisal arbitrage）所引发的问题。本文对这些修法提案进行大样本实证分析，考察其将对评估权诉讼产生何种影响。作者首先梳理评估权诉讼的整体格局，发现近期的评估权申请似乎由存在潜在利益冲突的交易驱动，例如私有化（going private）交易、少数股东挤出（minority squeezeout）以及交易溢价偏低的并购。拟议的 De Minimis Exception 将评估权限制于持股超过100万美元或占流通股1%以上的申请股东，这一门槛可能使评估权诉讼数量减少三分之一以上，但不太可能扭曲股东寻求评估权背后的经济动机。拟议的 Interest Reduction Amendment 则下调明显高于市场水平的法定评估赔付利率，也很可能大幅减少评估权申请，因为该高利率似乎是近年近45%申请案件（尤其是涉及高金额的案件）的驱动因素。",
+    "keywords": [
+      "评估权套利",
+      "特拉华州公司法",
+      "并购诉讼",
+      "少数股东挤出",
+      "法定利率"
+    ],
+    "ai_comment": "本文以大规模实证数据检验特拉华州两项修法提案的实际效果，而非停留于规范讨论，为评估权改革提供了难得的量化依据；其发现门槛条款主要压缩诉讼数量而较少改变经济动机，对立法取舍具有直接参考价值。",
+    "topic": "公司治理"
+  },
+  {
     "title": "Securing Property Rights",
     "authors": [
       "Edward L. Glaeser",
@@ -94477,6 +94767,23 @@
     "source": "SSRN",
     "doi": "10.2139/ssrn.2802428",
     "first_seen": "2026-10-13",
+    "abstract_missing": true,
+    "summary": "⚠️ 未能获取本文摘要（可能尚未发布或抓取失败），暂无自动摘要总结，请点击下方原文链接阅读。",
+    "keywords": [],
+    "ai_comment": "",
+    "topic": "其他"
+  },
+  {
+    "title": "The Future of Shadow Banking in China",
+    "authors": [
+      "Wei Jiang"
+    ],
+    "abstract": "",
+    "url": "https://doi.org/10.2139/ssrn.2769603",
+    "published_date": "2015-01-01",
+    "source": "SSRN",
+    "doi": "10.2139/ssrn.2769603",
+    "first_seen": "2026-12-12",
     "abstract_missing": true,
     "summary": "⚠️ 未能获取本文摘要（可能尚未发布或抓取失败），暂无自动摘要总结，请点击下方原文链接阅读。",
     "keywords": [],
@@ -94732,6 +95039,25 @@
     "topic": "其他"
   },
   {
+    "title": "Do Mutual Funds Have Market Timing Ability? New Evidence from Daily Trades",
+    "authors": [
+      "Vikas Agarwal",
+      "Yuehua Tang",
+      "Baozhong Yang"
+    ],
+    "abstract": "",
+    "url": "https://doi.org/10.2139/ssrn.2023825",
+    "published_date": "2012-01-01",
+    "source": "SSRN",
+    "doi": "10.2139/ssrn.2023825",
+    "first_seen": "2026-12-12",
+    "abstract_missing": true,
+    "summary": "⚠️ 未能获取本文摘要（可能尚未发布或抓取失败），暂无自动摘要总结，请点击下方原文链接阅读。",
+    "keywords": [],
+    "ai_comment": "",
+    "topic": "其他"
+  },
+  {
     "title": "Eliciting Market Expectations in Data-Rich Environments",
     "authors": [
       "Bryan T. Kelly",
@@ -94875,6 +95201,46 @@
     "source": "SSRN",
     "doi": "10.2139/ssrn.1532964",
     "first_seen": "2026-08-26",
+    "abstract_missing": true,
+    "summary": "⚠️ 未能获取本文摘要（可能尚未发布或抓取失败），暂无自动摘要总结，请点击下方原文链接阅读。",
+    "keywords": [],
+    "ai_comment": "",
+    "topic": "其他"
+  },
+  {
+    "title": "Do Institutional Investors Have an Ace Up Their Sleeves? Evidence from Confidential Filings of Portfolio Holdings",
+    "authors": [
+      "Vikas Agarwal",
+      "Wei Jiang",
+      "Yuehua Tang",
+      "Baozhong Yang"
+    ],
+    "abstract": "",
+    "url": "https://doi.org/10.2139/ssrn.1572628",
+    "published_date": "2010-01-01",
+    "source": "SSRN",
+    "doi": "10.2139/ssrn.1572628",
+    "first_seen": "2026-12-12",
+    "abstract_missing": true,
+    "summary": "⚠️ 未能获取本文摘要（可能尚未发布或抓取失败），暂无自动摘要总结，请点击下方原文链接阅读。",
+    "keywords": [],
+    "ai_comment": "",
+    "topic": "其他"
+  },
+  {
+    "title": "Do Institutional Investors Have Timing Ability? New Evidence from Daily Trades",
+    "authors": [
+      "Vikas Agarwal",
+      "Wei Jiang",
+      "Yuehua Tang",
+      "Baozhong Yang"
+    ],
+    "abstract": "",
+    "url": "https://doi.org/10.2139/ssrn.1659474",
+    "published_date": "2010-01-01",
+    "source": "SSRN",
+    "doi": "10.2139/ssrn.1659474",
+    "first_seen": "2026-12-12",
     "abstract_missing": true,
     "summary": "⚠️ 未能获取本文摘要（可能尚未发布或抓取失败），暂无自动摘要总结，请点击下方原文链接阅读。",
     "keywords": [],
@@ -95031,6 +95397,23 @@
     "source": "SSRN",
     "doi": "10.2139/ssrn.1304760",
     "first_seen": "2026-11-05",
+    "abstract_missing": true,
+    "summary": "⚠️ 未能获取本文摘要（可能尚未发布或抓取失败），暂无自动摘要总结，请点击下方原文链接阅读。",
+    "keywords": [],
+    "ai_comment": "",
+    "topic": "其他"
+  },
+  {
+    "title": "A Dynamic Model of Corporate Financing with Market Timing",
+    "authors": [
+      "Baozhong Yang"
+    ],
+    "abstract": "",
+    "url": "https://doi.org/10.2139/ssrn.1108907",
+    "published_date": "2008-01-01",
+    "source": "SSRN",
+    "doi": "10.2139/ssrn.1108907",
+    "first_seen": "2026-12-12",
     "abstract_missing": true,
     "summary": "⚠️ 未能获取本文摘要（可能尚未发布或抓取失败），暂无自动摘要总结，请点击下方原文链接阅读。",
     "keywords": [],
@@ -95499,6 +95882,46 @@
     "topic": "其他"
   },
   {
+    "title": "Courts: The Lex Mundi Project",
+    "authors": [
+      "Simeon Djankov",
+      "Rafael La Porta",
+      "Florencio López de Silanes",
+      "Andrei Shleifer"
+    ],
+    "abstract": "",
+    "url": "https://doi.org/10.2139/ssrn.304453",
+    "published_date": "2002-01-01",
+    "source": "SSRN",
+    "doi": "10.2139/ssrn.304453",
+    "first_seen": "2026-12-12",
+    "abstract_missing": true,
+    "summary": "⚠️ 未能获取本文摘要（可能尚未发布或抓取失败），暂无自动摘要总结，请点击下方原文链接阅读。",
+    "keywords": [],
+    "ai_comment": "",
+    "topic": "其他"
+  },
+  {
+    "title": "The Guarantees of Freedom",
+    "authors": [
+      "Rafael La Porta",
+      "Florencio López de Silanes",
+      "Cristian Pop-Eleches",
+      "Andrei Shleifer"
+    ],
+    "abstract": "",
+    "url": "https://doi.org/10.2139/ssrn.297145",
+    "published_date": "2002-01-01",
+    "source": "SSRN",
+    "doi": "10.2139/ssrn.297145",
+    "first_seen": "2026-12-12",
+    "abstract_missing": true,
+    "summary": "⚠️ 未能获取本文摘要（可能尚未发布或抓取失败），暂无自动摘要总结，请点击下方原文链接阅读。",
+    "keywords": [],
+    "ai_comment": "",
+    "topic": "其他"
+  },
+  {
     "title": "Style Investing",
     "authors": [
       "Nicholas Barberis",
@@ -95535,6 +95958,45 @@
     "topic": "其他"
   },
   {
+    "title": "Technology, Information Production, and Market Efficiency",
+    "authors": [
+      "Gene D’Avolio",
+      "Efi Gildor",
+      "Andrei Shleifer"
+    ],
+    "abstract": "",
+    "url": "https://doi.org/10.2139/ssrn.286597",
+    "published_date": "2001-01-01",
+    "source": "SSRN",
+    "doi": "10.2139/ssrn.286597",
+    "first_seen": "2026-12-12",
+    "abstract_missing": true,
+    "summary": "⚠️ 未能获取本文摘要（可能尚未发布或抓取失败），暂无自动摘要总结，请点击下方原文链接阅读。",
+    "keywords": [],
+    "ai_comment": "",
+    "topic": "其他"
+  },
+  {
+    "title": "Tunnelling",
+    "authors": [
+      "Simon Johnson",
+      "Rafael La Porta",
+      "Florencio López de Silanes",
+      "Andrei Shleifer"
+    ],
+    "abstract": "",
+    "url": "https://doi.org/10.2139/ssrn.204868",
+    "published_date": "2000-01-01",
+    "source": "SSRN",
+    "doi": "10.2139/ssrn.204868",
+    "first_seen": "2026-12-12",
+    "abstract_missing": true,
+    "summary": "⚠️ 未能获取本文摘要（可能尚未发布或抓取失败），暂无自动摘要总结，请点击下方原文链接阅读。",
+    "keywords": [],
+    "ai_comment": "",
+    "topic": "其他"
+  },
+  {
     "title": "Prospect Theory and Asset Prices",
     "authors": [
       "Nicholas C. Barberis",
@@ -95552,5 +96014,49 @@
     "keywords": [],
     "ai_comment": "",
     "topic": "其他"
+  },
+  {
+    "title": "Coase V. The Coasians",
+    "authors": [
+      "Simon Johnson",
+      "Andrei Shleifer"
+    ],
+    "abstract": "",
+    "url": "https://doi.org/10.2139/ssrn.193776",
+    "published_date": "1999-01-01",
+    "source": "SSRN",
+    "doi": "10.2139/ssrn.193776",
+    "first_seen": "2026-12-12",
+    "abstract_missing": true,
+    "summary": "⚠️ 未能获取本文摘要（可能尚未发布或抓取失败），暂无自动摘要总结，请点击下方原文链接阅读。",
+    "keywords": [],
+    "ai_comment": "",
+    "topic": "其他"
+  },
+  {
+    "title": "Law and Finance",
+    "authors": [
+      "Rafael La Porta",
+      "Florencio López de Silanes",
+      "Andrei Shleifer",
+      "Robert W. Vishny"
+    ],
+    "abstract": "This paper examines legal rules covering protection of corporate shareholders and creditors, the origin of these rules, and the quality of their enforcement in 49 countries. The results show that common law countries generally have the best, and French civil law countries the worst, legal protections of investors, with German and Scandinavian civil law countries located in the middle. We also find that concentration of ownership of shares in the largest public companies is negatively related to investor protections, consistent with the hypothesis that small, diversified shareholders are unlikely to be important in countries that fail to protect their rights.",
+    "url": "https://papers.ssrn.com/sol3/Delivery.cfm/nber_w5661.pdf?abstractid=7788",
+    "published_date": "1996-07-01",
+    "source": "SSRN",
+    "doi": "",
+    "first_seen": "2026-12-12",
+    "abstract_missing": false,
+    "summary": "本文考察49个国家中保护公司股东与债权人的法律规则、这些规则的起源及其执行质量，属于法与金融（law and finance）的跨国比较研究。研究发现，普通法（common law）国家通常对投资者提供最好的法律保护，法国民法（French civil law）国家最差，德国与斯堪的纳维亚民法国家居中。作者进一步发现，最大型上市公司的股权集中度与投资者保护程度呈负相关，这与如下假说一致：在无法有效保护股东权利的国家，小而分散的股东难以成为重要的所有权形态。",
+    "keywords": [
+      "法与金融",
+      "投资者保护",
+      "股权集中度",
+      "法律起源",
+      "执法质量"
+    ],
+    "ai_comment": "该文是法与金融领域的奠基性跨国研究，把法律起源（普通法 vs 法国民法/德国民法/斯堪的纳维亚民法）系统引入对公司治理与股权结构的解释，为后续大量比较金融研究提供了核心框架与可检验假说。",
+    "topic": "公司治理"
   }
 ]
