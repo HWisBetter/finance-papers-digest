@@ -1,5 +1,29 @@
 [
   {
+    "id": "10.1016/j.jfineco.2026.104418",
+    "title": "Monetary policy transmission through cross-selling banks",
+    "authors": [
+      "Christoph Basten",
+      "Ragnar Juelsrud"
+    ],
+    "abstract": "Banks often expect to later sell loans to their depositors. A prospective borrower is most valuable when policy rates are low, so banks compete harder for high-potential depositors when rates fall. Such depositors receive higher deposit rate levels but lower pass-through. In a model and in administrative data on every Norwegian bank–household relationship, we show that this cross-selling perspective amplifies monetary policy transmission: it reduces the pass-through of policy rate changes to deposit rates, so deposit and loan growth respond more strongly to monetary policy. Cross-selling thus extends bank market power to profits from multiple products and periods.",
+    "url": "https://doi.org/10.1016/j.jfineco.2026.104418",
+    "published_date": "2026-12-15",
+    "source": "JFE",
+    "first_seen": "2026-12-16",
+    "abstract_missing": false,
+    "summary": "论文研究银行的交叉销售行为如何影响货币政策传导。银行往往预期未来会向存款客户发放贷款，而潜在借款人在政策利率较低时更有价值，因此当政策利率下降时，银行会更激烈地争夺高潜力存款客户。这类客户获得更高的存款利率水平，但存款利率对政策利率变化的传导（pass-through）更低。作者结合理论模型与覆盖挪威全部银行—家庭关系的行政数据表明，这种交叉销售视角会放大货币政策传导：它降低了政策利率变动向存款利率的传导，从而使存款和贷款增长对货币政策反应更强烈。交叉销售因此把银行的市场势力扩展到多个产品与多个时期的利润之上。",
+    "keywords": [
+      "货币政策传导",
+      "交叉销售",
+      "存款利率传导",
+      "银行市场势力",
+      "挪威"
+    ],
+    "ai_comment": "论文将银行跨产品、跨期的交叉销售动机纳入货币政策传导分析，并用覆盖挪威全部银行—家庭关系的行政数据加以验证，揭示了存款利率传导下降反而放大信贷与存款增长反应的机制。其亮点在于把交叉销售与银行市场势力从单一产品扩展到多产品和多期利润，为理解货币政策传导的银行渠道提供了新视角。",
+    "topic": "银行与金融中介"
+  },
+  {
     "id": "10.1287/mnsc.2024.05263",
     "title": "Can Banning AI-Generated Content Save User-Generated Q&amp;A Platforms?",
     "authors": [
