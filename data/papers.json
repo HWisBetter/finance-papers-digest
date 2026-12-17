@@ -1,5 +1,80 @@
 [
   {
+    "id": "10.1287/mnsc.2025.00285",
+    "title": "FX Hedging, Currency Choice, and Dollar Dominance",
+    "authors": [
+      "Martina Fraschini",
+      "Thibaut Piquard",
+      "Tammaro Terracciano"
+    ],
+    "abstract": "Exporters pricing their goods in a foreign currency are exposed to foreign exchange (FX) risk, but they can hedge it by underwriting FX derivative contracts. This paper provides firm-level evidence on how the cost of FX hedging affects exporters’ currency choice. We formalize this channel in a model in which a firm jointly chooses its invoicing currency and its optimal hedging ratio, predicting that cheaper hedging makes foreign currency pricing more attractive. Consistent with our model, we empirically find that hedging firms price their exports more in foreign currency (especially in U.S. dollars) when hedging costs are lower. We exploit an unexpected increase in the cost of hedging and find that it leads hedging firms to reduce both dollar and foreign local currency pricing with larger effects for smaller firms. Finally, we show that hedging is associated with stickier export prices. Our findings indicate that cheaper FX derivatives markets nurture dollar dominance and weaken the link between prices and exchange rate movements. This paper was accepted by Lukas Schmid, finance. Funding: This work was supported by the Swiss National Science Foundation [Grant 197775]. Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2025.00285 .",
+    "url": "https://doi.org/10.1287/mnsc.2025.00285",
+    "published_date": "2026-12-16",
+    "source": "MS",
+    "first_seen": "2026-12-17",
+    "abstract_missing": false,
+    "summary": "本文从企业层面研究外汇（FX）对冲成本如何影响出口商的计价货币选择。作者首先构建一个企业同时选择发票货币和最优对冲比例的理论模型，预测更低的对冲成本会使外币计价更具吸引力。实证结果显示，当对冲成本较低时，进行外汇对冲的企业更多以外国货币（尤其是美元）为出口计价；利用一次对冲成本意外上升的冲击，作者发现这会使对冲企业同时减少美元计价和外国本币计价，且对规模较小企业的影响更大。最后，本文表明外汇对冲与更黏性的出口价格相关。研究结论认为，更便宜的外汇衍生品市场会促进美元主导地位，并削弱出口价格与汇率变动之间的联系。",
+    "keywords": [
+      "外汇对冲",
+      "计价货币选择",
+      "美元主导",
+      "出口企业",
+      "汇率传递"
+    ],
+    "ai_comment": "论文将理论模型与准自然实验结合起来，从对冲成本这一具体机制解释计价货币选择，为美元主导地位和汇率传递提供微观基础。其亮点在于区分美元与外国本币计价，并揭示小企业对冲成本冲击更敏感。",
+    "topic": "国际金融"
+  },
+  {
+    "id": "10.1287/mnsc.2024.07861",
+    "title": "Managerial Blame and Defensive Adherence: How Organizations Create Artificial Intelligence Overreliance",
+    "authors": [
+      "Hossein Nikpayam",
+      "Mirko Kremer",
+      "Francis de Véricourt"
+    ],
+    "abstract": "We empirically test a theory of artificial intelligence (AI) overreliance/underreliance in a delegated and AI-assisted decision-making environment that endogenizes institutional incentives for decision makers (DMs) to rely on algorithmic recommendations; because algorithms produce case-specific and auditable reference points for managerial judgments of decisions and outcomes, they provide the conditions for managers to blame DMs for algorithm overrides and DMs to exercise their discretion (to override algorithms) defensively. We develop a model that captures these dynamics and provide empirical support for its key behavioral mechanisms and predictions. We find that DMs are able to reap (some) benefits from their private knowledge in the absence of organizational context, but when decisions are judged by a manager, they often fail to override an algorithm when they have more precise evidence to the contrary (i.e., they lower performance in the very informational state that in many settings, provides the most compelling reason for keeping the human in the loop in the first place). This paper was accepted by Elena Katok, operations management. Funding: This work was supported by the Deutsche Forschungsgemeinschaft [Grant 494799258]. Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2024.07861 .",
+    "url": "https://doi.org/10.1287/mnsc.2024.07861",
+    "published_date": "2026-12-16",
+    "source": "MS",
+    "first_seen": "2026-12-17",
+    "abstract_missing": false,
+    "summary": "本文在委托授权且由人工智能（AI）辅助的决策环境中，实证检验一个关于 AI 过度依赖与依赖不足的理论。该理论将决策者（DM）依赖算法建议的制度激励内生化：由于算法会为管理者的判断提供逐案例、可审计的参照基准，管理者便有条件在决策者否决（override）算法时对其问责（blame），进而促使决策者出于防御动机而行使自由裁量权、即防御性地否决算法建议。作者构建了刻画这一动态的模型，并为其关键行为机制与预测提供了实证支持。研究发现，当缺乏组织情境时，决策者能够从自身私有信息中获得（部分）收益；但当决策由管理者评判时，即使决策者拥有更精确的反向证据，他们也常常不会否决算法，因而恰恰在那种在多数情境下构成“保留人类在环（human in the loop）”最强理由的信息状态下反而降低了绩效。该论文被 Elena Katok 接受，发表于运营管理领域，并受德国研究基金会（Deutsche Forschungsgemeinschaft，Grant 494799258）资助。",
+    "keywords": [
+      "人工智能",
+      "算法依赖",
+      "委托决策",
+      "管理问责",
+      "人类在环"
+    ],
+    "ai_comment": "本文的亮点在于把 AI 依赖从个体认知偏差层面提升到组织与制度激励层面，指出可审计的算法参照点会诱发管理者的“甩锅式问责”，从而制造出人为的 AI 过度依赖，并解释了为何在人类最有信息优势的情形下反而最容易放弃否决权；这一机制对组织中的人机协同与问责制度设计具有直接启示。",
+    "topic": "行为金融"
+  },
+  {
+    "id": "10.1093/rfs/hhag105",
+    "title": "What Do Questions Reveal? The Detection, Recognition, and Implications of Topic-Specific Expertise in Capital Markets",
+    "authors": [
+      "Ling Cen",
+      "Yanru Han",
+      "Jarrad Harford"
+    ],
+    "abstract": "We provide a generalizable methodology to identify analysts’ topic-specific expertise based on their past earnings conference call questions. When their topic-specific expertise aligns with the content of new information, such expertise leads to more accurate forecasts, more influential stock recommendations, and better career prospects. While analyst expertise diversity improves the ability of prices to reflect future earnings, it discourages buy-side information production and weakens managerial learning from prices.",
+    "url": "https://doi.org/10.1093/rfs/hhag105",
+    "published_date": "2026-12-16",
+    "source": "RFS",
+    "first_seen": "2026-12-17",
+    "abstract_missing": false,
+    "summary": "本文提出一种可推广的方法，利用分析师过去在盈余电话会议中的提问来识别其主题特定专长（topic-specific expertise）。研究发现，当分析师的这种专长与新信息的内容相匹配时，其盈余预测更准确、股票推荐更具影响力，职业发展前景也更好。进一步地，分析师专长的多样性有助于提高价格反映未来盈余的能力，但会抑制买方信息生产，并削弱管理层从价格中学习的能力。",
+    "keywords": [
+      "分析师专长",
+      "盈余电话会议",
+      "盈余预测",
+      "股价信息含量",
+      "信息生产"
+    ],
+    "ai_comment": "论文将分析师在盈余电话会议中的提问转化为可量化的主题专长指标，兼具方法创新与可推广性；同时揭示了分析师专长多样性对价格效率与信息生产之间可能存在的权衡。",
+    "topic": "会计与信息披露"
+  },
+  {
     "id": "10.1016/j.jfineco.2026.104418",
     "title": "Monetary policy transmission through cross-selling banks",
     "authors": [
