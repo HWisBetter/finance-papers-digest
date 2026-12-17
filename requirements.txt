@@ -18,4 +18,4 @@ tenacity          # 给 API 调用加自动重试（指数退避，应对网络�
 # 报 "DLL 初始化例程失败"）；这个组合实测稳定，CI 也照此装。
 numpy<2           # 向量运算（mean-pooling / 归一化 / 余弦）
 onnxruntime==1.17.3  # 跑 ONNX 嵌入模型（CPU，轻量；勿随意升到与 numpy2 不配的版本）
-tokenizers        # 加载模型的 fast tokenizer（tokenizer.json）
+tokenizers==0.23.1  # 1.0.0 removed Tokenizer.enable_truncation used by src/embed.py

@@ -7,6 +7,10 @@ on:
     - cron: '0 2 * * *'
   workflow_dispatch:
 
+concurrency:
+  group: digest-publish
+  cancel-in-progress: false
+
 jobs:
   update:
     runs-on: ubuntu-latest
@@ -14,14 +18,12 @@ jobs:
       contents: write
     env:
       PYTHONIOENCODING: utf-8
-      DEEPSEEK_API_KEY: ${{ secrets.DEEPSEEK_API_KEY }}
-      ELSEVIER_API_KEY: ${{ secrets.ELSEVIER_API_KEY }}
 
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
         with:
-          fetch-depth: 0
+          ref: main
 
       - name: Set up Python 3.11
         uses: actions/setup-python@v5
@@ -41,10 +43,31 @@ jobs:
           pip install -r requirements.txt
 
       - name: Run daily update
+        env:
+          DEEPSEEK_API_KEY: ${{ secrets.DEEPSEEK_API_KEY }}
+          ELSEVIER_API_KEY: ${{ secrets.ELSEVIER_API_KEY }}
         run: python main.py
 
+      - name: Cache verified embedding model
+        uses: actions/cache@v4
+        continue-on-error: true
+        with:
+          path: models/multilingual-e5-small
+          key: e5-${{ hashFiles('src/embed.py') }}
+
       - name: Rebuild search index
-        run: python build_search_index.py
+        id: index
+        continue-on-error: true
+        timeout-minutes: 20
+        run: |
+          python -m unittest discover -s tests -k ModelTests
+          python build_search_index.py
+
+      - name: Keep last good semantic index
+        if: steps.index.outcome == 'failure'
+        run: |
+          git restore --source=HEAD -- docs/search-index.json data/embeddings.json
+          echo "::warning::Publishing with keyword search; semantic index will retry next run."
 
       - name: Commit and push changes
         run: |
@@ -52,5 +75,10 @@ jobs:
           git config user.email 'github-actions[bot]@users.noreply.github.com'
           git add docs/ data/papers.json data/seen.json data/embeddings.json
           git diff --staged --quiet || git commit -m 'chore: daily update [skip ci]'
-          git pull --rebase origin main
           git push
+
+      - name: Report degraded search after publishing
+        if: steps.index.outcome == 'failure'
+        run: |
+          echo "::error::Semantic indexing failed. Check the Rebuild search index step."
+          exit 1

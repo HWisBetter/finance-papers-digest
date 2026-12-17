@@ -11,25 +11,31 @@ e5 模型用法约定（务必遵守，否则质量差）：
   - 句向量 = last_hidden_state 按 attention_mask 做 mean pooling
   - 再做 L2 归一化（之后点积即余弦相似度）
 
-模型文件缓存在 models/（已 gitignore），首次自动下载 ~30-40MB。
+模型文件缓存在 models/（已 gitignore），首次自动下载约 135MB。
 """
 
+import hashlib
 import logging
+import shutil
 import urllib.request
+from http.client import IncompleteRead
 from pathlib import Path
+from tempfile import NamedTemporaryFile
 
 import numpy as np
 import onnxruntime as ort
 from tokenizers import Tokenizer
+from tenacity import before_sleep_log, retry, retry_if_exception_type, stop_after_attempt, wait_exponential
 
 logger = logging.getLogger(__name__)
 
 _REPO = "Xenova/multilingual-e5-small"
-_HF = "https://huggingface.co/{repo}/resolve/main/{f}"
+_REVISION = "761b726dd34fb83930e26aab4e9ac3899aa1fa78"
+_HF = "https://huggingface.co/{repo}/resolve/" + _REVISION + "/{f}"
 _MODEL_DIR = Path(__file__).resolve().parents[1] / "models" / "multilingual-e5-small"
 _FILES = {
-    "tokenizer.json": "tokenizer.json",
-    "model_quantized.onnx": "onnx/model_quantized.onnx",
+    "tokenizer.json": ("tokenizer.json", "0b44a9d7b51c3c62626640cda0e2c2f70fdacdc25bbbd68038369d14ebdf4c39"),
+    "model_quantized.onnx": ("onnx/model_quantized.onnx", "f80102d3f2a1229f387d3c81909990d8945513e347b0eab049f7de3c6f98c193"),
 }
 _MAX_LEN = 512
 EMB_DIM = 384
@@ -41,17 +47,29 @@ _sess = None
 _in_names = None
 
 
-def _download(local: Path, remote_path: str) -> None:
+def _sha256(path: Path) -> str:
+    with path.open("rb") as stream:
+        return hashlib.file_digest(stream, "sha256").hexdigest()
+
+
+@retry(retry=retry_if_exception_type((OSError, IncompleteRead)),
+       stop=stop_after_attempt(4), wait=wait_exponential(multiplier=2, max=15),
+       before_sleep=before_sleep_log(logger, logging.WARNING), reraise=True)
+def _download(local: Path, remote_path: str, digest: str) -> None:
     local.parent.mkdir(parents=True, exist_ok=True)
     url = _HF.format(repo=_REPO, f=remote_path)
     logger.info("下载模型文件：%s -> %s", url, local)
     req = urllib.request.Request(url, headers={"User-Agent": _UA})
-    with urllib.request.urlopen(req, timeout=120) as r, open(local, "wb") as f:
-        while True:
-            chunk = r.read(1 << 20)
-            if not chunk:
-                break
-            f.write(chunk)
+    with NamedTemporaryFile(dir=local.parent, delete=False) as tmp:
+        partial = Path(tmp.name)
+    try:
+        with urllib.request.urlopen(req, timeout=120) as r, partial.open("wb") as f:
+            shutil.copyfileobj(r, f, length=1 << 20)
+        if _sha256(partial) != digest:
+            raise OSError(f"Incomplete or unexpected model file: {remote_path}")
+        partial.replace(local)
+    finally:
+        partial.unlink(missing_ok=True)
 
 
 def _ensure_model() -> None:
@@ -60,10 +78,10 @@ def _ensure_model() -> None:
         return
     tok_path = _MODEL_DIR / "tokenizer.json"
     onnx_path = _MODEL_DIR / "model_quantized.onnx"
-    if not tok_path.exists():
-        _download(tok_path, _FILES["tokenizer.json"])
-    if not onnx_path.exists():
-        _download(onnx_path, _FILES["model_quantized.onnx"])
+    for path in (tok_path, onnx_path):
+        remote, digest = _FILES[path.name]
+        if not path.is_file() or _sha256(path) != digest:
+            _download(path, remote, digest)
 
     _tok = Tokenizer.from_file(str(tok_path))
     _tok.enable_truncation(max_length=_MAX_LEN)

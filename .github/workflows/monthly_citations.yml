@@ -6,9 +6,15 @@ on:
     - cron: '0 3 1 * *'
   workflow_dispatch:   # 也可在 Actions 页手动触发
 
+concurrency:
+  group: digest-publish
+  cancel-in-progress: false
+
 jobs:
   refresh:
     runs-on: ubuntu-latest
+    permissions:
+      contents: write
     env:
       PYTHONIOENCODING: utf-8
 
@@ -16,7 +22,7 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v4
         with:
-          fetch-depth: 0
+          ref: main
 
       - name: Set up Python 3.11
         uses: actions/setup-python@v5
@@ -36,7 +42,9 @@ jobs:
           pip install -r requirements.txt
 
       - name: Refresh citation counts
-        run: python refresh_citations.py
+        run: |
+          python -m unittest discover -s tests -k CitationTests
+          python refresh_citations.py
 
       - name: Commit and push changes
         run: |

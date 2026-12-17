@@ -13,11 +13,59 @@ import time
 import urllib.parse
 import urllib.request
 
+import requests
+from requests.adapters import HTTPAdapter
+from urllib3.util.retry import Retry
+
 logger = logging.getLogger(__name__)
 
 _URL = "https://api.openalex.org/works/https://doi.org/{doi}"
 _UA = "finance-papers-digest/1.0 (mailto:digest@example.com)"
 _SLEEP = 0.12   # 同 OpenAlex 礼貌池速率
+
+
+def fetch_citation_counts(dois: list[str]) -> dict[str, int]:
+    """Batch lookups by DOI, never by response order. Missing is not zero."""
+    counts = {}
+    unique = list(dict.fromkeys(doi.lower() for doi in dois))
+    retries = Retry(total=3, backoff_factor=1, status_forcelist=(429, 500, 502, 503, 504))
+    with requests.Session() as session:
+        session.mount("https://", HTTPAdapter(max_retries=retries))
+        for start in range(0, len(unique), 50):
+            batch = unique[start:start + 50]
+            response = session.get(
+                "https://api.openalex.org/works",
+                params={"filter": "doi:" + "|".join(batch),
+                        "select": "doi,cited_by_count", "per_page": 50},
+                headers={"User-Agent": "finance-papers-digest/1.0"},
+                timeout=(10, 30),
+            )
+            response.raise_for_status()
+            for work in response.json()["results"]:
+                doi = (work.get("doi") or "").lower().removeprefix("https://doi.org/")
+                count = work.get("cited_by_count")
+                if doi in batch and type(count) is int and count >= 0:
+                    counts[doi] = count
+            logger.info("OpenAlex: %d matched / %d requested", len(counts), start + len(batch))
+            time.sleep(_SLEEP)
+        # Bound individual lookups when a batch omits some DOIs.
+        missing = [doi for doi in unique if doi not in counts]
+        if 0 < len(missing) <= 50:
+            for doi in missing:
+                time.sleep(_SLEEP)
+                try:
+                    response = session.get(
+                        _URL.format(doi=urllib.parse.quote(doi)),
+                        params={"select": "doi,cited_by_count"}, timeout=(10, 20))
+                    response.raise_for_status()
+                    work = response.json()
+                except requests.RequestException as exc:
+                    logger.warning("OpenAlex lookup failed for %s: %s", doi, exc)
+                    continue
+                count = work.get("cited_by_count")
+                if type(count) is int and count >= 0:
+                    counts[doi] = count
+    return counts
 
 
 def fetch_cited_by_count(doi: str) -> int | None:

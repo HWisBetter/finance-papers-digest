@@ -25,7 +25,6 @@ for s in (sys.stdout, sys.stderr):
     if hasattr(s, "reconfigure"):
         s.reconfigure(encoding="utf-8")
 
-from main import load_papers
 from src.dedup import hash_paper
 from src.embed import EMB_DIM, embed_passages
 
@@ -51,7 +50,10 @@ def _doc_text(p: dict) -> str:
 
 
 def main() -> None:
-    papers = load_papers()
+    # Indexing must work without initializing the summarizer or its API client.
+    papers = json.loads((_ROOT / "data" / "papers.json").read_text(encoding="utf-8"))
+    if not isinstance(papers, list) or not papers:
+        raise ValueError("Refusing to replace the index with an empty archive")
     emb: dict[str, list[int]] = {}
     if _EMB_PATH.exists():
         try:
@@ -97,6 +99,8 @@ def main() -> None:
             'ab': (p.get('summary') or '')[:200],
             "v": b,
         })
+    if len(items) != len(papers):
+        raise ValueError("Incomplete search index")
     _IDX_PATH.parent.mkdir(parents=True, exist_ok=True)
     _IDX_PATH.write_text(json.dumps(
         {"model": "Xenova/multilingual-e5-small", "dim": EMB_DIM,

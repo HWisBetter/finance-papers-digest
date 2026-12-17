@@ -31,7 +31,8 @@ function matchAuthors(q) {
 
 // ── 关键词索引：静默预取 ────────────────────────────────────────────────────
 let kwIndex = null;
-fetch("keyword_index.json").then(r => r.json()).then(d => { kwIndex = d; }).catch(() => {});
+const keywordsReady = fetch("keyword_index.json")
+  .then(r => r.json()).then(d => { kwIndex = d; }).catch(() => {});
 
 function keywordSearch(q) {
   if (!kwIndex) return [];
@@ -87,7 +88,7 @@ async function ensureSemantic() {
 function setStatus(msg) { const el = $("search-status"); if (el) el.textContent = msg || ""; }
 
 function renderResults(q, items, mode, phase) {
-  // mode: "semantic" | "keyword"  ·  phase: "final" | "pending"
+  // mode: "semantic" | "keyword"  ·  phase: "final" | "pending" | "stale"
   const total = mode === "semantic" ? (semIndex?.length || 0) : (kwIndex?.length || 0);
   const authorHits = matchAuthors(q);
 
@@ -95,6 +96,8 @@ function renderResults(q, items, mode, phase) {
   if (mode === "keyword") {
     if (phase === "pending") {
       noteText = "⏳ 当前为关键词匹配结果，语义模型正在后台加载（~118MB，首次访问稍慢），加载完成后自动升级";
+    } else if (phase === "stale") {
+      noteText = "语义索引更新中，当前显示全部论文的关键词匹配结果。";
     } else if (isIOS) {
       noteText = "⌨️ iPhone 使用关键词模式（语义模型 ~118MB 超出 Safari 缓存限制）";
     } else {
@@ -140,6 +143,7 @@ async function doSearch() {
   $("search-go").disabled = true;
 
   try {
+    await keywordsReady;
     if (isIOS) {
       // iPhone：直接关键词模式，不尝试下载模型
       setStatus("");
@@ -156,6 +160,10 @@ async function doSearch() {
 
     try {
       await ensureSemantic();
+      if (kwIndex && semIndex.length < kwIndex.length) {
+        renderResults(q, keywordSearch(q), "keyword", "stale");
+        return;
+      }
       const out = await pipe("query: " + q, { pooling: "mean", normalize: true });
       const qv = out.data;
       const scored = semIndex.map(r => {
