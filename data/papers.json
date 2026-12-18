@@ -1,5 +1,54 @@
 [
   {
+    "id": "10.1111/1475-679x.70098",
+    "title": "In the Room Where It Happens: A Field Study of Corporate Tax Lobbying",
+    "authors": [
+      "Erik L. Beardsley",
+      "William A. Ciconte Iii",
+      "Christie Hayne",
+      "Benjamin Osswald"
+    ],
+    "abstract": "Prior literature reports that lobbying yields substantial economic returns, and in publicly available data, tax‐related lobbying consistently ranks among corporations’ top policy issues. Lobbying research typically relies on mandatory spending disclosures, but such data cannot capture the decisions and strategies underlying lobbying activities. We therefore employ a qualitative approach developed through the registered report process. We interview 44 senior tax executives from public and private corporations and 10 professionals from the tax lobbying ecosystem, including trade organizations, government affairs functions, and lobbying firms. These interviews provide novel insights that open the “black box” of tax‐related lobbying. We illuminate the organizational processes underlying tax lobbying, including why firms sometimes choose not to lobby, with respondents citing reasons such as limited materiality, reputation concerns, and resource constraints. Further, we identify the roles of corporate taxpayers, including educators, relationship managers, mobilizers, and de facto legislators involved in shaping legislative and regulatory policy.",
+    "url": "https://onlinelibrary.wiley.com/doi/10.1111/1475-679x.70098",
+    "published_date": "2026-12-17",
+    "source": "JAR",
+    "first_seen": "2026-12-18",
+    "abstract_missing": false,
+    "summary": "已有文献表明游说能带来显著经济回报，且在公开数据中，税收相关游说长期位居企业重点政策议题前列。既有游说研究通常依赖强制性支出披露数据，但这类数据无法刻画游说活动背后的决策与策略。为此，本文采用通过 registered report 流程开发的定性研究方法，访谈了来自上市公司和非上市公司的44位高级税务高管，以及10位来自税收游说生态系统的专业人士，涵盖行业协会、政府事务部门和游说公司。访谈为打开税收相关游说的“黑箱”提供了新见解：论文揭示了税收游说背后的组织过程，包括企业为何有时选择不进行游说，受访者提到的原因包括重要性有限、声誉担忧和资源约束；同时识别了企业纳税人在塑造立法与监管政策中所扮演的角色，包括教育者、关系管理者、动员者和事实上的立法者。",
+    "keywords": [
+      "税收游说",
+      "企业政治活动",
+      "组织过程",
+      "田野研究"
+    ],
+    "ai_comment": "本文以注册报告框架下的定性访谈打开企业税收游说的“黑箱”，补充了强制性披露数据难以呈现的决策过程与组织机制。其亮点在于不仅解释企业何时游说，还刻画了不游说的原因及企业在政策形成中的多重角色。",
+    "topic": "公司治理"
+  },
+  {
+    "id": "10.1016/j.jfineco.2026.104425",
+    "title": "Majority voting in sovereign restructurings: The aggregation dilemma",
+    "authors": [
+      "Carlo Galli",
+      "Stéphane Guibaud"
+    ],
+    "abstract": "Most sovereign bonds today feature “aggregated” collective action clauses (CACs), allowing the government to restructure multiple bond series at once through a vote of bondholders. A tradeoff arises between two aggregation procedures. We characterize how the cost-minimizing voting rule and restructuring offers depend on the heterogeneity within and across bonds. Furthermore, we analyze how the design of CACs affects investor bases, bond valuations, and vulture entry. Our results help rationalize the aggregation method employed by Argentina and Ecuador to restructure their international bonds in 2020, and shed critical light on the ongoing reform of Euro-Area CACs.",
+    "url": "https://doi.org/10.1016/j.jfineco.2026.104425",
+    "published_date": "2026-12-17",
+    "source": "JFE",
+    "first_seen": "2026-12-18",
+    "abstract_missing": false,
+    "summary": "本文研究主权债券重组中聚合型集体行动条款（CACs）的投票聚合困境：如今多数主权债券包含“aggregated” collective action clauses，使政府能够通过一次债券持有人投票同时重组多个债券系列。两种聚合程序之间存在权衡，作者刻画成本最小化的投票规则与重组报价如何取决于债券内部及跨债券的异质性，并进一步分析CAC设计如何影响投资者基础、债券估值以及秃鹫基金进入。研究结果有助于解释阿根廷和厄瓜多尔在2020年重组其国际债券时所采用的聚合方法，并为欧元区CAC的持续改革提供重要启示。",
+    "keywords": [
+      "主权债务重组",
+      "CAC",
+      "聚合投票规则",
+      "债券估值",
+      "秃鹫基金"
+    ],
+    "ai_comment": "论文将主权债务重组中的CAC聚合程序视为投票规则设计问题，系统刻画异质性下的成本最小化规则及其对投资者结构和债券定价的影响，对理解阿根廷、厄瓜多尔实践和欧元区CAC改革具有直接政策意义。",
+    "topic": "国际金融"
+  },
+  {
     "id": "10.1287/mnsc.2025.00285",
     "title": "FX Hedging, Currency Choice, and Dollar Dominance",
     "authors": [
