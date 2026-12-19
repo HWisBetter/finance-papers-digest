@@ -149,6 +149,203 @@
     "cited_by_count": 5
   },
   {
+    "id": "w36146",
+    "title": "The Effects of Teacher-Facing Generative AI: National K-12 Evidence",
+    "authors": [
+      "Christopher Campos",
+      "Eric Chyn",
+      "Ryan Lee",
+      "John Singleton"
+    ],
+    "abstract": "Generative artificial intelligence (AI) is rapidly reshaping schools and education markets, but its effects on student learning remain uncertain. We provide the first nationwide evidence on the effects of school district adoption of teacher-facing AI platforms on student achievement. Using newly collected procurement records linked to school-level achievement, we estimate impacts relying on variation in adoption timing in a staggered difference-indifferences framework. We find that district adoption increases achievement in both mathematics and English language arts, with gains reaching 0.066 standard deviations two years after adoption. The gains are largest in middle schools, where the estimated effect is 0.136 standard deviations after two years. An original survey of principals reveals greater teacher AI use in adopting districts, and administrative data from a leading teacher-facing platform show sharp increases in teacher activity following adoption. To explore mechanisms driving achievement gains, our analysis of the survey and platform records reveals two main findings. First, principals in adopting districts report more differentiated or small-group instruction, while the platform records show that teachers frequently use AI to tailor instructional materials to particular student needs. Second, adopting districts also report greater availability of AI-related training and professional development. In line with this finding, schools reporting more differentiation and stronger professional development tend to have larger achievement gains. Importantly, the achievement impacts we document are large relative to annual platform license costs, which are typically only a few dollars per student. More broadly, our findings demonstrate that generative AI can improve student learning by supporting teachers, even as concerns about the consequences of student-facing AI have prompted growing restrictions on its use in schools.",
+    "url": "https://www.nber.org/papers/w36146",
+    "published_date": "2026-12-14",
+    "source": "NBER",
+    "first_seen": "2026-12-19",
+    "abstract_missing": false,
+    "summary": "本文研究学区采用面向教师的生成式人工智能平台对学生学业成绩的影响，是目前首个全国范围的证据。作者新收集了学区采购记录，并将其与学校层面的成绩数据相链接，利用各学区采用时间的差异，在交错双重差分（staggered difference-in-differences）框架下估计影响。结果显示，学区采用该平台后，数学与英语语言艺术（English language arts）成绩均有提升，采用两年后增益达到 0.066 个标准差；其中初中效果最大，两年后估计效应为 0.136 个标准差。对校长的原创调查显示，采用平台的学区教师使用 AI 的比例更高，而某领先的教师端平台的行政数据也显示，采用后教师的活跃度急剧上升。在机制方面，调查与平台记录揭示两点：其一，采用学区的校长报告了更多差异化教学或小组教学，平台记录也显示教师频繁使用 AI 针对特定学生需求定制教学材料；其二，这些学区报告了更多 AI 相关培训与专业发展机会。与此一致，报告差异化教学更多、专业发展更强的学校，其成绩增益往往也更大。重要的是，相对于每年通常仅每名学生几美元的平台许可成本，本文记录的学业影响相当可观。更广泛地说，本文表明，生成式 AI 可以通过支持教师来提升学生学习，尽管对学生端 AI 后果的担忧已促使学校对其使用施加日益增多的限制。",
+    "keywords": [
+      "生成式人工智能",
+      "教师辅助AI",
+      "学生成绩",
+      "交错双重差分",
+      "教育经济学"
+    ],
+    "ai_comment": "该文的亮点在于用全国范围的采购记录与学校层面成绩数据构建了首个因果证据，并借助校长调查与平台行政数据识别出差异化教学和专业发展这两条机制，同时将效果与极低的许可成本对比，显示出很高的成本效益。",
+    "topic": "其他"
+  },
+  {
+    "id": "w36145",
+    "title": "Homeownership and the Cost of Living",
+    "authors": [
+      "Gabriel Chodorow-Reich",
+      "Edward L. Glaeser",
+      "Xavier Jaravel",
+      "Avi Lipton"
+    ],
+    "abstract": "How should price indices treat durable goods like housing, which are debt-financed, held for years, and resold? The U.S. Consumer Price Index equates owner costs with rental costs, which is correct if households are always indifferent between owning and renting. The substantial divergence of rents and one-period user cost of owner-occupied housing challenges that assumption. In this paper, we derive price indexes for shelter allowing for heterogeneous preferences and transaction costs, which can rationalize that divergence. Our preferred index first calculates the shift in the value function associated with changing housing market conditions, and then allocates that shift over time based on the time path of changes in non-durable consumption. We provide a tractable first-order approximation using a dynamic version of Shephard’s Lemma. To implement our approach, we calibrate a dynamic model of tenure choice using results from a custom survey and other empirical moments. Our shelter index rises nearly eight percentage points more than the official measure over the 2020-2025 period.",
+    "url": "https://www.nber.org/papers/w36145",
+    "published_date": "2026-12-14",
+    "source": "NBER",
+    "first_seen": "2026-12-19",
+    "abstract_missing": false,
+    "summary": "本文研究价格指数应如何处理住房这类耐用消费品——它由债务融资、持有多年并可转售。美国消费者价格指数（CPI）将自住者的住房成本等同于租金成本，这一做法只有在家庭对租与买始终无差异时才成立，而租金与自住住房的一期 user cost 存在显著背离，对这一假设构成了挑战。为此，作者在允许异质性偏好与交易成本的前提下推导住房（shelter）价格指数，从而能够解释上述背离。其首选指数先计算与住房市场条件变化相关的价值函数（value function）的位移，再依据非耐用品消费变化的时间路径把该位移分摊到各期；并借助 Shephard's Lemma 的动态版本给出易于处理的 first-order approximation。为实施该方法，作者使用一项定制调查（custom survey）的结果及其他经验矩，校准了一个租买选择（tenure choice）的动态模型。结果显示，在 2020—2025 年期间，其住房指数相比官方指标多上涨近八个百分点。",
+    "keywords": [
+      "住房自有",
+      "价格指数",
+      "生活成本",
+      "耐用品",
+      "租买选择"
+    ],
+    "ai_comment": "论文的核心亮点在于把异质性偏好与交易成本引入住房成本测度，并用动态版 Shephard's Lemma 给出可操作的一阶近似，配以定制调查校准的 tenure choice 动态模型，量化出 2020—2025 年官方 CPI 低估住房成本的幅度接近 8 个百分点，对通胀测度与货币政策评估具有直接意义。",
+    "topic": "宏观金融"
+  },
+  {
+    "id": "w36143",
+    "title": "Finance and the Politics of Corporate Externalities",
+    "authors": [
+      "Nadya Malenko"
+    ],
+    "abstract": "Can financial markets help address corporate externalities when the rules under which firms operate are themselves shaped by politics? Much of the finance literature studies how investors influence corporate externalities through capital allocation and corporate governance, taking these rules as given. However, regulation itself can respond to investors’ actions and citizens’ financial holdings. Differences in whose preferences are represented in corporate and political decision-making can provoke political opposition to investor action, while the global reach of finance can create tensions with local political interests. This paper discusses several directions for future research arising from these interactions between finance and politics, with applications to climate change, artificial intelligence, financial stability, and other corporate externalities.",
+    "url": "https://www.nber.org/papers/w36143",
+    "published_date": "2026-12-14",
+    "source": "NBER",
+    "first_seen": "2026-12-19",
+    "abstract_missing": false,
+    "summary": "本文探讨当企业运营规则本身由政治过程塑造时，金融市场能否有效应对公司外部性。既有金融文献多考察投资者通过资本配置和公司治理影响公司外部性，并把相关规则视为外生给定；但本文指出，监管本身会对投资者行动和公民的金融资产持有作出反应。企业决策与政治决策中不同主体偏好被代表程度的差异，可能引发针对投资者行动的政治反对，而金融的全球触达也会与地方政治利益产生张力。论文据此讨论未来研究的若干方向，并将这些金融与政治的互动应用于气候变化、人工智能、金融稳定以及其他公司外部性议题。",
+    "keywords": [
+      "公司外部性",
+      "金融市场",
+      "政治经济学",
+      "气候风险",
+      "人工智能"
+    ],
+    "ai_comment": "本文的亮点在于将监管内生化，强调投资者行动会通过政治反馈和公民金融持有影响规则制定，并揭示金融全球化与地方政治利益之间的张力。其贡献主要是提出研究议程而非实证检验，为气候、人工智能和金融稳定等外部性治理提供分析框架。",
+    "topic": "公司金融"
+  },
+  {
+    "id": "w36136",
+    "title": "A Theory of Partial Automation: Will Jobs be Commoditized or Winner-Take-All?",
+    "authors": [
+      "Tianyu Fan",
+      "Pascual Restrepo"
+    ],
+    "abstract": "AI can automate some components of a job but not all, leaving workers to decide what to delegate. We develop a theory of partial automation. Who wins depends not on how much of a job is automated but on which components are. Automating core components, where the return to job-specific skill is steepest, brings commoditization, as wages compress and top incumbents lose. Automating peripheral components brings winner-takes-all, as wages disperse and top incumbents gain. Using large language models to measure the coreness and automation exposure of O*NET tasks, we find support for the theory in 1980--2020 and forecast AI's effects.",
+    "url": "https://www.nber.org/papers/w36136",
+    "published_date": "2026-12-14",
+    "source": "NBER",
+    "first_seen": "2026-12-19",
+    "abstract_missing": false,
+    "summary": "论文研究AI只能自动化工作中的部分环节、而非全部，因而劳动者需要决定把哪些任务委托给AI。作者提出一个 partial automation 理论，核心结论是：谁从自动化中受益，不取决于工作被自动化的比例有多高，而取决于被自动化的是哪些组成部分。若自动化的是核心组件——即 job-specific skill 回报最陡峭的部分——会带来商品化（commoditization），表现为工资压缩、顶层在职者受损；若自动化的是外围组件，则会带来赢家通吃（winner-take-all），表现为工资分散、顶层在职者获益。作者利用 large language models 测量 O*NET 任务的核心性（coreness）与 automation exposure，并在1980—2020年的数据中找到支持该理论的证据，同时据此预测AI的影响。",
+    "keywords": [
+      "部分自动化",
+      "任务自动化",
+      "工资不平等",
+      "LLM",
+      "O*NET"
+    ],
+    "ai_comment": "论文的关键贡献是把自动化研究从“自动化多少”转向“自动化哪里”，揭示任务结构位置如何决定工资压缩还是赢家通吃；并用LLM量化O*NET任务核心性，使理论机制可检验、可预测。",
+    "topic": "其他"
+  },
+  {
+    "id": "w36129",
+    "title": "Forecast Information: A Practitioner’s Guide to Incorporating AI Predictions Into Empirical Measurement",
+    "authors": [
+      "Ryan E. Kessler",
+      "Dmitry Taubinsky"
+    ],
+    "abstract": "Evaluating product changes using A/B tests, conjoint analyses, and quasi-experiments is time consuming, expensive, and often still leaves a meaningful margin for error. We develop a statistical framework for using auxiliary forecasts, such as those produced by agentic AI, to augment these empirical analyses. We characterize the optimal use of the forecasts, both in isolation and in combination with empirical estimates. To compare the value of different forecasting methodologies, we introduce forecast information as the fraction of the variation in the forecasts attributable to the underlying true values of the product changes, and provide a method for estimating it from a small set of population moments. We show that forecast information is a sufficient statistic for the value of the auxiliary forecasts in prediction and — under joint normality of true values and forecasts — in decision making, with higher forecast information implying greater value. We apply our framework to agentic AI forecasts of the impacts of over 1,500 product changes evaluated via A/B tests at Amazon. Forecast information increases with model capability and with access to in-context examples from other A/B tests. Augmenting A/B test estimates with forecasts from a higher-capability model given such examples improves prediction accuracy and decision making as much as increasing each A/B test’s sample size by 38 percent and 37 percent, respectively.",
+    "url": "https://www.nber.org/papers/w36129",
+    "published_date": "2026-12-14",
+    "source": "NBER",
+    "first_seen": "2026-12-19",
+    "abstract_missing": false,
+    "summary": "论文针对A/B测试、conjoint analyses和准实验在评估产品变更时耗时、成本高且仍存在较大误差的问题，提出一个利用辅助预测（如agentic AI生成的预测）来增强实证分析的统计框架。作者刻画了辅助预测在单独使用以及与实证估计结合时的最优使用方式，并引入“预测信息”这一指标，将其定义为预测变异中归因于产品变更真实值的比例，同时给出基于少量总体矩估计该指标的方法。研究表明，预测信息是辅助预测在预测中价值的充分统计量，且在真实值与预测服从联合正态分布时也是决策中价值的充分统计量，预测信息越高，辅助预测的价值越大。实证部分将该框架应用于Amazon超过1,500项经A/B测试评估的产品变更影响，并使用agentic AI进行预测；结果显示，预测信息随模型能力提升以及获得其他A/B测试的in-context examples而增加。使用具备更高能力且获得此类示例的模型预测来增强A/B测试估计，在提升预测准确性和决策质量方面，分别相当于将每项A/B测试的样本量增加38%和37%。",
+    "keywords": [
+      "A/B测试",
+      "智能体AI",
+      "预测信息",
+      "实证测量"
+    ],
+    "ai_comment": "论文提出可估计的“预测信息”指标，并将其确立为辅助预测价值的充分统计量，为把agentic AI预测纳入实证测量提供了可操作的统计框架；基于Amazon大规模A/B测试的验证及“等效样本量”解释也颇具实践意义。",
+    "topic": "金融计量/机器学习"
+  },
+  {
+    "id": "w36127",
+    "title": "The Shape of Beliefs: Forecast Skewness and Treasury Bonds",
+    "authors": [
+      "Adem Atmaz",
+      "Michael D. Bauer",
+      "Andrea M. Buffa",
+      "Mikhail Chernov"
+    ],
+    "abstract": "We study how asymmetry in the cross-section of investor beliefs affects Treasury prices and risk premia. Survey forecasts reveal substantial variation in skewness, largely independent of consensus and disagreement. We develop a dynamic equilibrium model in which the mean, variance, and skewness of expected consumption growth are distinct state variables. In equilibrium, belief skewness translates into skewness of interest-rate forecasts and captures information distinct from the time-series skewness of interest rates. The model predicts that higher cross-sectional skewness lowers short rates and bond risk premia. New evidence based on a survey of professional forecasters supports these predictions.",
+    "url": "https://www.nber.org/papers/w36127",
+    "published_date": "2026-12-14",
+    "source": "NBER",
+    "first_seen": "2026-12-19",
+    "abstract_missing": false,
+    "summary": "本文研究投资者信念横截面的不对称性如何影响美国国债价格与风险溢价。基于调查预测数据，作者发现预测偏度存在显著差异，且这种偏度在很大程度上独立于共识预测和分歧程度。为此，论文构建了一个动态均衡模型，将预期消费增长的均值、方差和偏度设定为三个相互独立的状态变量；在均衡中，信念偏度会转化为利率预测的偏度，并包含不同于利率时间序列偏度的信息。模型预测，更高的横截面信念偏度会降低短期利率和债券风险溢价，而基于专业预测者调查的新证据支持了这些预测。",
+    "keywords": [
+      "资产定价",
+      "国债",
+      "风险溢价",
+      "信念偏度",
+      "调查预测"
+    ],
+    "ai_comment": "论文将信念分布的高阶矩（偏度）引入宏观经济与国债定价的均衡框架，区分了横截面信念偏度与利率时间序列偏度，为理解调查预测信息如何进入期限结构和风险溢价提供了新视角。",
+    "topic": "资产定价"
+  },
+  {
+    "id": "w36122",
+    "title": "Aggregating the Effect of Bank Credit Supply Shocks on Firms",
+    "authors": [
+      "Juan Herreño"
+    ],
+    "abstract": "A body of compelling evidence shows that reductions in bank credit supply to corporate customers lead to declines in employment and credit at affected firms. I characterize the aggregate implications of these cross-sectional effects. I aggregate these effects using a model that connects firm-level, regional, and aggregate responses. The model explicitly incorporates the key general equilibrium effects that cross-sectional regressions difference out. Cross-sectional employment and credit elasticities are informative but insufficient to identify aggregate effects of credit supply shocks. Regional and spillover estimates discipline the strength of general equilibrium effects. These pieces of evidence put together imply that the macroeconomic elasticity of output to bank lending supply is large.",
+    "url": "https://www.nber.org/papers/w36122",
+    "published_date": "2026-12-14",
+    "source": "NBER",
+    "first_seen": "2026-12-19",
+    "abstract_missing": false,
+    "summary": "论文关注银行对企业客户的信贷供给减少会导致受影响企业就业和信贷下降这一横截面证据的加总含义，即这些微观效应在宏观层面意味着什么。作者构建一个连接企业层面、区域层面与总体层面响应的模型，将企业层面的横截面效应加总，并显式纳入横截面回归通过差分消除的关键一般均衡效应。分析表明，横截面就业与信贷弹性虽具信息量，但不足以识别信贷供给冲击的总体效应；区域层面估计和溢出效应估计则用于约束一般均衡效应的强度。综合这些证据，论文得出结论：产出对银行信贷供给的宏观经济弹性较大。",
+    "keywords": [
+      "银行信贷供给冲击",
+      "一般均衡",
+      "信贷传导",
+      "企业就业",
+      "宏观弹性"
+    ],
+    "ai_comment": "论文的关键贡献在于指出仅依赖横截面弹性无法推断宏观效应，并通过连接企业、区域与总体层面的模型，用区域和溢出证据约束一般均衡强度，从而为评估银行信贷冲击的宏观影响提供框架。",
+    "topic": "银行与金融中介"
+  },
+  {
+    "id": "w36114",
+    "title": "How Do Venture Capitalists Make Decisions? Ten Years Later",
+    "authors": [
+      "Paul Gompers",
+      "Will Gornall",
+      "Steven N. Kaplan",
+      "Ilya A. Strebulaev"
+    ],
+    "abstract": "We survey 1,234 institutional venture capitalists (VCs) at 1,076 firms in 2026 and compare their answers to those of the 885 institutional VCs at 681 firms we surveyed in 2016. Using the framework in Kaplan and Strömberg (2001), we examine how VCs’ practices in pre-investment screening, structuring investments, and post-investment monitoring and advising have changed. Of the 61 comparable outcomes examined across the two surveys, 30 changed significantly, with some VC practices changing substantially since 2016. VCs close deals faster, perform less due diligence, target smaller ownership stakes, are more founder-friendly on control rights but less flexible on redemption rights, and engage less in post-investment value-add. Most of these changes also occur within the firms that answered both surveys. At the same time, core findings from 2016 remain unchanged: VCs see the management team as more important than business-related characteristics, rate deal selection as the most important source of value, and rarely use discounted cash flow techniques. We also document VCs’ use of artificial intelligence, their views on AI startup valuations, and the importance of secondary exits.",
+    "url": "https://www.nber.org/papers/w36114",
+    "published_date": "2026-12-14",
+    "source": "NBER",
+    "first_seen": "2026-12-19",
+    "abstract_missing": false,
+    "summary": "本文基于Kaplan and Strömberg（2001）的分析框架，对2026年1076家机构中的1234名机构风险投资人（VC）进行问卷调查，并与2016年681家公司885名机构VC的调研结果进行对比，考察VC在投资前筛选（pre-investment screening）、投资结构设计（structuring investments）以及投后监督与辅导（post-investment monitoring and advising）三类实践上的变化。在两次调研可比的61项结果中，有30项发生显著变化：VC完成交易的速度更快、尽职调查做得更少、目标持股比例更小、在控制权上对创始人更为友好但在赎回权（redemption rights）上更不灵活，且投后价值增值活动的参与度下降；这些变化大多在两次均作答的同一批公司内部也存在。与此同时，2016年的核心结论未发生改变：VC认为管理团队比业务特征更重要，将项目筛选视为最重要的价值来源，且很少使用discounted cash flow方法。文中还记录了VC对人工智能的使用情况、他们对AI初创企业估值的看法，以及secondary exits的重要性。",
+    "keywords": [
+      "风险投资",
+      "尽职调查",
+      "控制权条款",
+      "投后管理",
+      "人工智能"
+    ],
+    "ai_comment": "该文以十年前同一框架的重做调研构成了难得的纵向对比，量化刻画了快速融资、轻尽调、小份额持股、创始人友好但投后增值减少的变化趋势，并首次系统纳入AI使用与AI初创估值议题，兼具学术与实务参考价值。",
+    "topic": "公司金融"
+  },
+  {
     "id": "10.1287/mnsc.2024.05263",
     "title": "Can Banning AI-Generated Content Save User-Generated Q&amp;A Platforms?",
     "authors": [
