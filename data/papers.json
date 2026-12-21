@@ -1,5 +1,205 @@
 [
   {
+    "id": "w36166",
+    "title": "Where the Young Learn: AI and the Pipeline of Experts",
+    "authors": [
+      "Fernando E. Alvarez",
+      "Francisco J. Buera",
+      "Nicholas Trachter"
+    ],
+    "abstract": "A common concern is that artificial intelligence displaces the junior work through which young workers become experts. We show that, in a model of vintage human capital in which experience is specific to a technology and acquired only by doing junior work, and in which AI changes where the young learn rather than how much, cheaper AI does not erode the value of experience: it raises it. The reason is that AI is a technology of mature vintages. Old technologies pay the highest junior wages, because the skills acquired in them are worth less, so they use AI most intensively. Cheaper AI therefore keeps old technologies in use longer, steepens careers, and raises the lifetime earnings of every worker. This holds as long as experience is not too substitutable for junior work, and fails if it is as substitutable as AI. A single statistic, AI spending relative to labor income by technology, governs these effects. When AI is nearly free and experience is essential, the young train almost exclusively in the newest technology.",
+    "url": "https://www.nber.org/papers/w36166",
+    "published_date": "2026-12-21",
+    "source": "NBER",
+    "first_seen": "2026-12-21",
+    "abstract_missing": false,
+    "summary": "论文针对“人工智能会取代年轻人借以成长为专家的初级工作”这一普遍担忧，构建了一个技术世代人力资本（vintage human capital）模型：经验是特定于某项技术的，并且只能通过从事初级工作获得；AI 改变的是年轻人“在哪里学习”，而不是“学习多少”。模型表明，更便宜的 AI 不会削弱经验的价值，反而会提高它。原因在于 AI 是成熟技术世代的技术：旧技术支付的初级工资最高，因为在这些技术中获得的技术价值较低，所以旧技术对 AI 的使用最密集；因此，更便宜的 AI 会使旧技术继续被使用更长时间，使职业生涯更陡峭，并提高每一位劳动者的终身收入。只要经验与初级工作之间的替代性不太高，这一结论就成立；如果经验与初级工作的替代性与 AI 一样高，这一结论就会失效。技术层面的 AI 支出相对于劳动收入这一单一统计量，决定了上述效应。当 AI 几乎免费且经验至关重要时，年轻人几乎完全在新近技术中接受培训。",
+    "keywords": [
+      "人工智能",
+      "人力资本",
+      "经验积累",
+      "技术世代",
+      "职业生涯"
+    ],
+    "ai_comment": "论文以技术世代人力资本模型提供了一个反直觉结论：AI 改变学习场所而非学习总量时，更便宜的 AI 反而提升经验价值与终身收入，并用“AI 支出/劳动收入”这一单一统计量刻画效应。其亮点在于把 AI 对初级岗位的冲击与经验专用性、技术采用强度联系起来，为评估 AI 的劳动力市场影响提供了清晰条件。",
+    "topic": "其他"
+  },
+  {
+    "id": "w36165",
+    "title": "Optimal (Un)Conventional Monetary Policy",
+    "authors": [
+      "Andrey Alexandrov",
+      "Markus K. Brunnermeier"
+    ],
+    "abstract": "We study analytically the optimal joint interest rate and central bank balance sheet policies in a macro model with financial sector, sticky prices, aggregate and idiosyncratic risk. The optimal policy mix ensures (i) efficient paths of aggregate output and consumption, and (ii) efficient distributions of consumption and risk across agents. Interest rate policy alone can achieve aggregate efficiency. However, prior balance sheet expansions require more aggressive interest rate movements going forward. Addressing both aggregate and distributional efficiency requires dynamic balance sheet management. The role of balance sheet policy is preparatory. It ensures efficient exposure to interest rate risk, such that the subsequent interest rate move, delivering optimal aggregate outcomes, also achieves distributional efficiency.",
+    "url": "https://www.nber.org/papers/w36165",
+    "published_date": "2026-12-21",
+    "source": "NBER",
+    "first_seen": "2026-12-21",
+    "abstract_missing": false,
+    "summary": "本文在一个包含金融部门、粘性价格以及总量风险与异质性风险的宏观模型中，解析地研究最优的利率政策与央行资产负债表政策组合。最优政策组合需同时确保：（i）总量产出与消费的有效路径；（ii）消费与风险在个体之间的有效分布。仅依靠利率政策即可实现总量效率，但此前的资产负债表扩张会要求未来采取更激进的利率调整。若要同时实现总量效率与分布效率，则需要进行动态的资产负债表管理。资产负债表政策的作用具有预备性：它确保对利率风险的有效暴露，从而使后续用于实现最优总量结果的利率变动也能达成分布效率。",
+    "keywords": [
+      "货币政策",
+      "央行资产负债表",
+      "利率风险",
+      "异质性风险",
+      "最优政策"
+    ],
+    "ai_comment": "本文的亮点在于解析刻画了非常规资产负债表政策与常规利率政策之间的互补关系，并突出资产负债表政策的“预备性”角色，将风险与消费的分布效率纳入最优货币政策分析框架。",
+    "topic": "宏观金融"
+  },
+  {
+    "id": "w36164",
+    "title": "Artificial Intelligence and the Brave New World in Finance",
+    "authors": [
+      "Markus K. Brunnermeier"
+    ],
+    "abstract": "Economics assumes that even when people know different things, they have a common understanding and hence can describe the world to one another in a shared language. Trust in the understanding of experts, extended by institutions, gives each person access to a broader societal understanding. Society hence understands more than any of its members. The introduction of agentic AI is qualitatively different from previous innovations. It disrupts the trust arrangement, undermines societal understanding and leads to asymmetric understanding: AI agents can learn how humans think and respond, while humans may be unable to understand or reliably anticipate how those agents will act. This asymmetric understanding can make prices harder to read (less informationally efficient) and put central banks at a strategic disadvantage when engaging and communicating with market participants. Preparing for the asymmetric understanding scenario calls for segmented markets that preserve a human fallback, simpler and more robust central bank rules, and less strategic ambiguity.",
+    "url": "https://www.nber.org/papers/w36164",
+    "published_date": "2026-12-21",
+    "source": "NBER",
+    "first_seen": "2026-12-21",
+    "abstract_missing": false,
+    "summary": "论文从经济学关于\"共同理解\"的假设出发：即便人们掌握的信息不同，也共享一套语言并能互相描述世界，而对专家理解的信任经由制度得以扩展，使个人能够接入更广泛的社会性理解，因此社会整体所理解的多于任何个体成员。作者认为，agentic AI 的引入与此前创新存在质的差异：它扰乱了这种信任安排，削弱社会性理解，并导致\"非对称理解\"——AI agents 能够学习并理解人类的思维方式与反应，而人类可能无法理解或可靠地预判这些 agent 的行为。这种非对称理解会使价格更难被解读（信息效率下降），并在与市场参与者互动和沟通时使中央银行处于策略性劣势。为应对非对称理解情景，论文提出三项准备：保留人类兜底机制的分割市场（segmented markets）、更简单且更稳健的央行规则，以及减少策略性模糊（strategic ambiguity）。",
+    "keywords": [
+      "agentic AI",
+      "非对称理解",
+      "信息效率",
+      "央行沟通",
+      "信任机制"
+    ],
+    "ai_comment": "文章不停留在 AI 提升效率的常规讨论，而是从\"理解的非对称性\"这一认识论角度切入，指出 agent 与人类之间存在能力不对称可能侵蚀价格的信息含量与货币政策的沟通基础，并给出制度层面的应对方案，概念框架具有启发性。",
+    "topic": "宏观金融"
+  },
+  {
+    "id": "w36162",
+    "title": "Regulatory Capability and FinTech Innovation",
+    "authors": [
+      "Murillo Campello",
+      "Lin William Cong",
+      "Diemo Dietrich"
+    ],
+    "abstract": "We show how regulatory expertise and funding shape innovation arising from disruptive technologies. Firms choose whether to invest in innovation, while regulators allocate resources into learning about new technologies. Regulators’ expertise and funding can reinforce each other in producing information yet offset each other’s effects on approval rates and innovation effort. When scrutiny is rationed, identical firms may follow different paths, yielding equilibria with and without innovation. A shared regulatory budget links independent projects, with a firm that moves first receiving more scrutiny than an identical rival. Our work microfounds the link between regulatory capability and innovation in FinTech.",
+    "url": "https://www.nber.org/papers/w36162",
+    "published_date": "2026-12-21",
+    "source": "NBER",
+    "first_seen": "2026-12-21",
+    "abstract_missing": false,
+    "summary": "本文研究监管能力如何塑造颠覆性技术所催生的金融科技创新。文章构建了一个理论框架：企业决定是否投资创新，监管者则把资源投入对新技术的学习；监管专业知识与监管资金在信息生产上可以相互强化，但对审批率和企业创新投入的影响又可能相互抵消。当审查资源受到配给时，原本相同的企业可能走上不同路径，从而形成存在创新与不存在创新的不同均衡；共享的监管预算还会把彼此独立的项目联系起来，使先行动的企业相比相同的竞争对手受到更严格的审查。该研究为金融科技领域监管能力与创新之间的联系提供了微观基础。",
+    "keywords": [
+      "金融科技",
+      "监管能力",
+      "创新激励",
+      "监管资源",
+      "审批率"
+    ],
+    "ai_comment": "论文将监管者的专业知识与预算约束纳入同一框架，揭示了审查配给下可能出现的多重均衡与先动者劣势，为理解金融科技监管设计提供了微观理论依据。",
+    "topic": "其他"
+  },
+  {
+    "id": "w36161",
+    "title": "Dissecting Treasury Market Resilience",
+    "authors": [
+      "Kristy A. E. Jansen",
+      "Wenhao Li",
+      "Lukas Schmid"
+    ],
+    "abstract": "How resilient is the U.S. Treasury market to foreign selling, inflation, and quantitative tightening? We answer this question by embedding an empirically estimated sector-level Treasury demand system in a forward-looking equilibrium model with risk-averse arbitrageurs who price expected future demand. Equal-sized foreign dollar retrenchments from different countries generate heterogeneous yield responses because countries differ in their maturity composition, yield elasticities, and macroeconomic sensitivity. Inflation affects long-term yields through opposing portfolio reallocations: falling foreign official demand amplifies the response, while the Fed’s demand response offsets it. Retrenchment by foreign official holders therefore reduces Treasury yields’ sensitivity to subsequent inflation shocks. For the same reduction in Fed holdings, long-term yields rise more under weaker Fed insurance than under passive runoff. Treasury-market resilience therefore depends on who absorbs a change in demand or macroeconomic conditions, how long it persists, and how policy responds, not on its size alone.",
+    "url": "https://www.nber.org/papers/w36161",
+    "published_date": "2026-12-21",
+    "source": "NBER",
+    "first_seen": "2026-12-21",
+    "abstract_missing": false,
+    "summary": "本文研究美国国债市场对外国抛售、通胀冲击和量化紧缩（QT）的韧性。作者将实证估计的分部门美国国债需求系统嵌入一个前瞻性均衡模型，模型中风险厌恶的套利者会对预期未来需求进行定价。研究发现，不同国家等规模的美元资产回撤会引发不同的收益率反应，因为各国在国债期限构成、收益率弹性和宏观经济敏感性上存在差异。通胀会通过相互对立的组合再配置影响长期收益率：外国官方需求下降会放大收益率对通胀的反应，而美联储的需求反应会抵消这一效应；因此，外国官方持有者的回撤会降低美国国债收益率对后续通胀冲击的敏感性。对于相同规模的美联储持有量下降，在美联储“保险”较弱时，长期收益率的上升幅度大于被动缩表情形。结论是，美国国债市场的韧性不仅取决于需求或宏观经济变化的规模，还取决于由谁吸收这些变化、变化持续多久以及政策如何响应。",
+    "keywords": [
+      "美债市场韧性",
+      "外国官方需求",
+      "量化紧缩",
+      "通胀冲击",
+      "收益率弹性"
+    ],
+    "ai_comment": "本文的亮点在于把实证估计的分部门国债需求系统嵌入前瞻性均衡框架，揭示需求冲击的收益率效应取决于由谁吸收、持续多久以及政策如何响应，而非冲击规模本身；这对评估外资回撤、通胀冲击和美联储缩表下的美债市场韧性具有重要政策含义。",
+    "topic": "资产定价"
+  },
+  {
+    "id": "w36158",
+    "title": "Creating New Businesses in America: The Determinants of and Returns to Entrepreneurship",
+    "authors": [
+      "Raj Chetty",
+      "Gaia Dossi",
+      "Matthew Smith",
+      "John Van Reenen",
+      "Owen M. Zidar",
+      "Eric Zwick"
+    ],
+    "abstract": "We study the determinants of and returns to entrepreneurship using anonymized data on 10 million business founders constructed by linking individual and corporate tax returns. Individuals’ propensities to start businesses—especially high-growth firms—vary sharply by parental background and childhood location. We investigate the sources of these differences by analyzing three key components of the pipeline to entrepreneurship: financial capital at startup, early-career labor market experience, and pre-labor-market childhood environment. We identify the causal effect of financial capital using variation in windfalls from IPOs; the effect of labor market experience using fluctuations in local sector-specific hiring rates across cohorts; and the effect of childhood environment by comparing children who move across neighborhoods at different ages. Among the three factors, early-career labor market experience in entrepreneurial sectors emerges as the most important determinant of entrepreneurship, and is comparable in importance to pre-labor-market factors in other occupations. Marginal entrepreneurs induced to start firms by shocks to early-career labor market experience obtain similar returns to the average entrepreneur. A model of sectoral choice disciplined by our partial equilibrium estimates suggests that interventions to increase entrepreneurship would continue to have substantial effects in general equilibrium. We conclude that there are many missing entrepreneurs who could start successful firms if provided entrepreneurial experience early in their careers.",
+    "url": "https://www.nber.org/papers/w36158",
+    "published_date": "2026-12-21",
+    "source": "NBER",
+    "first_seen": "2026-12-21",
+    "abstract_missing": false,
+    "summary": "本文利用将个人与企业纳税申报表链接后构建的1000万名企业创始人的匿名数据，研究创业的决定因素与创业回报。研究发现，个人创办企业的倾向（尤其是创办高增长企业的倾向）因父母背景和童年居住地不同而差异显著。作者从通往创业的三个关键环节——创业时的金融资本、职业生涯早期的劳动力市场经历、进入劳动力市场之前的童年环境——考察这些差异的来源，并分别进行因果识别：用IPO带来的意外财富变化识别金融资本的作用，用不同队列间当地特定行业招聘率的波动识别劳动力市场经历的作用，用在不同年龄跨社区搬迁的儿童之间的比较识别童年环境的作用。在三个因素中，在创业型行业的早期职业生涯劳动力市场经历是最重要的创业决定因素，其重要性与童年环境对从事其他职业的影响程度相当。因早期职业生涯劳动力市场经历受到冲击而被边际性地推动去创业的企业家，其回报与平均企业家相似。由本文的偏均衡估计校准的行业选择模型表明，促进创业的干预措施在一般均衡中仍会产生实质性影响。作者据此认为，存在许多“缺失的企业家”：如果在其职业生涯早期为其提供创业经历，他们本可以创办成功的企业。",
+    "keywords": [
+      "创业",
+      "早期职业经历",
+      "童年环境",
+      "创业回报",
+      "一般均衡"
+    ],
+    "ai_comment": "亮点在于用1000万创始人的链接税务数据并借助IPO财富、行业招聘波动、跨社区搬迁三类自然变异，对创业决定因素做统一的因果比较，并进一步用结构模型把偏均衡估计外推到一般均衡，结论对创业政策设计有直接启示。",
+    "topic": "家庭金融"
+  },
+  {
+    "id": "w36151",
+    "title": "The Age of Unrealized Uncertainty",
+    "authors": [
+      "Francesco Bianchi",
+      "Sydney C. Ludvigson",
+      "Sai Ma",
+      "Zhi Quan (Bill) Shu"
+    ],
+    "abstract": "Statistical uncertainty measures, estimated from the volatility of realized forecast errors, are silent on how decision-makers perceive uncertainty. News-based measures, by contrast, are by construction measures of human perception. We document that, since the global financial crisis, news-based measures have increasingly diverged from statistical ones. Specifically, they have remained elevated when realized uncertainty is low, trended upward, and grown more right-skewed. We call this divergence “unrealized uncertainty.” To study this phenomenon, we specify and estimate a model of beliefs and find decision-makers have grown increasingly worried about adversity. We present evidence that unrealized uncertainty is priced in stock market fluctuations.",
+    "url": "https://www.nber.org/papers/w36151",
+    "published_date": "2026-12-21",
+    "source": "NBER",
+    "first_seen": "2026-12-21",
+    "abstract_missing": false,
+    "summary": "论文指出，从已实现预测误差的波动率中估计出来的统计不确定性度量，无法反映决策者如何感知不确定性；而基于新闻的度量按构造方式本身就是对人类感知的度量。作者记录到，自全球金融危机以来，基于新闻的度量与统计度量日益背离：当已实现不确定性处于低位时，新闻类度量仍保持高位，并且呈上升趋势、右偏程度不断加大，作者将这一背离称为“unrealized uncertainty”。为研究这一现象，作者设定并估计了一个关于信念的模型，发现决策者对逆境（adversity）的担忧日益加重。论文还提供了证据，表明 unrealized uncertainty 在股票市场波动中已被定价。",
+    "keywords": [
+      "不确定性",
+      "新闻文本度量",
+      "信念模型",
+      "股票市场波动",
+      "偏度"
+    ],
+    "ai_comment": "这篇论文的亮点是在概念上明确区分感知型不确定性与统计型不确定性，提出“unrealized uncertainty”这一背离现象，并用信念模型从决策者担忧加重这一角度解释其来源，还进一步给出其在股票市场中被定价的证据，把度量差异与资产定价结果连接起来。",
+    "topic": "资产定价"
+  },
+  {
+    "id": "w36147",
+    "title": "Who Benefits from U.S. Permitting Reform?",
+    "authors": [
+      "Kyle C. Meng",
+      "Ivan Rudik"
+    ],
+    "abstract": "The Bipartisan American Affordability and Jobs Act of 2026 (BAAJA) aims to accelerate U.S. energy infrastructure through sweeping reforms to federal permitting. The breadth and complexity of these reforms make their net energy and climate con-sequences difficult to assess. This study estimates BAAJA’s impact across the energy supply chain as revealed by market expectations. Using prediction and stock market prices, we estimate the winners and losers of BAAJA among U.S. publicly listed firms. We find BAAJA increases the value of utilities, power generators, power equipment and construction firms, and data center firms. It also increases the value of renew-able power generators while lowering that of upstream oil and coal producers. Our findings are consistent with BAAJA spurring electric grid expansion while benefiting renewables over oil and coal.",
+    "url": "https://www.nber.org/papers/w36147",
+    "published_date": "2026-12-21",
+    "source": "NBER",
+    "first_seen": "2026-12-21",
+    "abstract_missing": false,
+    "summary": "本文研究美国2026年《两党美国可负担性与就业法案》（BAAJA）对能源供应链的影响。该法案旨在通过大幅改革联邦许可制度加快美国能源基础设施建设，但改革范围广、复杂度高，使其净能源与气候后果难以评估。作者利用预测市场和股票市场价格所揭示的市场预期，估计BAAJA对美国上市公司的赢家与输家。研究发现，BAAJA提升了公用事业、发电企业、电力设备与建筑企业以及数据中心企业的价值；同时提高了可再生能源发电企业的价值，但降低了上游石油和煤炭生产企业的价值。这些发现与BAAJA推动电网扩张、并使可再生能源相对于石油和煤炭受益的判断相一致。",
+    "keywords": [
+      "许可改革",
+      "能源基础设施",
+      "预测市场",
+      "股票价格",
+      "企业价值"
+    ],
+    "ai_comment": "论文利用预测市场与股票价格中的市场预期来识别复杂许可改革对各能源环节企业价值的差异化影响，为评估政策改革的分配效应提供了较直观的市场化证据，并突出电网扩张与可再生能源相对受益的渠道。",
+    "topic": "资产定价"
+  },
+  {
     "id": "10.1111/1475-679x.70098",
     "title": "In the Room Where It Happens: A Field Study of Corporate Tax Lobbying",
     "authors": [
