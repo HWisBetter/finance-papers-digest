@@ -1,5 +1,30 @@
 [
   {
+    "id": "10.1016/j.jfineco.2026.104427",
+    "title": "Investor activism and the green transition",
+    "authors": [
+      "Sebastian Gryglewicz",
+      "Simon Mayer",
+      "Erwan Morellec"
+    ],
+    "abstract": "We study impact activism, where activist investors promote green transitions in firms. This activism faces two key challenges. First, an internal free-rider problem arises when insiders and activists free-ride on each other’s efforts, weakening activism’s effectiveness. Second, an external free-rider problem emerges when gains from activism are reflected in stock prices, discouraging activist investment or tilting it toward firms capable of transitioning independently. Our analysis highlights how factors such as investor preferences, carbon taxes, and firms’ ownership structure — public versus private — shape the effectiveness of activism, clarifying the conditions under which activism supports, rather than hinders, firms’ green transition.",
+    "url": "https://doi.org/10.1016/j.jfineco.2026.104427",
+    "published_date": "2026-12-22",
+    "source": "JFE",
+    "first_seen": "2026-12-22",
+    "abstract_missing": false,
+    "summary": "本文研究\"影响力型积极主义\"（impact activism），即积极投资者推动企业进行绿色转型的行为。作者指出这类行动面临两大关键挑战：其一，内部搭便车问题——内部人与积极投资者相互依赖对方的努力而坐享其成，从而削弱了积极主义的有效性；其二，外部搭便车问题——当积极主义带来的收益被反映到股价中时，会抑制积极投资者的投入意愿，或使其将行动偏向那些本就具备独立转型能力的企业。分析进一步说明，投资者偏好、碳税以及企业的所有权结构（上市与未上市之别）等因素如何塑造积极主义的有效性，并厘清了积极主义在何种条件下能够支持而非阻碍企业的绿色转型。",
+    "keywords": [
+      "投资者积极主义",
+      "绿色转型",
+      "搭便车问题",
+      "股权结构",
+      "碳税"
+    ],
+    "ai_comment": "论文将影响力型积极主义中的搭便车问题区分为内部与外部两类，为理解股东推动绿色转型的激励扭曲提供了清晰的分析框架，其对投资者偏好、碳税与上市/非上市所有权结构的条件性讨论具有明确的政策与治理含义。",
+    "topic": "公司治理"
+  },
+  {
     "id": "w36166",
     "title": "Where the Young Learn: AI and the Pipeline of Experts",
     "authors": [
@@ -198,6 +223,32 @@
     ],
     "ai_comment": "论文利用预测市场与股票价格中的市场预期来识别复杂许可改革对各能源环节企业价值的差异化影响，为评估政策改革的分配效应提供了较直观的市场化证据，并突出电网扩张与可再生能源相对受益的渠道。",
     "topic": "资产定价"
+  },
+  {
+    "id": "10.1093/rfs/hhag111",
+    "title": "Lending by Servicing: Monetary Policy Transmission through Shadow Banks",
+    "authors": [
+      "Isha Agarwal",
+      "Malin Hu",
+      "Raluca A Roman",
+      "Keling Zheng"
+    ],
+    "abstract": "We propose a new conceptual framework for monetary policy transmission through shadow banks that highlights the role of mortgage servicing. Mortgage servicing acts as a natural hedge against interest rate shocks: higher rates reduce prepayments, increasing the collateral value of servicing assets and servicing cash flow. Shadow banks with greater servicing exposure can therefore obtain more funding and sustain lending following monetary tightening. This channel is weaker for traditional banks due to their reliance on deposit funding and the capital charge on servicing assets. Our estimates suggest that the servicing channel has dampened monetary policy transmission to aggregate mortgage lending. (JEL E52, G21, G23)",
+    "url": "https://doi.org/10.1093/rfs/hhag111",
+    "published_date": "2026-12-21",
+    "source": "RFS",
+    "first_seen": "2026-12-22",
+    "abstract_missing": false,
+    "summary": "本文提出一个关于货币政策通过影子银行传导的新概念框架，强调住房抵押贷款服务（mortgage servicing）的作用。其核心机制在于：mortgage servicing 构成对利率冲击的自然对冲——利率上升会降低提前还款（prepayment），从而提高服务资产的抵押品价值并增加服务现金流。因此，在货币紧缩之后，service exposure（服务敞口）更大的影子银行能够获得更多融资并维持放贷。相比之下，传统银行由于依赖存款融资，且服务资产需承担资本计提（capital charge），这一渠道对其作用更弱。作者估计表明，该 servicing 渠道已经削弱了货币政策向总体住房抵押贷款（aggregate mortgage lending）的传导效果。",
+    "keywords": [
+      "货币政策传导",
+      "影子银行",
+      "住房抵押贷款服务",
+      "利率冲击",
+      "提前还款"
+    ],
+    "ai_comment": "论文把 mortgage servicing 视为对利率冲击的自然对冲，从而为影子银行在紧缩时期的放贷韧性提供了新的机制解释，并指出这一渠道会削弱货币政策的总体传导效力，视角新颖且具有政策含义。",
+    "topic": "银行与金融中介"
   },
   {
     "id": "10.1111/1475-679x.70098",
