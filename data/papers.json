@@ -1,5 +1,28 @@
 [
   {
+    "id": "10.1111/jofi.70111",
+    "title": "Bad News Bankers: Evidence from Pre‐1914 Sovereign Debt Markets on Monitor Reputation and Contagion",
+    "authors": [
+      "Sasha Indarte"
+    ],
+    "abstract": "Financial institutions facilitate access to financing not only by providing funding, but also by acting as monitors of securities issuers. When an issuer's default damages the reputation of its monitor, contagion may spread to other securities sharing the same monitor. This paper empirically documents that shared monitors can be an important source of contagion. Exploiting features of early sovereign bond markets (where underwriters acted as monitors of sovereigns) and new bond‐level data on defaults and prices, I find significant contagion: There is an additional 43% pass‐through of a defaulting bond's price decline to nondefaulting bonds when sharing an underwriter.",
+    "url": "https://onlinelibrary.wiley.com/doi/10.1111/jofi.70111",
+    "published_date": "2026-12-22",
+    "source": "JF",
+    "first_seen": "2026-12-23",
+    "abstract_missing": false,
+    "summary": "本文研究金融机构除提供资金外，还作为证券发行人的监督者（monitor）时，发行人违约是否会因损害监督者声誉而向共享同一监督者的其他证券传染。作者利用1914年以前主权债券市场的制度特征——承销商（underwriter）同时充当主权发行人的监督者——并结合新构建的债券层面违约与价格数据，实证检验这一传染渠道。研究发现存在显著的传染效应：当违约债券与非违约债券共享同一承销商时，违约债券价格下跌向非违约债券的传导额外增加43%。这表明共享监督者可以成为金融传染的重要来源。",
+    "keywords": [
+      "主权债务",
+      "金融传染",
+      "承销商",
+      "监督者声誉",
+      "债券价格"
+    ],
+    "ai_comment": "论文利用早期主权债券市场中承销商兼任监督者的制度特征，将监督者声誉渠道从其他传染机制中识别出来，并以债券层面数据给出43%的额外传导这一量化证据，对理解金融中介在证券监督和风险传染中的角色很有启发。",
+    "topic": "银行与金融中介"
+  },
+  {
     "id": "10.1016/j.jfineco.2026.104427",
     "title": "Investor activism and the green transition",
     "authors": [
