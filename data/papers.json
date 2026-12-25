@@ -1,5 +1,80 @@
 [
   {
+    "id": "10.1287/mnsc.2025.01613",
+    "title": "The Aggregated Equity Risk Premium",
+    "authors": [
+      "Vitor Azevedo",
+      "Christoph Riedersberger",
+      "Mihail Velikov"
+    ],
+    "abstract": "This paper introduces a bottom-up approach to predicting the equity risk premium that first estimates expected returns on individual stocks before aggregating them to the market level. Traditional approaches aggregate firm-level predictors before forecasting, discarding the conditional variation that makes firm-level prediction powerful. Our deep-learning combination forecast (DLCF) avoids this information loss by averaging stock-level return predictions from neural networks of varying complexity, trained on a comprehensive two-dimensional feature set of postpublication firm-level characteristics and macroeconomic variables. The DLCF achieves an out-of-sample [Formula: see text] of 2.74% from 2000 to 2021, a period over which standard aggregate predictors and their combinations largely fail to beat the historical average. A simple DLCF-based market-timing strategy yields a net cumulative return more than double that of buy-and-hold, with gains concentrated during economic downturns and high-friction regimes. This paper was accepted by Kay Giesecke, finance. Supplemental Material: The data files are available at https://doi.org/10.1287/mnsc.2025.01613 .",
+    "url": "https://doi.org/10.1287/mnsc.2025.01613",
+    "published_date": "2026-12-24",
+    "source": "MS",
+    "first_seen": "2026-12-25",
+    "abstract_missing": false,
+    "summary": "该论文提出一种自下而上的股权风险溢价预测方法：先估计个股的预期收益，再将其加总到市场层面。传统方法通常在预测前先把企业层面的预测变量加总，因而丢失了使企业层面预测更有力的条件变异信息。为避免这种信息损失，作者构建了深度学习组合预测（deep-learning combination forecast, DLCF），其做法是对不同复杂度神经网络给出的个股收益预测取平均；这些神经网络在一个由已发表的企业层面特征与宏观经济变量构成的二维特征集上训练。结果显示，DLCF在2000年至2021年的样本外R²为2.74%，而这一时期标准的总体预测变量及其组合大多无法战胜历史平均值。基于DLCF的简单市场择时策略获得的净累计收益是买入持有策略的两倍以上，且收益主要集中出现在经济下行和高摩擦状态期间。",
+    "keywords": [
+      "股权风险溢价",
+      "深度学习",
+      "自下而上预测",
+      "样本外预测",
+      "市场择时"
+    ],
+    "ai_comment": "论文的关键创新在于把企业层面的条件信息保留到预测之后再加总，并用多复杂度神经网络组合提升股权风险溢价的样本外可预测性；其择时策略在公司层面的信息利用和下行期收益上具有亮点。",
+    "topic": "资产定价"
+  },
+  {
+    "id": "10.1287/mnsc.2024.07802",
+    "title": "Dancing to the Same Tune: Commonality in Securities Lending Fees",
+    "authors": [
+      "Spencer Andrews",
+      "Christian Lundblad",
+      "Adam Reed"
+    ],
+    "abstract": "We document the existence of commonality in equity lending fees and show that it represents an important limit to arbitrage. The common component of loan fees explains a large share of variation in borrowing costs, and high loan fees are especially sensitive to this common component. Loan fee commonality is associated with several asset pricing and macroeconomic variables, suggesting that it reflects economically meaningful states of the world. We further document a strong relationship between systematic loan fee volatility and both low future returns and reduced price efficiency. Decomposing loan fee commonality into demand and supply components reveals that both forces contribute materially to systematic movements in borrowing costs, validating a fee-based measurement approach that naturally aggregates information from both sides of the lending market. This paper was accepted by Tomasz Piskorski, finance. Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2024.07802 .",
+    "url": "https://doi.org/10.1287/mnsc.2024.07802",
+    "published_date": "2026-12-24",
+    "source": "MS",
+    "first_seen": "2026-12-25",
+    "abstract_missing": false,
+    "summary": "本文记录了股票借贷费用（equity lending fees）中存在的共同性（commonality），并表明这种共同性是套利限制的重要来源。借贷费用的共同成分解释了借款成本变动的很大一部分，且较高的借贷费用对共同成分尤其敏感。借贷费用共同性与多项资产定价变量和宏观经济变量相关，说明它反映了具有经济意义的世界状态。作者进一步发现，系统性借贷费用波动与未来收益较低以及价格效率下降之间存在强关系。将借贷费用共同性分解为需求侧和供给侧成分后，结果显示两股力量都对借款成本的系统性变动有实质性贡献，从而验证了一种基于费用的度量方法，该方法能够自然地汇总借贷市场双侧的信息。",
+    "keywords": [
+      "证券借贷费用",
+      "套利限制",
+      "共同因子",
+      "价格效率",
+      "系统性波动"
+    ],
+    "ai_comment": "论文把股票借贷费用的共同波动提升为套利限制和资产定价中的系统性因素，并通过需求—供给分解说明基于费用的度量能够同时捕捉借贷市场两侧信息，具有较好的机制解释力。",
+    "topic": "资产定价"
+  },
+  {
+    "id": "10.1111/jofi.70112",
+    "title": "0DTE Option Pricing",
+    "authors": [
+      "Federico M. Bandi",
+      "Nicola Fusari",
+      "Roberto Renò"
+    ],
+    "abstract": "We provide a local‐in‐time pricing approach, relying on Edgeworth‐like expansions of the return characteristic function, explicitly suited to value ultra‐short‐tenor options. The expansions yield skewness and kurtosis adjustments that depend on the underlying nonaffine return characteristics in closed form. We document significant improvements in the pricing and hedging of zero‐days‐to‐expiry (0DTE) options as compared to state‐of‐the‐art models. By estimating structurally 0DTE‐based return and variance risk premia, we also offer suggestive evidence of nearly instantaneous predictability.",
+    "url": "https://onlinelibrary.wiley.com/doi/10.1111/jofi.70112",
+    "published_date": "2026-12-24",
+    "source": "JF",
+    "first_seen": "2026-12-25",
+    "abstract_missing": false,
+    "summary": "本文提出一种局部时间（local-in-time）定价方法，基于对收益特征函数进行类 Edgeworth 展开，专门用于为超短期期权估值。该展开可在闭式解中得到依赖于标的非仿射收益特征的偏度与峰度调整项。与现有最先进模型相比，文中记录到该方法在零日到期（0DTE）期权的定价与对冲上有显著改进。作者还通过结构化估计基于 0DTE 的收益风险溢价和方差风险溢价，提供了近乎即时可预测性的提示性证据。",
+    "keywords": [
+      "0DTE期权",
+      "期权定价",
+      "Edgeworth展开",
+      "风险溢价",
+      "短期可预测性"
+    ],
+    "ai_comment": "论文的亮点在于把局部时间展开与闭式偏度、峰度调整结合，针对极短期限期权给出可操作的定价与对冲框架，并进一步从 0DTE 期权中结构化提取风险溢价信息，兼具方法贡献与实证价值。",
+    "topic": "衍生品"
+  },
+  {
     "id": "10.1111/jofi.70111",
     "title": "Bad News Bankers: Evidence from Pre‐1914 Sovereign Debt Markets on Monitor Reputation and Contagion",
     "authors": [
