@@ -1,5 +1,53 @@
 [
   {
+    "id": "10.1287/mnsc.2024.08847",
+    "title": "The Impact of Beliefs on Credit Markets: Evidence from Rating Agencies",
+    "authors": [
+      "Chen Wang",
+      "Gregory Weitzner"
+    ],
+    "abstract": "An open question in finance and economics is how the beliefs of agents affect the credit cycle and real economic activity. We analyze the impact of beliefs on credit markets in the context of credit rating agencies. We create a measure of rating agencies’ subjective beliefs based on the difference between their forecast of future aggregate credit spreads and the consensus of other financial institutions. When rating agencies become more optimistic, they issue higher credit ratings even though their forecasts do not contain additional information about future aggregate credit spreads beyond the consensus. This optimism leads to lower initial yields and lower subsequent returns for newly issued bonds. Firms respond to this mispricing by increasing their debt, leverage, and investment, where the effects are concentrated among rated firms. Finally, rating agencies become more optimistic as their head economists’ property values increase. Our analysis shows how subjective beliefs drive aggregate financing and investment behavior through mispricing in credit markets. This paper was accepted by Camelia Kuhnen, finance. Funding: C. Wang acknowledges financial support from a Whitebox Advisors research grant from the International Center for Finance at Yale School of Management. Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2024.08847 .",
+    "url": "https://doi.org/10.1287/mnsc.2024.08847",
+    "published_date": "2026-12-29",
+    "source": "MS",
+    "first_seen": "2026-12-30",
+    "abstract_missing": false,
+    "summary": "本文研究代理人的信念如何影响信贷周期与实体经济，以信用评级机构为情境。作者构建了评级机构主观信念的度量，即其对未来总体信用利差（aggregate credit spreads）的预测与其他金融机构共识之间的差异。研究发现，当评级机构变得更乐观时，它们会给出更高的信用评级，尽管其预测相对于共识并不包含关于未来总体信用利差的额外信息；这种乐观导致新发行债券的初始收益率更低、后续回报也更低。企业会通过增加债务、杠杆和投资来回应这种错误定价，且该效应主要集中在有评级的公司中。最后，评级机构首席经济学家的房产价值上升时，评级机构会变得更乐观。文章表明，主观信念如何通过信贷市场中的错误定价驱动总体融资与投资行为。",
+    "keywords": [
+      "信用评级",
+      "主观信念",
+      "信用利差",
+      "错误定价",
+      "企业投资"
+    ],
+    "ai_comment": "本文的亮点在于构造评级机构主观信念的度量，并把信念、评级、债券定价与企业融资投资行为联系起来，为信贷周期提供了信念驱动的微观解释；以首席经济学家房产价值作为信念变化的来源也颇具新意。",
+    "topic": "公司金融"
+  },
+  {
+    "id": "10.1016/j.jfineco.2026.104426",
+    "title": "Shared culture and technological innovation: Evidence from corporate R&amp;D teams",
+    "authors": [
+      "Tristan Fitzgerald",
+      "Xiaoding Liu"
+    ],
+    "abstract": "We open the black box of firm innovation production by examining its most important input: the teams of employees tasked with creating new inventions. Using a novel within-firm research design that tracks the universe of U.S. corporate inventors and their teams across four decades, we find that inventors’ shared cultural values are a critical driver of inventor team formation. Moreover, using premature co-inventor deaths as exogenous shocks to team composition, we document both positive and negative impacts of inventor team cultural diversity on team patent production. Less culturally diverse teams produce a higher overall quantity of patents that tend to exploit existing technologies, while more culturally diverse teams produce more risky, exploratory patents with a greater potential for high-impact innovations. Exploring the underlying mechanisms, we present micro-level evidence that culturally diverse teams tend to seek new knowledge from more heterogeneous and non-traditional input information sources, but they also face greater knowledge integration challenges. Overall, our results present a more nuanced perspective on diversity, revealing that it does not lead to uniformly better or worse outcomes, but instead impacts the nature of economic output.",
+    "url": "https://doi.org/10.1016/j.jfineco.2026.104426",
+    "published_date": "2026-12-29",
+    "source": "JFE",
+    "first_seen": "2026-12-30",
+    "abstract_missing": false,
+    "summary": "论文打开了企业创新生产的黑箱，聚焦其最重要的投入：负责创造新发明的员工团队。作者采用新颖的企业内部研究设计，追踪美国企业发明人及其团队长达四十年的全样本，发现发明人共享的文化价值观是发明人团队形成的关键驱动因素。进一步，论文以共同发明人过早死亡作为团队构成的外生冲击，发现发明人团队的文化多样性对团队专利产出同时产生正向和负向影响：文化多样性较低的团队专利总量更高，且更倾向于利用现有技术；文化多样性较高的团队则产出更多具有风险性、探索性的专利，这些专利更有潜力带来高影响力创新。在机制上，微观层面的证据表明，文化多样性团队倾向于从更多样化、非传统的输入信息源中寻求新知识，但也面临更大的知识整合挑战。总体而言，论文对多样性给出了更细致的视角：多样性并不必然带来一致更好或更坏的结果，而是改变经济产出的性质。",
+    "keywords": [
+      "文化多样性",
+      "企业创新",
+      "研发团队",
+      "专利产出",
+      "发明人"
+    ],
+    "ai_comment": "论文将共享文化价值观引入创新团队形成与产出的微观分析，并借助共同发明人过早死亡这一外生冲击进行因果识别，其突出贡献在于揭示多样性影响的是创新产出的性质（探索性与风险性），而非单纯的产出水平，对多样性与创新政策具有更细致的启示。",
+    "topic": "公司金融"
+  },
+  {
     "id": "w36204",
     "title": "Commodity Prices and Volatility in Response to Anticipated Climate Change",
     "authors": [
@@ -403,6 +451,106 @@
     ],
     "ai_comment": "论文把加密货币暴跌的宏观后果拆成财富效应、金融溢出和宏观乘数三条渠道，并给出可量化的 GDP 成本，还用两层反向压力测试描绘加密市场规模与系统性重要性的门槛，提供了一个清晰、便于政策讨论的量化框架；不足之处在于摘要未交代具体模型结构与参数校准来源。",
     "topic": "宏观金融"
+  },
+  {
+    "id": "10.1287/mnsc.2025.02851",
+    "title": "Mortgage Regulation in Segmented Housing Markets with Search Frictions",
+    "authors": [
+      "Yushi Peng"
+    ],
+    "abstract": "This paper investigates how mortgage regulation affects demand, house prices, and liquidity in segmented housing markets with search frictions. Using unique transaction data from China, I estimate a structural model of home listing, selling, and purchasing for heterogeneous housing products that captures the housing market microstructure. Through counterfactual experiments, I quantify the impact of changes in mortgage credit conditions on house prices and market liquidity. The results show that mortgage credit tightening has asymmetric effects across housing segments: demand shifts away from larger and urban properties toward smaller and suburban ones, and market frictions amplify these cross-segment spillovers. The findings suggest that policies designed to stabilize housing markets may also affect affordability at the lower end. This paper was accepted by Tomasz Piskorski, finance. Funding: This work was supported by the Swiss National Science Foundation [Grant P2ZHP1_199478]. Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2025.02851 .",
+    "url": "https://doi.org/10.1287/mnsc.2025.02851",
+    "published_date": "2026-12-28",
+    "source": "MS",
+    "first_seen": "2026-12-30",
+    "abstract_missing": false,
+    "summary": "本文研究在存在 search frictions 的分割住房市场中，mortgage regulation 如何影响住房需求、房价与市场流动性。作者利用中国独特的交易数据，估计了一个涵盖异质性住房产品挂牌、出售与购买决策的结构性模型，以刻画住房市场微观结构；并通过反事实实验量化 mortgage credit conditions 变化对房价和市场流动性的影响。结果显示，mortgage credit tightening 在不同住房细分市场之间产生非对称效应：需求从较大和城市房产转向较小和郊区房产，且市场摩擦会放大这些跨细分市场的溢出效应。研究结论表明，旨在稳定住房市场的政策也可能影响低端住房的可负担性。",
+    "keywords": [
+      "房贷监管",
+      "住房市场",
+      "搜索摩擦",
+      "结构性模型",
+      "市场流动性"
+    ],
+    "ai_comment": "论文将分割住房市场与 search frictions 纳入结构性模型，并用中国交易数据进行反事实量化，亮点在于揭示房贷信贷收紧的跨细分市场溢出及其对低端可负担性的政策含义。",
+    "topic": "家庭金融"
+  },
+  {
+    "id": "10.1287/mnsc.2025.01867",
+    "title": "GSE Restrictions, Credit Supply, and Rental Market Spillovers",
+    "authors": [
+      "Natee Amornsiripanitch",
+      "Philip Strahan",
+      "Song Zhang",
+      "Xiang Zheng"
+    ],
+    "abstract": "In 2021, the U.S. Treasury capped the amount of second home and investment property mortgages that Fannie Mae and Freddie Mac can buy. The policy lowered credit supply of affected mortgages. Bank and nonbank lenders display a similar supply response, suggesting that deposits offer no advantage in mortgage lending. Lenders adjust credit supply at both the portfolio and market levels, suggesting that lenders manage credit provision market by market. Rental housing supply declines and rents increase, consistent with higher financing costs in supplying rental units. This paper was accepted by Tomasz Piskorski, finance. Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2025.01867 .",
+    "url": "https://doi.org/10.1287/mnsc.2025.01867",
+    "published_date": "2026-12-28",
+    "source": "MS",
+    "first_seen": "2026-12-30",
+    "abstract_missing": false,
+    "summary": "本文研究2021年美国财政部限制 Fannie Mae 和 Freddie Mac 可购买的 second home 与 investment property 抵押贷款规模这一政策的影响。该政策降低了受影响的抵押贷款的信贷供给；银行与非银行 lender 表现出相似的供给反应，表明存款在抵押贷款发放中并不构成优势。lender 在贷款组合层面和市場层面同时调整信贷供给，说明其逐市场管理信贷投放。进一步地，租赁住房供给下降、租金上升，这与提供租赁住房单元面临更高融资成本相一致。",
+    "keywords": [
+      "GSE",
+      "信贷供给",
+      "抵押贷款",
+      "租赁市场",
+      "银行与非银行机构"
+    ],
+    "ai_comment": "本文利用GSE购买限制这一政策冲击识别抵押贷款信贷供给收缩，并将银行与非银行机构、组合与市场层面的调整以及租赁市场溢出联系起来，揭示了住房金融政策向租赁住房供给和租金的传导。",
+    "topic": "银行与金融中介"
+  },
+  {
+    "id": "10.1287/mnsc.2024.08118",
+    "title": "Gender Differences in Labor Outcomes: Evidence from Executives at Publicly Traded Companies",
+    "authors": [
+      "Grace E. Arnold",
+      "Meredith E. Rhodes"
+    ],
+    "abstract": "We examine gender differences in labor market outcomes for chief executive officers and chief financial officers (CFOs) following financial restatements at publicly traded U.S. companies from 2004 to 2022. Although fiduciary duties, public disclosure, and regulatory accountability should minimize gender-based disparities, we find that female executives experience more adverse outcomes. Female executives are 15 percentage points more likely to experience turnover around restatement announcements, with the effect concentrated among CFOs. Among the executives who remain, the noncash share of compensation falls by 7 percentage points for women, whereas men’s share increases slightly. These differences are not explained by firm restatement risk, firm visibility, restatement severity, or market expectations about future performance. Our findings extend evidence on gender punishment gaps to settings where institutional features create strong incentives for performance-based evaluation. This paper was accepted by Camelia Kuhnen, finance. Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2024.08118 .",
+    "url": "https://doi.org/10.1287/mnsc.2024.08118",
+    "published_date": "2026-12-28",
+    "source": "MS",
+    "first_seen": "2026-12-30",
+    "abstract_missing": false,
+    "summary": "本文考察2004年至2022年美国上市公司在财务重述后，首席执行官（CEO）和首席财务官（CFO）的劳动市场结果是否存在性别差异。尽管受托责任、公开披露和监管问责应会削弱基于性别的差异，研究发现女性高管仍经历更不利的结果：女性高管在重述公告前后发生更替的可能性高出15个百分点，且这一效应主要集中在CFO中。在留任高管中，女性薪酬的非现金部分占比下降7个百分点，而男性的该比例略有上升。上述差异无法由公司重述风险、公司可见度、重述严重程度或市场对未来业绩的预期解释。研究将关于性别惩罚差距的证据扩展到制度特征强烈激励基于绩效评估的情境。",
+    "keywords": [
+      "性别差异",
+      "高管更替",
+      "财务重述",
+      "薪酬结构",
+      "公司治理"
+    ],
+    "ai_comment": "论文利用美国上市公司财务重述这一压力情境，揭示了即使在强监管和高问责环境下，女性高管仍面临更严重的职业惩罚与薪酬不利变化，且效应集中在CFO。其贡献在于将性别惩罚差距研究拓展到绩效评估激励尤为明确的公司治理场景。",
+    "topic": "公司治理"
+  },
+  {
+    "id": "10.1287/mnsc.2024.05806",
+    "title": "Detecting Corporate Fraud with Noisy Labels",
+    "authors": [
+      "Min Zhu",
+      "Liu Yang",
+      "Daniel Ahfock",
+      "You-Gan Wang",
+      "Geoffrey McLachlan"
+    ],
+    "abstract": "Detecting accounting fraud in real time is challenging because regulatory enforcement actions are disclosed only after lengthy and variable delays, leaving many fraudulent financial statements temporarily unlabeled. We develop a two-process positive–unlabeled learning framework for Accounting and Auditing Enforcement Releases–based fraud detection that models fraud commission and regulatory detection separately, together with a direct marginal-likelihood estimator for joint estimation. Using U.S. public firms from 1990 to 2019, we show that the framework consistently outperforms conventional supervised models and heuristic label-cleaning approaches in out-of-sample prediction. It is particularly effective at identifying fraud involving core financial statement accounts, which is more difficult to detect and typically associated with longer disclosure delays. By explicitly accounting for partial observability created by regulatory disclosure lags, the model estimates ex ante fraud risk using only information available at the prediction date, providing a practical tool for investors, auditors, and regulators. This paper was accepted by D. J. Wu, information systems. Funding: This work was supported by the Australian Research Council [Grants DP240100277 and DP230101671]. Supplemental Material: The online appendices and data files are available at https://doi.org/10.1287/mnsc.2024.05806 .",
+    "url": "https://doi.org/10.1287/mnsc.2024.05806",
+    "published_date": "2026-12-28",
+    "source": "MS",
+    "first_seen": "2026-12-30",
+    "abstract_missing": false,
+    "summary": "论文关注实时识别财务报表舞弊的难点：监管执法行动往往在漫长且时长不定的延迟之后才披露，导致大量舞弊报表在预测时点仍处于未标注状态，形成正例-未标注（positive–unlabeled）学习问题。作者针对基于 Accounting and Auditing Enforcement Releases（AAER）的舞弊识别，构建了一个两过程 positive–unlabeled learning 框架，将“舞弊发生”与“监管发现”两个过程分别建模，并给出一个直接的边际似然估计量（marginal-likelihood estimator）用于联合估计。基于 1990—2019 年美国上市公司数据，该框架在样本外预测中稳定优于传统监督模型和启发式标签清洗方法；尤其在识别涉及核心财务报表科目的舞弊上表现更好，而这类舞弊本身更难被发现、通常伴随更长的披露延迟。通过显式刻画监管披露滞后造成的部分可观测性，模型仅使用预测日期可得的信息来估计事前舞弊风险，为投资者、审计师和监管者提供了实用工具。",
+    "keywords": [
+      "财务舞弊识别",
+      "半监督学习",
+      "positive–unlabeled learning",
+      "监管披露滞后",
+      "部分可观测性"
+    ],
+    "ai_comment": "该文把监管披露延迟视为标签机制的一部分，用两过程建模分别刻画舞弊发生与监管发现，思路比简单清洗噪声标签更有理论依据，也在核心科目舞弊这一难例上体现出优势，对实时舞弊预警具有实务价值。",
+    "topic": "会计与信息披露"
   },
   {
     "id": "10.1287/mnsc.2025.01613",
