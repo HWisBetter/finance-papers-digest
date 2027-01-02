@@ -1,5 +1,30 @@
 [
   {
+    "id": "10.1016/j.jfineco.2026.104432",
+    "title": "Bankruptcy protection and selection in unsecured credit markets: Evidence from a fintech lender",
+    "authors": [
+      "Fabrizio Core",
+      "Markus Parlaska",
+      "Marco Pelosi"
+    ],
+    "abstract": "We study how bankruptcy protection affects consumer selection into loan size. Using a fintech lender’s expansion of the amount consumers can borrow to refinance loans as a natural experiment, we show that borrowers who select larger loans are less likely to default. This effect is driven by households who face more bankruptcy-friendly laws. We rationalize this observation in a model. At origination, lenders screen large loans more intensely. This leads to advantageous selection in refinancing as borrowers looking to refinance large loans have been screened more intensely. Because bankruptcy protection limits a lender’s recovery in default, it increases incentives to screen at origination and therefore also makes selection at the refinancing stage more pronounced.",
+    "url": "https://doi.org/10.1016/j.jfineco.2026.104432",
+    "published_date": "2027-01-01",
+    "source": "JFE",
+    "first_seen": "2027-01-02",
+    "abstract_missing": false,
+    "summary": "本文研究破产保护如何影响消费者对贷款规模的选择。作者利用一家金融科技贷款机构扩大消费者可用于再融资的借款额度作为自然实验，发现选择较大贷款额度的借款人反而更不容易违约；这一效应主要由面临更有利于破产的法律环境的家庭驱动。作者通过模型对此进行解释：在贷款发放阶段，贷款机构会对较大额度贷款进行更严格的筛选，因此寻求再融资大额贷款的借款人在此前已受到更严格筛选，从而在再融资阶段形成有利选择；由于破产保护限制了贷款机构在借款人违约后的回收能力，这会增强贷款机构在发放阶段进行筛选的激励，进而使再融资阶段的选择效应更加明显。",
+    "keywords": [
+      "破产保护",
+      "消费信贷",
+      "贷款规模",
+      "信贷筛选",
+      "有利选择"
+    ],
+    "ai_comment": "论文将破产保护、贷前筛选与再融资阶段的借款人选择联系起来，并借助金融科技贷款机构的额度扩张提供自然实验证据，模型与实证相互印证，揭示了法律环境如何通过改变筛选激励影响信贷市场中的选择效应。",
+    "topic": "家庭金融"
+  },
+  {
     "id": "10.1287/mnsc.2025.02205",
     "title": "Chatbot Adoption and Startup Employment: Evidence from High-Tech Firms",
     "authors": [
